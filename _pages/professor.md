@@ -505,7 +505,7 @@ Yu, H., Ko, I., Kim, Y., Hwang, S., and <u>Han, W.</u>, "Exact Indexing for Supp
 <div class="col-sm-12 clearfix" style="padding-left:0px">
 <ul>
 <li>
-Kache, H., <u>Han, W.</u>, Markl, V.,Raman, V., and Ewens, S., "POP/FED: Progressive Query Optimization for Federated Queries in DB2," In Proc. 32nd Int'l Conf. on Very large data bases (VLDB), Seoul, Korea, pp. 1175-1178, Sept. 2006. [<a href="http://dl.acm.org/citation.cfm?id=1164237">PDF</a>]
+Kache, H., <u>Han, W.</u>, Markl, V.,Raman, V., and Ewen, S., "POP/FED: Progressive Query Optimization for Federated Queries in DB2," In Proc. 32nd Int'l Conf. on Very large data bases (VLDB), Seoul, Korea, pp. 1175-1178, Sept. 2006. [<a href="http://dl.acm.org/citation.cfm?id=1164237">PDF</a>]
 </li>
 <li>
 Whang, K., Lee, M., Lee, J., Kim, M., and <u>Han, W.</u>, "Odysseus: a High-Performance ORDBMS Tightly-Coupled with IR Features," In Proc. the 21st IEEE Int'l Conf. on Data Engineering (ICDE), Tokyo, Japan, Apr. 2005. (demo) (Best Demo Award) [<a href="http://ieeexplore.ieee.org/xpl/articleDetails.jsp?arnumber=1410222&tag=1">PDF</a>]
