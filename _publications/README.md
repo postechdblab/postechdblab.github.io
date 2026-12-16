@@ -4,7 +4,7 @@
 
 ## 서버에 적용하기
 
-**현재 상태(2026-12-16): 숨김 페이지.** `publications-new/`가 배포 폴더(원본 압축파일의 `dist/`)이고 https://dslab.postech.ac.kr/publications-new/ 로만 열립니다. 메뉴에 링크가 없고 검색엔진 제외(noindex)가 들어 있습니다. 공개 중인 논문 페이지는 여전히 `_pages/publications.md`와 `_data/publications/*.yml`입니다. 정식 교체 때는 `src/page.html`의 robots meta를 지우고, `publications-new/`를 `publications/`로 바꾸고(`build.mjs`의 경로 포함), `_pages/publications.md`를 제거합니다. `_publications/`는 밑줄로 시작하므로 Jekyll이 공개하지 않습니다.
+**현재 상태(2026-12-16): 정식 페이지.** `publications/`가 배포 폴더이고 https://dslab.postech.ac.kr/publications/ 로 열립니다. 논문·특허 추가와 수정은 `_publications/src/`에서만 합니다. 예전 페이지(`_pages/publications.md`, `_data/publications/*.yml`)는 백업으로 /publications-old/ 에 남아 있으며 더 이상 갱신하지 않습니다. 교체 직전 상태는 git 태그 `publications-before-redesign-20261216`입니다. /publications-new/ 는 정식 주소로 넘겨줍니다.
 
 원래 연구실 메뉴와 연락처는 그대로 연결됩니다. 검색과 저장은 현재 브라우저에서 작동합니다. 다른 기기에 동기화되지 않습니다. 특정 논문의 링크를 전달하려면 웹에 올라간 페이지에서 제목을 누른 뒤 Copy link를 사용하세요.
 
@@ -13,8 +13,8 @@
 1. `src/records.json`에서 논문을 수정하거나 새 항목을 추가합니다. 기존 논문의 id를 유지해야 저장 목록과 공유 주소가 유지됩니다. 새 항목은 p로 시작하는 고유한 영문·숫자 ID, 연도, 월(알 수 없으면 0), 원본 분류, 제목, 저자, 약칭, 서지 정보, 자료 링크가 필요합니다.
 2. 사사 과제는 `src/funding.json`의 projects에 등록하고 papers에서 논문 id에 연결합니다. share는 0~100의 숫자로 입력합니다. 명시된 비율이 없으면 null로 둡니다. printed는 해당 논문에 적힌 이전 과제 번호입니다. source는 공개 원문 또는 서지 정보 URL입니다. 공개된 출처가 없으면 null로 둡니다(예: AutoSaddler는 공개 arXiv판에 과제 사사가 없어 null).
 3. 검증한 교신저자 이름과 추가 원문 링크는 `src/credits.json`에 기록합니다. 원본에 표시된 역할만 있는 경우에는 개인 이름을 추정하지 않습니다.
-4. Node.js 18 이상에서 이 폴더를 기준으로 `node build.mjs`를 실행해 publications-new/index.html을 갱신합니다. `node build.mjs publications.html`은 독립형 HTML도 생성합니다. 생성한 index.html은 빌드 시 다시 작성됩니다.
-5. `python3 -m http.server 8080 --directory ../publications-new --bind 127.0.0.1`로 로컬에서 확인할 수 있습니다.
+4. Node.js 18 이상에서 이 폴더를 기준으로 `node build.mjs`를 실행해 publications/index.html을 갱신합니다. `node build.mjs publications.html`은 독립형 HTML도 생성합니다. 생성한 index.html은 빌드 시 다시 작성됩니다.
+5. `python3 -m http.server 8080 --directory ../publications --bind 127.0.0.1`로 로컬에서 확인할 수 있습니다.
 
 `src/extract.py`는 개편 전 페이지의 HTML 파일을 읽는 가져오기 도구입니다. 기존 형식으로 저장한 자료를 `python3 src/extract.py old.html imported.json`으로 변환한 뒤 기존 records.json과 비교해 병합하세요. 현재 페이지나 파일을 자동으로 덮어쓰지 않습니다.
 
@@ -31,7 +31,7 @@
 
 ## 사용한 리소스
 
-[POSTECH 대학 워드마크](https://commons.wikimedia.org/wiki/File:Postech_Logotype.svg)는 [학교의 공식 색상](https://www.postech.ac.kr/eng/about/logo.do)을 따릅니다. Inter 및 Source Serif 4 폰트의 라이선스는 publications-new/FONTS.txt에 있습니다. 상단 그래픽은 publications-new/wave.js에서 그립니다.
+[POSTECH 대학 워드마크](https://commons.wikimedia.org/wiki/File:Postech_Logotype.svg)는 [학교의 공식 색상](https://www.postech.ac.kr/eng/about/logo.do)을 따릅니다. Inter 및 Source Serif 4 폰트의 라이선스는 publications/FONTS.txt에 있습니다. 상단 그래픽은 publications-new/wave.js에서 그립니다.
 
 학회 로고는 각 게재처를 식별하기 위한 자료입니다. PODS는 2023년 SIGMOD/PODS 공동 행사의 표식을 사용합니다. 행사별 이미지가 없는 이전 ICDE 논문은 연도 없는 ICDE 워드마크를 사용합니다. 나머지 미확인 게재처는 약칭으로 표시합니다.
 
@@ -57,4 +57,4 @@
 - [v26.webp](https://vldb.org/2026/assets/img/logo_simple.webp)
 - [v27.webp](https://www.vldb.org/2027/assets/img/vldb2027-logo.webp)
 - [vldb.gif](https://www.vldb.org/images/logo.gif)
-- 왼쪽 로고: 학회 자체 로고가 없으면 `build.mjs`의 `hosts`에서 주관 학회나 출판사 로고를 정하고, 로고 밑에 약칭을 표시합니다. 그림은 `publications-new/marks/`에 있습니다.
+- 왼쪽 로고: 학회 자체 로고가 없으면 `build.mjs`의 `hosts`에서 주관 학회나 출판사 로고를 정하고, 로고 밑에 약칭을 표시합니다. 그림은 `publications/marks/`에 있습니다.

@@ -3,7 +3,8 @@ title: "Database & Data Mining Lab - Publications"
 layout: gridlay
 excerpt: "Database & Data Mining Lab - Publications."
 sitemap: false
-permalink: /publications/
+permalink: /publications-old/
+noindex: true
 ---
 
 

@@ -56,14 +56,14 @@ function brand(r, badge, tint) {
     KIIT:'kiit.png',KOSMI:'kosmi.gif',JOT:'jot.png','Telecom. Rev.':'skt.svg',CSSE:'crl.gif',IKE:'ike.png'};
   const host=hosts[badge];
   if(host){
-    if(!fs.existsSync('../publications-new/marks/'+host))throw Error(host);
+    if(!fs.existsSync('../publications/marks/'+host))throw Error(host);
     return `<div class="mark host m-${host.split('.')[0]}" title="${escape(badge)} ${r.year}"><img loading="lazy" src="marks/${host}" alt=""><span>${escape(badge==='IKE'?'IKE '+r.year:badge)}</span></div>`;
   }
   const file=logos[badge+r.year]||logos[badge];
   const sign=r.section==='keynotes'?'podium':r.section==='invited-talks'?'mic':r.section.endsWith('-patents')?(badge.endsWith('Patent')?'patent':'doc'):'';
   if(sign)return `<span class="badge sign ${sign==='podium'?'violet':tint}">${icon(sign)}${escape(badge)}</span>`;
   if (!file)return `<span class="badge ${tint}">${escape(badge)}</span>`;
-  if(!fs.existsSync('../publications-new/marks/'+file))throw Error(file);
+  if(!fs.existsSync('../publications/marks/'+file))throw Error(file);
   return `<div class="mark m-${file.split('.')[0]}" title="${escape(badge)} ${r.year}"><img loading="lazy" src="marks/${file}" alt="${escape(badge)}"></div>`;
 }
 const roleOf=r=>r.details.includes('(Co-Corresponding Author)')?'Co-corresponding author':r.details.includes('(Corresponding Author)')?'Corresponding author':'';
@@ -122,11 +122,11 @@ const domestic=records.filter(r=>r.section.startsWith('domestic-')&&!r.section.e
 const html=read('src/page.html').replaceAll(/\[\[(\w+)\]\]/g,(_,name)=>icon(name))
   .replace('{{sprite}}',read('src/icons.svg')).replace('{{total}}',records.length)
   .replace('{{intl}}',totals.paper-domestic).replace('{{domestic}}',domestic).replace('{{funding}}',()=>JSON.stringify({...funding,credits}).replaceAll('<','\\u003c')).replace('{{counts}}',counts).replace('{{collections}}',collections).replace('{{rows}}',()=>rows);
-fs.writeFileSync('../publications-new/index.html',html);
+fs.writeFileSync('../publications/index.html',html);
 console.log('Rendered',records.length,'records from',years.size,'years.');
 if(process.argv[2]) {
-  const data = (file,mime) => 'data:'+mime+';base64,'+fs.readFileSync('../publications-new/'+file).toString('base64');
-  const css = read('../publications-new/archive.css').replace(/url\((\w+\.woff2)\)/g,(_,file)=>'url('+data(file,'font/woff2')+')');
+  const data = (file,mime) => 'data:'+mime+';base64,'+fs.readFileSync('../publications/'+file).toString('base64');
+  const css = read('../publications/archive.css').replace(/url\((\w+\.woff2)\)/g,(_,file)=>'url('+data(file,'font/woff2')+')');
   const marks = {};
   const full = html.replace('<link rel="stylesheet" href="archive.css">',()=>'<style>'+css+'</style>')
     .replace(/src="(marks\/[a-z0-9]+\.(svg|webp|png|gif|jpg))"/gi,(_,file,ext)=>{
@@ -135,7 +135,7 @@ if(process.argv[2]) {
     })
     .replace('<script src="wave.js">',()=>'<script>{const urls='+JSON.stringify(marks)+';document.querySelectorAll("img[data-mark]").forEach(img=>img.src=urls[img.dataset.mark])}</script><script src="wave.js">')
     .replace('src="postech.svg"','src="'+data('postech.svg','image/svg+xml')+'"')
-    .replace(/<script src="(\w+\.js)"><\/script>/g,(_,file)=>'<script>\n'+read('../publications-new/'+file)+'\n</script>')
-    .replace('</body>',()=>'<!--\n'+read('../publications-new/FONTS.txt').replaceAll('--','−−')+'\n-->\n</body>');
+    .replace(/<script src="(\w+\.js)"><\/script>/g,(_,file)=>'<script>\n'+read('../publications/'+file)+'\n</script>')
+    .replace('</body>',()=>'<!--\n'+read('../publications/FONTS.txt').replaceAll('--','−−')+'\n-->\n</body>');
   fs.writeFileSync(process.argv[2],full);
 }
