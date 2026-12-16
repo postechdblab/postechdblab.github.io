@@ -1,4 +1,244 @@
 - ISSN: null
+  authors: 이 주영, 한 욱신, 이 정훈, 최 용우, 함 영석
+  description: null
+  highlight: 0
+  image: null
+  info: 한국소프트웨어종합학술대회, pp. 214-216
+  is_co-corresponding_author: false
+  is_corresponding_author: false
+  link: null
+  month: 12
+  title: 대규모 언어 모델을 이용한 시계열 예측 및 자연어 기반 ERP 질의처리 시스템
+  year: 2025
+- ISSN: null
+  authors: 석 정음, 박 성호, 한 욱신
+  description: null
+  highlight: 0
+  image: null
+  info: 한국정보기술학회 하계 종합학술대회, pp. 105-109
+  is_co-corresponding_author: false
+  is_corresponding_author: false
+  link: null
+  month: 6
+  title: Generating Prompts and Optimizing Query Execution Order for LLM Based Database Tuning
+  year: 2025
+- ISSN: null
+  authors: 이 태성, 이 유경, 한 욱신
+  description: null
+  highlight: 0
+  image: null
+  info: 한국소프트웨어종합학술대회, pp. 132-134
+  is_co-corresponding_author: false
+  is_corresponding_author: false
+  link: null
+  month: 12
+  title: 가변 길이 버퍼 매니저의 교체 알고리즘에 대한 실험 분석
+  year: 2024
+- ISSN: null
+  authors: 하 재현, 이 주영, 한 욱신
+  description: null
+  highlight: 0
+  image: null
+  info: 한국소프트웨어종합학술대회, pp. 135-137
+  is_co-corresponding_author: false
+  is_corresponding_author: false
+  link: null
+  month: 12
+  title: 학습 기반 가변길이 캐시 교체 알고리즘에 대한 서베이
+  year: 2024
+- ISSN: null
+  authors: 윤 태준, 이 원석, 한 욱신
+  description: null
+  highlight: 0
+  image: null
+  info: 한국소프트웨어종합학술대회, pp. 138-140
+  is_co-corresponding_author: false
+  is_corresponding_author: false
+  link: null
+  month: 12
+  title: 시맨틱 캐싱을 이용한 클라우드 기반 데이터베이스의 성능 개선
+  year: 2024
+- ISSN: null
+  authors: 이 상오, 이 유경, 한 욱신
+  description: null
+  highlight: 0
+  image: null
+  info: 한국소프트웨어종합학술대회, pp. 141-143
+  is_co-corresponding_author: false
+  is_corresponding_author: false
+  link: null
+  month: 12
+  title: 스타 형식 스키마 그룹화를 통한 데이터 기반 카디널리티 추정기의 정확도 향상
+  year: 2024
+- ISSN: null
+  authors: 윤 효정, 이 원석, 이 유경, 이 정훈, 한 욱신
+  description: null
+  highlight: 0
+  image: null
+  info: 한국소프트웨어종합학술대회, pp. 147-149
+  is_co-corresponding_author: false
+  is_corresponding_author: false
+  link: null
+  month: 12
+  title: 크로스 모달 검색에서의 문제와 해결책 조사
+  year: 2024
+- ISSN: null
+  authors: 이 상오, 이 원석, 한 욱신
+  description: null
+  highlight: 0
+  image: null
+  info: 한국소프트웨어종합학술대회, pp. 81-83
+  is_co-corresponding_author: false
+  is_corresponding_author: false
+  link: null
+  month: 12
+  title: 학습 기반 질의 최적화기 비용 예측 모델 개선 연구
+  year: 2023
+- ISSN: null
+  authors: 하 재현, 강 혁규, 이 정훈, 한 욱신
+  description: null
+  highlight: 0
+  image: null
+  info: 한국소프트웨어종합학술대회, pp. 87-89
+  is_co-corresponding_author: false
+  is_corresponding_author: false
+  link: null
+  month: 12
+  title: GPU 기반 가변 길이 경로 질의 처리 가속화 연구
+  year: 2023
+- ISSN: null
+  authors: 윤 주형, 하 재현, 이 정훈, 한 욱신
+  description: null
+  highlight: 0
+  image: null
+  info: 한국소프트웨어종합학술대회, pp. 107-109
+  is_co-corresponding_author: false
+  is_corresponding_author: false
+  link: null
+  month: 12
+  title: 노드 레이블, 엣지 레이블을 갖는 트리 구조를 이용한 JSON 및 JSON 스키마의 시각화
+  year: 2023
+- ISSN: null
+  authors: 이 태성, 하 재현, 이 정훈, 한 욱신
+  description: null
+  highlight: 0
+  image: null
+  info: 한국소프트웨어종합학술대회, pp. 122-124
+  is_co-corresponding_author: false
+  is_corresponding_author: false
+  link: null
+  month: 12
+  title: 그래프 질의 컴파일러에 대한 서베이 연구
+  year: 2023
+- ISSN: null
+  authors: 하 정은, 이 유경, 한 욱신
+  description: null
+  highlight: 0
+  image: null
+  info: 한국컴퓨터종합학술대회, pp. 84-86
+  is_co-corresponding_author: false
+  is_corresponding_author: false
+  link: null
+  month: 6
+  title: 데이터베이스 성능 모니터링과 튜닝을 위한 주피터 노트북 기반 실험 데이터 분석 프레임워크 설계
+  year: 2023
+- ISSN: null
+  authors: 고 진호, 이 태성, 홍 기재, 한 욱신
+  description: null
+  highlight: 0
+  image: null
+  info: 한국소프트웨어종합학술대회, pp. 104-106
+  is_co-corresponding_author: false
+  is_corresponding_author: false
+  link: null
+  month: 12
+  title: 그래프 및 관계형 데이터베이스에서의 프로퍼티 그래프 질의 처리 성능 비교 분석
+  year: 2022
+- ISSN: null
+  authors: 홍 기재, 고 진호, 이 태성, 한 욱신
+  description: null
+  highlight: 0
+  image: null
+  info: 한국소프트웨어종합학술대회, pp. 107-109
+  is_co-corresponding_author: false
+  is_corresponding_author: false
+  link: null
+  month: 12
+  title: GPU를 활용한 그래프 분석 방법에 대한 서베이 연구
+  year: 2022
+- ISSN: null
+  authors: 하 재현, 윤 주형, 고 진호, 한 욱신
+  description: null
+  highlight: 0
+  image: null
+  info: 한국소프트웨어종합학술대회, pp. 110-112
+  is_co-corresponding_author: false
+  is_corresponding_author: false
+  link: null
+  month: 12
+  title: JSON 스키마 발견법에 대한 서베이 연구
+  year: 2022
+- ISSN: null
+  authors: 정 지성, 이 정훈, 한 욱신
+  description: null
+  highlight: 0
+  image: null
+  info: 한국컴퓨터종합학술대회, pp. 723-725
+  is_co-corresponding_author: false
+  is_corresponding_author: false
+  link: null
+  month: 6
+  title: 인공지능 주석 데이터에 대한 검색 및 관리 시스템의 설계
+  year: 2022
+- ISSN: null
+  authors: 고 진호, 홍 기재, 이 태성, 이 정훈, 한 욱신
+  description: null
+  highlight: 0
+  image: null
+  info: 한국소프트웨어종합학술대회, pp. 49-51
+  is_co-corresponding_author: false
+  is_corresponding_author: false
+  link: null
+  month: 12
+  title: 분산 환경에서 그래프 분석 질의 수행을 위한 프로퍼티 그래프 분할 기법 조사
+  year: 2021
+- ISSN: null
+  authors: 이 태성, 홍 기재, 이 정훈, 한 욱신
+  description: null
+  highlight: 0
+  image: null
+  info: 한국소프트웨어종합학술대회, pp. 55-57
+  is_co-corresponding_author: false
+  is_corresponding_author: false
+  link: null
+  month: 12
+  title: 페이지 기반 동적 그래프 저장소에서의 필터링을 활용한 그래프 분석 질의 가속화
+  year: 2021
+- ISSN: null
+  authors: 이 원석, 강 혁규, 이 도엽, 조 정호, 한 욱신
+  description: null
+  highlight: 0
+  image: null
+  info: 한국소프트웨어종합학술대회, pp. 82-84
+  is_co-corresponding_author: false
+  is_corresponding_author: false
+  link: null
+  month: 12
+  title: GPU 프로세싱을 통한 PageRank 수행 성능 개선
+  year: 2020
+- ISSN: null
+  authors: 이 유경, 서 인, 김 준영, 이 정훈, 한 욱신
+  description: null
+  highlight: 0
+  image: null
+  info: 한국소프트웨어종합학술대회, pp. 85-87
+  is_co-corresponding_author: false
+  is_corresponding_author: false
+  link: null
+  month: 12
+  title: GPU를 이용한 데이터베이스 크래킹의 가속화
+  year: 2020
+- ISSN: null
   authors: 서 인, 안 종민, 한 욱신
   description: null
   highlight: 0
