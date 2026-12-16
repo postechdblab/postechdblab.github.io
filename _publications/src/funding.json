@@ -130,13 +130,7 @@
       "label": "Similar Subsequence Search",
       "name": "Development of a similar subsequence search system for the smartphone environment",
       "agency": "NRF",
-      "search": "중견 스마트폰 유사 서브시퀀스 검색 Mid-career Researcher Program NRF-2011-0016520"
-    },
-    "2012033242": {
-      "label": "2012033242",
-      "name": "",
-      "agency": "NRF",
-      "search": ""
+      "search": "중견 스마트폰 유사 서브시퀀스 검색 Mid-career Researcher Program NRF-2011-0016520 2012033242"
     },
     "2012-0000474": {
       "label": "Engineering Research Center",
@@ -166,7 +160,7 @@
       "label": "Ranked Subsequence Matching",
       "name": "Fast Similarity Search Based on Ranked Subsequence Matching",
       "agency": "KRF",
-      "search": "한국학술진흥재단 KRF-2007-521-D00399"
+      "search": "한국학술진흥재단 KRF-2007-521-D00399 순위를 지원하는 서브시퀀스 매칭에 기반을 둔 고속 유사성 검색기술 개발"
     },
     "AITrc": {
       "label": "AITrc",
@@ -187,10 +181,10 @@
       "search": "한국학술진흥재단 KRF-2003-003-D00347"
     },
     "KRF-2005-C00173": {
-      "label": "KRF-2005-C00173",
-      "name": "",
+      "label": "Self-Managing DBMS",
+      "name": "Self-Managing Technology for Databases Systems in Ubiquitous Computing",
       "agency": "KRF",
-      "search": "한국학술진흥재단"
+      "search": "한국학술진흥재단 유비쿼터스 컴퓨팅에서 DBMS의 자가 관리 기술 KRF-2005-C00173"
     },
     "IITA IT R&D": {
       "label": "IT Leading R&D Support Project",
@@ -951,9 +945,10 @@
     ],
     "pc9c919835": [
       {
-        "project": "2012033242",
+        "project": "NRF-2011-0016520",
         "share": null,
-        "source": "https://vldb.org/pvldb/vol6/p133-han.pdf"
+        "source": "https://vldb.org/pvldb/vol6/p133-han.pdf",
+        "printed": "2012033242"
       },
       {
         "project": "2012-0000474",
@@ -1423,6 +1418,14 @@
         "share": null,
         "source": null,
         "printed": "2018-0-01398"
+      }
+    ],
+    "p6d9c106b8": [
+      {
+        "project": "NRF-2011-0016520",
+        "share": null,
+        "source": "http://ieeexplore.ieee.org/xpls/abs_all.jsp?arnumber=6470238&tag=1",
+        "printed": "2012033242"
       }
     ]
   }
