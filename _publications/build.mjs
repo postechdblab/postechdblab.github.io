@@ -39,7 +39,7 @@ const totals = {paper:0,patent:0,talk:0};
 function link({label,url}) {
   if(!/^https?:\/\//i.test(url)) throw Error('Invalid resource URL: '+url);
   const svg = {PDF:'doc',Code:'code',Video:'video',Slides:'slides',Poster:'doc'}[label] || 'link';
-  const text = label==='PDF' && !/\.pdf|\/pdf\b|ieeexplore.*stamp|drive.google.com|\/fulltext/i.test(url) ? 'Paper' : label;
+  const text = label==='PDF' && !/\.pdf|\/pdf\b|downloadPdf|ieeexplore.*stamp|drive.google.com|\/fulltext/i.test(url) ? 'Paper' : label;
   return `<a href="${escape(url)}" target="_blank" rel="noopener noreferrer" data-label="${escape(label)}">${icon(svg)}${escape(text)}</a>`;
 }
 function brand(r, badge, tint) {

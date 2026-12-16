@@ -463,7 +463,12 @@
     "authors": "Wook-Shin Han, Hyukkyu Kang, and Sungho Park",
     "venue": "US Patent",
     "details": "U.S. Patent No. 12,632,440 B2, May 2026",
-    "links": []
+    "links": [
+      {
+        "label": "PDF",
+        "url": "https://image-ppubs.uspto.gov/dirsearch-public/print/downloadPdf/12632440"
+      }
+    ]
   },
   {
     "id": "p17e7c1b3c",
@@ -710,7 +715,12 @@
     "authors": "Wook-Shin Han, Sungho Park, Juhyun Yun, and Jeong-Hoon Lee",
     "venue": "US App.",
     "details": "U.S. App No. 19/283,091, Jul. 2025",
-    "links": []
+    "links": [
+      {
+        "label": "PDF",
+        "url": "https://image-ppubs.uspto.gov/dirsearch-public/print/downloadPdf/20260154321"
+      }
+    ]
   },
   {
     "id": "p0dfeb6101",
@@ -721,7 +731,12 @@
     "authors": "Wook-Shin Han, Taesung Lee, and Kijae Hong",
     "venue": "US App.",
     "details": "U.S. App No. 19/144,304, Jun. 2025",
-    "links": []
+    "links": [
+      {
+        "label": "PDF",
+        "url": "https://image-ppubs.uspto.gov/dirsearch-public/print/downloadPdf/20260377417"
+      }
+    ]
   },
   {
     "id": "p316f9f7aa",
@@ -732,7 +747,12 @@
     "authors": "Wook-Shin Han, Sungho Park, Juhyun Yun, and Jeong-Hoon Lee",
     "venue": "PCT",
     "details": "App No. PCT/KR2025/003037, Mar. 2025",
-    "links": []
+    "links": [
+      {
+        "label": "WIPO",
+        "url": "https://patentscope.wipo.int/search/en/detail.jsf?docId=WO2026121409"
+      }
+    ]
   },
   {
     "id": "p922e84618",
@@ -743,7 +763,12 @@
     "authors": "Wook-Shin Han, Taesung Lee, and Jaehyun Ha",
     "venue": "PCT",
     "details": "App No. PCT/KR2024/015578, Oct. 2024",
-    "links": []
+    "links": [
+      {
+        "label": "PDF",
+        "url": "https://patentimages.storage.googleapis.com/28/a8/77/bc8f461caf1b3d/WO2025143469A1.pdf"
+      }
+    ]
   },
   {
     "id": "p154732a06",
@@ -941,7 +966,12 @@
     "authors": "Wook-Shin Han, Taesung Lee, and Kijae Hong",
     "venue": "PCT",
     "details": "App No. PCT/KR2023/021074, Dec. 2023",
-    "links": []
+    "links": [
+      {
+        "label": "PDF",
+        "url": "https://patentimages.storage.googleapis.com/80/d7/c1/ef3bd38a267020/WO2024144074A1.pdf"
+      }
+    ]
   },
   {
     "id": "p95c9db2cf",
@@ -952,7 +982,12 @@
     "authors": "Wook-Shin Han, Yeonsu Park, and Kijae Hong",
     "venue": "PCT",
     "details": "App No. PCT/KR2023/010882, July 2023",
-    "links": []
+    "links": [
+      {
+        "label": "PDF",
+        "url": "https://patentimages.storage.googleapis.com/85/8e/b2/747f0e945fccbd/WO2024039098A1.pdf"
+      }
+    ]
   },
   {
     "id": "p78164ca45",
@@ -1127,7 +1162,12 @@
     "authors": "Wook-Shin Han, Hyukkyu Kang, and Hyeonji Kim",
     "venue": "PCT",
     "details": "App No. PCT/KR2021/020301, Dec. 2021",
-    "links": []
+    "links": [
+      {
+        "label": "WIPO",
+        "url": "https://patentscope.wipo.int/search/en/detail.jsf?docId=WO2023128021"
+      }
+    ]
   },
   {
     "id": "p95eab6c67",
@@ -1170,18 +1210,28 @@
     "authors": "한 욱신, 박 연수, 김 현지, 이 영화",
     "venue": "KR App.",
     "details": "특허청, 특허출원번호 10-2021-0172678, 출원일, 2021년 12월",
-    "links": []
+    "links": [
+      {
+        "label": "PDF",
+        "url": "https://patentimages.storage.googleapis.com/d4/53/90/768968df84dde9/KR20230084702A.pdf"
+      }
+    ]
   },
   {
     "id": "pe99824123",
-    "year": 2021,
-    "month": 12,
+    "year": 2025,
+    "month": 2,
     "section": "domestic-patents",
     "title": "자연어 처리 시스템의 학습 데이터셋 증강 방법",
     "authors": "한 욱신, 김 현지, 강 혁규",
-    "venue": "KR App.",
-    "details": "특허청, 특허출원번호 10-2021-0192460, 출원일, 2021년 12월",
-    "links": []
+    "venue": "KR Patent",
+    "details": "특허청, 특허등록번호 10-2770836, 등록일, 2025년 2월",
+    "links": [
+      {
+        "label": "PDF",
+        "url": "https://patentimages.storage.googleapis.com/62/a7/bd/13ca67b7d3bc48/KR102770836B1.pdf"
+      }
+    ]
   },
   {
     "id": "p1d325a873",
@@ -1191,7 +1241,7 @@
     "title": "그래프 데이터 처리 방법 및 그래프 데이터 처리 장치",
     "authors": "한 욱신, 고 성윤",
     "venue": "KR Patent",
-    "details": "특허청, 특허등록번호 10-2325057, 등록일, 2021년 11월",
+    "details": "특허청, 특허등록번호 10-2325047, 등록일, 2021년 11월",
     "links": [
       {
         "label": "PDF",
@@ -1219,7 +1269,12 @@
     "authors": "한 욱신, 이 태성, 홍 기재, 고 진호",
     "venue": "KR App.",
     "details": "특허청, 특허출원번호 10-2021-0165278, 출원일, 2021년 11월",
-    "links": []
+    "links": [
+      {
+        "label": "PDF",
+        "url": "https://patentimages.storage.googleapis.com/c4/e0/88/382ab1d4a8cc70/KR20230077985A.pdf"
+      }
+    ]
   },
   {
     "id": "pdb3918cd7",
@@ -1330,14 +1385,19 @@
   },
   {
     "id": "p7ec37c679",
-    "year": 2021,
-    "month": 6,
+    "year": 2024,
+    "month": 3,
     "section": "domestic-patents",
     "title": "그래프 데이터 처리 방법 및 그래프 데이터 처리 장치",
     "authors": "한 욱신, 고 성윤, 이 태성",
-    "venue": "KR App.",
-    "details": "특허청, 특허출원번호 10-2021-0081010, 출원일, 2021년 6월",
-    "links": []
+    "venue": "KR Patent",
+    "details": "특허청, 특허등록번호 10-2651832, 등록일, 2024년 3월",
+    "links": [
+      {
+        "label": "PDF",
+        "url": "https://patentimages.storage.googleapis.com/2b/10/2e/06aeedad461d7a/KR102651832B1.pdf"
+      }
+    ]
   },
   {
     "id": "pc25bc3b71",
@@ -1384,25 +1444,35 @@
   },
   {
     "id": "p0336e3d59",
-    "year": 2021,
-    "month": 1,
+    "year": 2023,
+    "month": 2,
     "section": "domestic-patents",
     "title": "자연어를 SQL로 변환하는 시스템을 위한 훈련 세트 수집 장치 및 그 방법",
     "authors": "한 욱신, 나 인혁, 강 혁규",
-    "venue": "KR App.",
-    "details": "특허청, 특허출원번호 10-2021-0013642, 출원일, 2021년 1월",
-    "links": []
+    "venue": "KR Patent",
+    "details": "특허청, 특허등록번호 10-2498403, 등록일, 2023년 2월",
+    "links": [
+      {
+        "label": "PDF",
+        "url": "https://patentimages.storage.googleapis.com/e4/1f/c7/5d950dc353646d/KR102498403B1.pdf"
+      }
+    ]
   },
   {
     "id": "p02545b293",
-    "year": 2021,
-    "month": 1,
+    "year": 2023,
+    "month": 9,
     "section": "domestic-patents",
     "title": "자연어 질의를 QGM 질의로 변환하는 방법 및 장치",
     "authors": "한 욱신, 나 인혁, 강 혁규",
-    "venue": "KR App.",
-    "details": "특허청, 특허출원번호 10-2021-0013643, 출원일, 2021년 1월",
-    "links": []
+    "venue": "KR Patent",
+    "details": "특허청, 특허등록번호 10-2581782, 등록일, 2023년 9월",
+    "links": [
+      {
+        "label": "PDF",
+        "url": "https://patentimages.storage.googleapis.com/5f/1e/53/8994ba960dbad6/KR102581782B1.pdf"
+      }
+    ]
   },
   {
     "id": "pe11c90c95",
@@ -1413,7 +1483,12 @@
     "authors": "한 욱신, 이 정훈, 나 인혁, 김 민우, 신 승현, 김 소현, 김 민수",
     "venue": "KR App.",
     "details": "특허청, 특허출원번호 10-2021-0011087, 출원일, 2021년 1월",
-    "links": []
+    "links": [
+      {
+        "label": "PDF",
+        "url": "https://patentimages.storage.googleapis.com/0b/d1/e5/9475f1e345ef7c/KR20220107871A.pdf"
+      }
+    ]
   },
   {
     "id": "pdc9a92bf3",
@@ -1558,7 +1633,12 @@
     "authors": "Wook-Shin Han, InHyuk Na, Hyeonji Kim, and Hyukkyu Kang",
     "venue": "PCT",
     "details": "App No. PCT/KR2019/018491, Dec. 2019",
-    "links": []
+    "links": [
+      {
+        "label": "WIPO",
+        "url": "https://patentscope.wipo.int/search/en/detail.jsf?docId=WO2021132760"
+      }
+    ]
   },
   {
     "id": "pcbfad2b88",
@@ -2375,7 +2455,12 @@
     "authors": "Wook-Shin Han, Ching-Tien Ho, Haifeng Jiang, and Lucian Popa",
     "venue": "US Patent",
     "details": "U.S. Patent No. 8,862,636 B2, Oct. 2014",
-    "links": []
+    "links": [
+      {
+        "label": "PDF",
+        "url": "https://patentimages.storage.googleapis.com/6c/13/e2/9e9a6bf55fbeab/US8862636.pdf"
+      }
+    ]
   },
   {
     "id": "p610aae012",
@@ -2770,7 +2855,12 @@
     "authors": "Wook-Shin Han, Wooseong Kwak, Jinsoo Lee, Guy M. Lohman, and Volker Markl",
     "venue": "US Patent",
     "details": "U.S. Patent No. 8,166,022 B2, Apr. 2012",
-    "links": []
+    "links": [
+      {
+        "label": "PDF",
+        "url": "https://patentimages.storage.googleapis.com/ed/7b/6f/472c08eebf1908/US8166022.pdf"
+      }
+    ]
   },
   {
     "id": "pde2750e1a",
@@ -3313,7 +3403,12 @@
     "authors": "Han, W., Ho, C., Jiang, H., and Li, Q.",
     "venue": "US App.",
     "details": "U.S. App No. 12/134,080, June 2008",
-    "links": []
+    "links": [
+      {
+        "label": "PDF",
+        "url": "https://patentimages.storage.googleapis.com/6c/dc/07/e95a1495bffe46/US20090043806A1.pdf"
+      }
+    ]
   },
   {
     "id": "p3b802771f",
@@ -3912,7 +4007,12 @@
     "authors": "Kyu-Young Whang, Byung-Kwon Park, Wook-Shin Han, and Young-Koo Lee",
     "venue": "US Patent",
     "details": "U.S. Patent No. 6,349,308 B1, Feb. 2002",
-    "links": []
+    "links": [
+      {
+        "label": "PDF",
+        "url": "https://patentimages.storage.googleapis.com/66/2d/a4/d2678bd1c5e595/US6349308.pdf"
+      }
+    ]
   },
   {
     "id": "pb51a302d5",

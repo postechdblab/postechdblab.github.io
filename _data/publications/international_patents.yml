@@ -18,7 +18,7 @@
   info: U.S. Patent No. 12,632,440 B2
   is_co-corresponding_author: false
   is_corresponding_author: false
-  link: null
+  link: https://image-ppubs.uspto.gov/dirsearch-public/print/downloadPdf/12632440
   month: May
   title: Method and Device for Detecting Anomaly in Log Data
   year: 2026
@@ -78,7 +78,7 @@
   info: U.S. App No. 19/283,091
   is_co-corresponding_author: false
   is_corresponding_author: false
-  link: null
+  link: https://image-ppubs.uspto.gov/dirsearch-public/print/downloadPdf/20260154321
   month: Jul.
   title: Technology-Integrated Apparatus and Method for Determining Semantic Correlation between Structured and Unstructured Data and for High-Accuracy Data Retrieval Relevant to Query
   year: 2025
@@ -90,7 +90,7 @@
   info: U.S. App No. 19/144,304
   is_co-corresponding_author: false
   is_corresponding_author: false
-  link: null
+  link: https://image-ppubs.uspto.gov/dirsearch-public/print/downloadPdf/20260377417
   month: Jun.
   title: GPU-based Query Processing Acceleration Method and Computing System
   year: 2025
@@ -102,7 +102,7 @@
   info: App No. PCT/KR2025/003037
   is_co-corresponding_author: false
   is_corresponding_author: false
-  link: null
+  link: https://patentscope.wipo.int/search/en/detail.jsf?docId=WO2026121409
   month: Mar.
   title: Table and Document Search Device and Search Method According to Question
   year: 2025
@@ -114,7 +114,7 @@
   info: App No. PCT/KR2024/015578
   is_co-corresponding_author: false
   is_corresponding_author: false
-  link: null
+  link: https://patentimages.storage.googleapis.com/28/a8/77/bc8f461caf1b3d/WO2025143469A1.pdf
   month: Oct.
   title: Method and Device for Optimizing Query in Graph Database, and Graph Database System Including the Same
   year: 2024
@@ -126,7 +126,7 @@
   info: App No. PCT/KR2023/021074
   is_co-corresponding_author: false
   is_corresponding_author: false
-  link: null
+  link: https://patentimages.storage.googleapis.com/80/d7/c1/ef3bd38a267020/WO2024144074A1.pdf
   month: Dec.
   title: GPU-based Query Processing Acceleration Method and Computing System
   year: 2023
@@ -138,7 +138,7 @@
   info: App No. PCT/KR2023/010882
   is_co-corresponding_author: false
   is_corresponding_author: false
-  link: null
+  link: https://patentimages.storage.googleapis.com/85/8e/b2/747f0e945fccbd/WO2024039098A1.pdf
   month: July
   title: Distributed Processing System and Method for Processing Data
   year: 2023
@@ -150,7 +150,7 @@
   info: App No. PCT/KR2021/020301
   is_co-corresponding_author: false
   is_corresponding_author: false
-  link: null
+  link: https://patentscope.wipo.int/search/en/detail.jsf?docId=WO2023128021
   month: Dec.
   title: Method for Augmenting Training Data Set in Natural Language Processing System
   year: 2021
@@ -162,7 +162,7 @@
   info: App No. PCT/KR2019/018491
   is_co-corresponding_author: false
   is_corresponding_author: false
-  link: null
+  link: https://patentscope.wipo.int/search/en/detail.jsf?docId=WO2021132760
   month: Dec.
   title: Column and Table Prediction Method for Text to SQL Query Translation Based on a Neural Network
   year: 2019
@@ -186,7 +186,7 @@
   info: U.S. Patent No. 8,862,636 B2
   is_co-corresponding_author: false
   is_corresponding_author: false
-  link: null
+  link: https://patentimages.storage.googleapis.com/6c/13/e2/9e9a6bf55fbeab/US8862636.pdf
   month: Oct.
   title: Scalable Algorithms for Mapping-Based XML Transformation
   year: 2014
@@ -198,7 +198,7 @@
   info: U.S. Patent No. 8,166,022 B2
   is_co-corresponding_author: false
   is_corresponding_author: false
-  link: null
+  link: https://patentimages.storage.googleapis.com/ed/7b/6f/472c08eebf1908/US8166022.pdf
   month: Apr.
   title: System, Method, And Apparatus for Parallelizing Query Optimization
   year: 2012
@@ -210,7 +210,7 @@
   info: U.S. App No. 12/134,080
   is_co-corresponding_author: false
   is_corresponding_author: false
-  link: null
+  link: https://patentimages.storage.googleapis.com/6c/dc/07/e95a1495bffe46/US20090043806A1.pdf
   month: June
   title: Efficient Tuple Extraction from Streaming XML Data
   year: 2008
@@ -222,7 +222,7 @@
   info: U.S. Patent No. 6,349,308 B1
   is_co-corresponding_author: false
   is_corresponding_author: false
-  link: null
+  link: https://patentimages.storage.googleapis.com/66/2d/a4/d2678bd1c5e595/US6349308.pdf
   month: Feb.
   title: Inverted Index Storage Structure Using Subindexes and Large Objects for
     Tight Coupling of Information Retrieval with Database Management Systems

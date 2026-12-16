@@ -1,4 +1,52 @@
 - ISSN: null
+  authors: 한 욱신, 김 현지, 강 혁규
+  description: null
+  highlight: 0
+  image: null
+  info: 특허청, 특허등록번호 10-2770836, 등록일
+  is_co-corresponding_author: false
+  is_corresponding_author: false
+  link: https://patentimages.storage.googleapis.com/62/a7/bd/13ca67b7d3bc48/KR102770836B1.pdf
+  month: 2
+  title: 자연어 처리 시스템의 학습 데이터셋 증강 방법 
+  year: 2025
+- ISSN: null
+  authors: 한 욱신, 고 성윤, 이 태성
+  description: null
+  highlight: 0
+  image: null
+  info: 특허청, 특허등록번호 10-2651832, 등록일
+  is_co-corresponding_author: false
+  is_corresponding_author: false
+  link: https://patentimages.storage.googleapis.com/2b/10/2e/06aeedad461d7a/KR102651832B1.pdf
+  month: 3
+  title: 그래프 데이터 처리 방법 및 그래프 데이터 처리 장치
+  year: 2024
+- ISSN: null
+  authors: 한 욱신, 나 인혁, 강 혁규
+  description: null
+  highlight: 0
+  image: null
+  info: 특허청, 특허등록번호 10-2581782, 등록일
+  is_co-corresponding_author: false
+  is_corresponding_author: false
+  link: https://patentimages.storage.googleapis.com/5f/1e/53/8994ba960dbad6/KR102581782B1.pdf
+  month: 9
+  title: 자연어 질의를 QGM 질의로 변환하는 방법 및 장치
+  year: 2023
+- ISSN: null
+  authors: 한 욱신, 나 인혁, 강 혁규
+  description: null
+  highlight: 0
+  image: null
+  info: 특허청, 특허등록번호 10-2498403, 등록일
+  is_co-corresponding_author: false
+  is_corresponding_author: false
+  link: https://patentimages.storage.googleapis.com/e4/1f/c7/5d950dc353646d/KR102498403B1.pdf
+  month: 2
+  title: 자연어를 SQL로 변환하는 시스템을 위한 훈련 세트 수집 장치 및 그 방법
+  year: 2023
+- ISSN: null
   authors: 한 욱신, 나 인혁, 김 현지, 강 혁규
   description: null
   highlight: 0
@@ -18,34 +66,22 @@
   info: 특허청, 특허출원번호 10-2021-0172678, 출원일
   is_co-corresponding_author: false
   is_corresponding_author: false
-  link: null
+  link: https://patentimages.storage.googleapis.com/d4/53/90/768968df84dde9/KR20230084702A.pdf
   month: 12
   title: 전자 장치 및 이의 데이터 처리 방법과 분산 처리 시스템  
-  year: 2021
-- ISSN: null
-  authors: 한 욱신, 김 현지, 강 혁규
-  description: null
-  highlight: 0
-  image: null
-  info: 특허청, 특허출원번호 10-2021-0192460, 출원일
-  is_co-corresponding_author: false
-  is_corresponding_author: false
-  link: null
-  month: 12
-  title: 자연어 처리 시스템의 학습 데이터셋 증강 방법 
   year: 2021
 - ISSN: null
   authors: 한 욱신, 고 성윤
   description: null
   highlight: 0
   image: null
-  info: 특허청, 특허등록번호 10-2325057, 등록일
+  info: 특허청, 특허등록번호 10-2325047, 등록일
   is_co-corresponding_author: false
   is_corresponding_author: false
   link: https://drive.google.com/file/d/1tPgb5RHuUKT9Mjvhc2q4lWCPqUgZ2gjC/view?usp=sharing
   month: 11
   title: 그래프 데이터 처리 방법 및 그래프 데이터 처리 장치
-  year: 2021  
+  year: 2021
 - ISSN: null
   authors: 한 욱신, 강 혁규, 김 현지
   description: null
@@ -66,7 +102,7 @@
   info: 특허청, 특허출원번호 10-2021-0165278, 출원일
   is_co-corresponding_author: false
   is_corresponding_author: false
-  link: null
+  link: https://patentimages.storage.googleapis.com/c4/e0/88/382ab1d4a8cc70/KR20230077985A.pdf
   month: 11
   title: 질의 처리 가속 방법 및 장치  
   year: 2021
@@ -81,42 +117,6 @@
   link: https://drive.google.com/file/d/1Evz3e1mnYKHOj8igqx-5AwNbQFppU6q-/view?usp=sharing
   month: 7
   title: 신경망 기반 자연어로부터 SQL 질의 번역 시 사용되는 컬럼 및 테이블을 예측하는 방법
-  year: 2021 
-- ISSN: null
-  authors: 한 욱신, 고 성윤, 이 태성
-  description: null
-  highlight: 0
-  image: null
-  info: 특허청, 특허출원번호 10-2021-0081010, 출원일
-  is_co-corresponding_author: false
-  is_corresponding_author: false
-  link: null
-  month: 6
-  title: 그래프 데이터 처리 방법 및 그래프 데이터 처리 장치
-  year: 2021
-- ISSN: null
-  authors: 한 욱신, 나 인혁, 강 혁규
-  description: null
-  highlight: 0
-  image: null
-  info: 특허청, 특허출원번호 10-2021-0013642, 출원일
-  is_co-corresponding_author: false
-  is_corresponding_author: false
-  link: null
-  month: 1
-  title: 자연어를 SQL로 변환하는 시스템을 위한 훈련 세트 수집 장치 및 그 방법
-  year: 2021
-- ISSN: null
-  authors: 한 욱신, 나 인혁, 강 혁규
-  description: null
-  highlight: 0
-  image: null
-  info: 특허청, 특허출원번호 10-2021-0013643, 출원일
-  is_co-corresponding_author: false
-  is_corresponding_author: false
-  link: null
-  month: 1
-  title: 자연어 질의를 QGM 질의로 변환하는 방법 및 장치
   year: 2021
 - ISSN: null
   authors: 한 욱신, 이 정훈, 나 인혁, 김 민우, 신 승현, 김 소현, 김 민수
@@ -126,7 +126,7 @@
   info: 특허청, 특허출원번호 10-2021-0011087, 출원일
   is_co-corresponding_author: false
   is_corresponding_author: false
-  link: null
+  link: https://patentimages.storage.googleapis.com/0b/d1/e5/9475f1e345ef7c/KR20220107871A.pdf
   month: 1
   title: 문서-개체 그래프 생성 장치 및 방법, 부분 그래프 생성 장치 및 방법
   year: 2021
