@@ -1,4 +1,20 @@
 - ISSN: 2150-8097
+  authors: Yun, H., Kim, H., and Han, W.
+  description: null
+  highlight: 0
+  image: null
+  info: In 53rd Int'l Conf. on Very Large Data Bases (VLDB) / Proc. the VLDB Endowment
+    (PVLDB)
+  is_co-corresponding_author: true
+  is_corresponding_author: false
+  link: 
+  ppt: 
+  git: 
+  month: Aug.
+  title: 'From Search Knobs to Workload Depth: Workload-Calibrated ANNS Evaluation for Cross-Modal Retrieval [Experiment, Analysis & Benchmark]'
+  year: 2027
+
+- ISSN: 2150-8097
   authors: Ha, J., Park, Y., and Han, W.
   description: null
   highlight: 0
