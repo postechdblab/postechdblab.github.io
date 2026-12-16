@@ -191,6 +191,18 @@
       "name": "",
       "agency": "KRF",
       "search": "한국학술진흥재단"
+    },
+    "IITA IT R&D": {
+      "label": "IT Leading R&D Support Project",
+      "name": "",
+      "agency": "MIC / IITA",
+      "search": "정보통신부"
+    },
+    "Korea Gas": {
+      "label": "Korea Gas Corporation",
+      "name": "",
+      "agency": "KOGAS",
+      "search": "한국가스공사"
     }
   },
   "papers": {
@@ -1193,6 +1205,53 @@
         "project": "AITrc",
         "share": null,
         "source": "http://ieeexplore.ieee.org/xpls/abs_all.jsp?arnumber=884786"
+      }
+    ],
+    "pe139f2b43": [
+      {
+        "project": "KRF-2003-003-D00347",
+        "share": null,
+        "source": "https://www.researchgate.net/publication/221057993_An_XML_Storage_System_Using_Object-Relational_DBMSs_Syntax_Semantics_and_Implementation"
+      }
+    ],
+    "p8d6141a36": [
+      {
+        "project": "AITrc",
+        "share": null,
+        "source": "http://ac.els-cdn.com/S016412120400202X/1-s2.0-S016412120400202X-main.pdf?_tid=20e536a58b8c28ced451781e5f3180a7&acdnat=1336010761_4987ede379315ea3e7aac447f6470e02"
+      }
+    ],
+    "p04f4b33ce": [
+      {
+        "project": "AITrc",
+        "share": null,
+        "source": "http://ieeexplore.ieee.org/xpls/abs_all.jsp?arnumber=914880"
+      }
+    ],
+    "pbfebfd265": [
+      {
+        "project": "KI10033545",
+        "share": null,
+        "source": "http://dl.acm.org/citation.cfm?id=2064711"
+      },
+      {
+        "project": "NRF-2011-0016520",
+        "share": null,
+        "source": "http://dl.acm.org/citation.cfm?id=2064711"
+      }
+    ],
+    "pb556460d2": [
+      {
+        "project": "IITA IT R&D",
+        "share": null,
+        "source": "http://dl.acm.org/citation.cfm?id=1242715"
+      }
+    ],
+    "p7c751e156": [
+      {
+        "project": "Korea Gas",
+        "share": null,
+        "source": "http://dl.acm.org/citation.cfm?id=1777492"
       }
     ]
   }
