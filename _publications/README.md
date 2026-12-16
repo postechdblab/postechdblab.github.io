@@ -56,3 +56,4 @@
 - [v26.webp](https://vldb.org/2026/assets/img/logo_simple.webp)
 - [v27.webp](https://www.vldb.org/2027/assets/img/vldb2027-logo.webp)
 - [vldb.gif](https://www.vldb.org/images/logo.gif)
+- 왼쪽 로고: 학회 자체 로고가 없으면 `build.mjs`의 `hosts`에서 주관 학회나 출판사 로고를 정하고, 로고 밑에 약칭을 표시합니다. 그림은 `publications-new/marks/`에 있습니다.

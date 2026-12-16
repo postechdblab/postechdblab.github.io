@@ -46,7 +46,13 @@ function brand(r, badge, tint) {
   const logos={VLDB:'vldb.gif',SIGMOD:'sigmod.png',NeurIPS:'neuripsn.svg',ICML:'icml.svg',ICLR:'iclr.svg',KDD:'kdd2.png',
     'VLDB2027':'v27.webp','VLDB2026':'v26.webp','VLDB2024':'v24.png','ACL2025':'acl.png','EMNLP2025':'emnlp.png','EMNLP2026':'emnlp26.png','ICDE2026':'icde.png',ICDE:'icde24.png','ICDE2022':'icde22sq.png','ICDE2021':'icde21.jpg','PODS2023':'pods23.jpg','CVPR2023':'cvpr2023.svg','CVPR2022':'cvpr2022.png',AAAI:'aaai.png','BigData2025':'bigdata25.png','Middleware2021':'middleware21.png'};
   // Society or publisher logos. The venue's short name is printed below the logo.
-  const hosts={KIPS:'kips.jpg','KIPS DB':'kips.jpg',KMMS:'kmms.png',COMPSAC:'compsac.png',TKDE:'ieee.svg',ISI:'ieee.svg',CIKM:'acm.svg',DTMBIO:'acm.svg','BMC Bioinformatics':'bmc.svg','BMC MIDM':'bmc.svg','VLDB J.':'vldbj.png'};
+  const hosts={KIPS:'kips.jpg','KIPS DB':'kips.jpg',KMMS:'kmms.png',COMPSAC:'compsac.png',TKDE:'ieee.svg',ISI:'ieee.svg',CIKM:'acm.svg',DTMBIO:'acm.svg','BMC Bioinformatics':'bmc.svg','BMC MIDM':'bmc.svg','VLDB J.':'vldbj.png',
+    'KIISE':'kiise.png','KCC':'kiise.png','KSC':'kiise.png','KDBC':'kiise.png','KIISE DB':'kiise.png','KIISE 컴퓨팅':'kiise.png','정보과학회지':'kiise.png','데이터베이스 연구회지':'kiise.png','데이타베이스 연구':'kiise.png',
+    '한국콘텐츠학회':'kocon.png',
+    'Inf. Sci.':'elsevier.svg','JSS':'elsevier.svg','IST':'elsevier.svg',
+    'DASFAA':'springer.svg','ICIC':'springer.svg','Intell. Storage':'springer.svg','WWW J.':'springer.svg','DAPD':'springer.svg','MTAP':'springer.svg','GeoInformatica':'springer.svg',
+    'IJDMB':'inderscience.svg',
+    'BHI':'ieee.svg'};
   const host=hosts[badge];
   if(host){
     if(!fs.existsSync('../publications-new/marks/'+host))throw Error(host);

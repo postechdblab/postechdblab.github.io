@@ -519,5 +519,5 @@ html[data-theme=dark] .mark.m-neuripsn img{width:5.5rem}
 /* Society and publisher logos with the venue's short name */
 .mark.host{display:flex;flex-direction:column;align-items:center;justify-content:center;gap:.22rem;height:auto;min-height:3.06rem}
 .mark.host img,[data-theme=dark] .mark.host:not(.m-neuripsn) img{width:auto;height:auto;max-width:5.4rem;max-height:2.05rem}
-.mark.host span{font-size:.68rem;line-height:1.15;font-weight:600;color:#55565c;text-align:center}
+.mark.host span{font-size:.68rem;line-height:1.15;font-weight:600;color:#55565c;text-align:center;word-break:keep-all}
 @media(max-width:700px){.mark.host{align-items:flex-start;min-height:0}.mark.host img{max-height:1.7rem}.mark.host span{text-align:left}}
