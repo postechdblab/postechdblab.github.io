@@ -1,28 +1,35 @@
-<div class="navbar navbar-default navbar-fixed-top" role="navigation">
-	<div class="container-fluid">
-		<div class="navbar-header">
-			<button type="button" class="navbar-toggle collapsed" data-toggle="collapse"
-				data-target="#navbar-collapse-1" aria-expanded="false">
-				<span class="sr-only">Toggle navigation</span>
-				<span class="icon-bar"></span>
-				<span class="icon-bar"></span>
-				<span class="icon-bar"></span>
-			</button>
-			<a class="navbar-brand" href="https://www.postech.ac.kr/">
-				<img src="{{ site.url }}{{ site.baseurl }}/images/POSTECH3.png" alt="POSTECH Logo" style="height: 25px; vertical-align: middle; margin-right: 10px; margin-bottom: 2px; margin-top: 0px;">			
-			</a>
-
-			<a class="navbar-brand" href="{{ site.url }}{{ site.baseurl }}/" style="vertical-align: middle;">Data Systems Lab @ POSTECH</a>
+{% comment %} 모양은 /publications/ 의 머리글과 같게 유지한다(css/frame.css). {% endcomment %}
+{% assign here = page.url | remove: '.html' | append: '/' | replace: '//', '/' %}
+<header class="ds-header">
+	<div class="ds-wrap">
+		<div class="ds-identity">
+			<a href="https://www.postech.ac.kr/eng/" aria-label="POSTECH"><img src="{{ site.url }}{{ site.baseurl }}/publications/postech.svg" width="146" height="13" alt="POSTECH"></a>
+			<a class="ds-lab" href="{{ site.url }}{{ site.baseurl }}/">Data Systems Lab</a>
 		</div>
-		<div class="collapse navbar-collapse" id="navbar-collapse-1">
-			<ul class="nav navbar-nav navbar-right">
-				<li><a href="{{ site.url }}{{ site.baseurl }}/">Home</a></li>
-				<li><a href="{{ site.url }}{{ site.baseurl }}/news">News</a></li>
-				<li><a href="{{ site.url }}{{ site.baseurl }}/team">Team</a></li>
-				<li><a href="{{ site.url }}{{ site.baseurl }}/research">Research</a></li>
-				<li><a href="{{ site.url }}{{ site.baseurl }}/publications">Publications</a></li>
-				<li><a href="{{ site.url }}{{ site.baseurl }}/internship">Internship</a></li>
-			</ul>
+		<nav class="ds-nav" id="ds-nav" aria-label="Lab">
+			<a href="{{ site.url }}{{ site.baseurl }}/"{% if here == '/' %} aria-current="page"{% endif %}>Home</a>
+			<a href="{{ site.url }}{{ site.baseurl }}/news"{% if here == '/news/' %} aria-current="page"{% endif %}>News</a>
+			<a href="{{ site.url }}{{ site.baseurl }}/team/"{% if here == '/team/' %} aria-current="page"{% endif %}>Team</a>
+			<a href="{{ site.url }}{{ site.baseurl }}/research/"{% if here == '/research/' %} aria-current="page"{% endif %}>Research</a>
+			<a href="{{ site.url }}{{ site.baseurl }}/publications/">Publications</a>
+			<a href="{{ site.url }}{{ site.baseurl }}/internship"{% if here == '/internship/' %} aria-current="page"{% endif %}>Internship</a>
+		</nav>
+		<div class="ds-tools">
+		<button type="button" class="ds-tool" id="ds-theme" aria-label="Switch to dark mode"><svg class="ds-moon" viewBox="0 0 24 24" aria-hidden="true"><path d="M20.9 13.9A9.1 9.1 0 0 1 10.1 3.1 9.1 9.1 0 1 0 20.9 13.9Z"/></svg><svg class="ds-sun" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="4.5"/><path d="M12 1.6v2.2M12 20.2v2.2M1.6 12h2.2M20.2 12h2.2M4.6 4.6l1.6 1.6M17.8 17.8l1.6 1.6M19.4 4.6l-1.6 1.6M6.2 17.8l-1.6 1.6"/></svg></button>
+		<button type="button" class="ds-tool ds-menu" id="ds-menu" aria-label="Navigation menu" aria-expanded="false" aria-controls="ds-nav"><svg class="ds-bars" viewBox="0 0 24 24" aria-hidden="true"><path d="M3 5h18M3 12h18M3 19h18"/></svg><svg class="ds-x" viewBox="0 0 24 24" aria-hidden="true"><path d="m5 5 14 14M5 19 19 5"/></svg></button>
 		</div>
 	</div>
-</div>
+</header>
+<script>
+(function(){
+	var b=document.getElementById('ds-menu'),n=document.getElementById('ds-nav');
+	var t=document.getElementById('ds-theme'),r=document.documentElement;
+	function theme(d){r.dataset.theme=d?'dark':'light';t.title='Switch to '+(d?'light':'dark')+' mode';t.setAttribute('aria-label',t.title);}
+	theme(r.dataset.theme==='dark');
+	t.onclick=function(){theme(r.dataset.theme!=='dark');try{localStorage.setItem('dslab.theme',r.dataset.theme);}catch(e){}};
+	function set(o){n.classList.toggle('ds-open',o);b.setAttribute('aria-expanded',o);}
+	b.onclick=function(e){e.stopPropagation();set(!n.classList.contains('ds-open'));};
+	document.addEventListener('click',function(e){if(!n.contains(e.target))set(false);});
+	document.addEventListener('keydown',function(e){if(e.key==='Escape'&&n.classList.contains('ds-open')){set(false);b.focus();}});
+})();
+</script>
