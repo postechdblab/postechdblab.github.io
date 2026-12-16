@@ -15,6 +15,22 @@
   year: 2027
 
 - ISSN: 2150-8097
+  authors: Ha, J., Chung, Y., Caminal, H., Kamath, A., Özcan, F., Krishnamurthy, A., and Levy, H.
+  description: null
+  highlight: 0
+  image: null
+  info: In 53rd Int'l Conf. on Very Large Data Bases (VLDB) / Proc. the VLDB Endowment
+    (PVLDB)
+  is_co-corresponding_author: false
+  is_corresponding_author: false
+  link: https://arxiv.org/pdf/2610.22673
+  ppt: 
+  git: 
+  month: Aug.
+  title: 'The Case for TPU-Accelerated Analytical Query Processing'
+  year: 2027
+
+- ISSN: 2150-8097
   authors: Ha, J., Park, Y., and Han, W.
   description: null
   highlight: 0
