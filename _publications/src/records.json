@@ -1186,6 +1186,70 @@
     ]
   },
   {
+    "id": "pkr2991035",
+    "year": 2026,
+    "month": 7,
+    "section": "domestic-patents",
+    "title": "데이터베이스 성능 모니터링과 튜닝을 위한 주피터 노트북 기반 실험 데이터 분석 프레임워크 장치 및 방법",
+    "authors": "한 욱신, 이 유경, 하 정은",
+    "venue": "KR Patent",
+    "details": "지식재산처, 특허등록번호 10-2991035, 등록일, 2026년 7월",
+    "links": [
+      {
+        "label": "KIPRIS",
+        "url": "https://doi.org/10.8080/1020240067748"
+      }
+    ]
+  },
+  {
+    "id": "pkr2974257",
+    "year": 2026,
+    "month": 6,
+    "section": "domestic-patents",
+    "title": "질의 검색 결과 테이블을 자연어 응답 문장으로 변환하는 장치, 이를 위한 방법, 및 상기 장치를 포함하는 대화형 인터페이스 장치",
+    "authors": "한 욱신, 김 현지, 강 혁규",
+    "venue": "KR Patent",
+    "details": "지식재산처, 특허등록번호 10-2974257, 등록일, 2026년 6월",
+    "links": [
+      {
+        "label": "KIPRIS",
+        "url": "https://doi.org/10.8080/1020230138086"
+      }
+    ]
+  },
+  {
+    "id": "pkr2762593",
+    "year": 2025,
+    "month": 1,
+    "section": "domestic-patents",
+    "title": "프로퍼티 그래프 데이터 저장 방법 및 이를 위한 저장 장치",
+    "authors": "한 욱신, 고 진호, 이 태성",
+    "venue": "KR Patent",
+    "details": "특허청, 특허등록번호 10-2762593, 등록일, 2025년 1월",
+    "links": [
+      {
+        "label": "KIPRIS",
+        "url": "https://doi.org/10.8080/1020230180004"
+      }
+    ]
+  },
+  {
+    "id": "pkr2649076",
+    "year": 2024,
+    "month": 3,
+    "section": "domestic-patents",
+    "title": "GPU 기반 질의 처리 가속 방법 및 컴퓨팅 시스템",
+    "authors": "한 욱신, 이 태성, 김 경민, 홍 기재",
+    "venue": "KR Patent",
+    "details": "특허청, 특허등록번호 10-2649076, 등록일, 2024년 3월",
+    "links": [
+      {
+        "label": "KIPRIS",
+        "url": "https://doi.org/10.8080/1020230122562"
+      }
+    ]
+  },
+  {
     "id": "p3b7dbb967",
     "year": 2021,
     "month": 12,
