@@ -522,5 +522,5 @@ html[data-theme=dark] .mark.m-neuripsn img{width:5.5rem}
 .mark.host span{font-size:.68rem;line-height:1.15;font-weight:600;color:#55565c;text-align:center;word-break:keep-all}
 @media(max-width:700px){.mark.host{align-items:flex-start;min-height:0}.mark.host img{max-height:1.7rem}.mark.host span{text-align:left}}
 /* Talk, keynote and patent badges */
-.badge.sign{display:inline-flex;align-items:center;gap:.34rem;white-space:nowrap}
-.badge.sign .i{width:1.05rem;height:1.05rem;flex:none}
+.badge.sign{display:inline-flex;align-items:center;justify-content:center;gap:.24rem;padding-inline:.36rem;max-width:none;font-size:.79rem;white-space:nowrap}
+.badge.sign .i{width:.95rem;height:.95rem;flex:none}
