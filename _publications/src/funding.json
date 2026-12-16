@@ -203,6 +203,36 @@
       "name": "ChatRPA-based ERP Solution Utilizing MCP for Business Automation and Inventory Optimization in Fashion Brand Companies",
       "agency": "DIP / MSIT / Daegu Metropolitan City",
       "search": "패션 브랜드 기업 업무 자동화 재고 효율화 대구디지털혁신진흥원 25DIH-33"
+    },
+    "Microsoft-Subgraph": {
+      "label": "Subgraph Listing",
+      "name": "Efficient Subgraph Listing in a Massive Network",
+      "agency": "Microsoft",
+      "search": "매시브 네트워크에서 효율적인 서브그래프 리스팅 한국마이크로소프트"
+    },
+    "2013043490": {
+      "label": "Unstructured Big Data Analysis",
+      "name": "Development of Unstructured Big Data Analysis and Personalization Technology",
+      "agency": "NRF / MSIP",
+      "search": "비정형 빅 데이터 분석 및 개인화 기술 개발 차세대정보컴퓨팅 2013043490"
+    },
+    "Samsung-SNIC": {
+      "label": "Distributed Mining Algorithms",
+      "name": "Development of Mining Algorithms Using a Distributed Framework",
+      "agency": "Samsung Electronics",
+      "search": "SNIC 클러스터 산학 협력 삼성전자"
+    },
+    "Samsung-SDS-2020": {
+      "label": "Knowledge Inference Graphs",
+      "name": "A Graph Construction Method for Knowledge Inference",
+      "agency": "Samsung SDS",
+      "search": "지식 추론을 위한 그래프 구조 생성 방법 연구 삼성에스디에스"
+    },
+    "200803420100": {
+      "label": "Ontology Verification",
+      "name": "Ontology Verification and Ontology Instance Generation",
+      "agency": "MIC / IITA",
+      "search": "온톨로지 검증 및 온톨로지 기반 인스턴스 생성 정보통신선도기반기술개발사업 200803420100"
     }
   },
   "papers": {
@@ -1426,6 +1456,361 @@
         "share": null,
         "source": "http://ieeexplore.ieee.org/xpls/abs_all.jsp?arnumber=6470238&tag=1",
         "printed": "2012033242"
+      }
+    ],
+    "peeadbe7d3": [
+      {
+        "project": "RS-2024-00509258",
+        "share": null,
+        "source": null
+      }
+    ],
+    "p9483a09ef": [
+      {
+        "project": "RS-2018-II181398",
+        "share": null,
+        "source": null
+      }
+    ],
+    "p17e7c1b3c": [
+      {
+        "project": "RS-2024-00509258",
+        "share": null,
+        "source": null
+      }
+    ],
+    "p83c9cdc97": [
+      {
+        "project": "RS-2021-II210859",
+        "share": null,
+        "source": null
+      }
+    ],
+    "pa29e7edad": [
+      {
+        "project": "RS-2018-II181398",
+        "share": null,
+        "source": null
+      }
+    ],
+    "p7dbcc242b": [
+      {
+        "project": "RS-2018-II181398",
+        "share": null,
+        "source": null
+      }
+    ],
+    "p13b83496c": [
+      {
+        "project": "RS-2024-00415602",
+        "share": 30,
+        "source": null
+      },
+      {
+        "project": "RS-2024-00509258",
+        "share": 50,
+        "source": null
+      },
+      {
+        "project": "RS-2024-00454666",
+        "share": 20,
+        "source": null
+      }
+    ],
+    "p0dfeb6101": [
+      {
+        "project": "RS-2021-II210859",
+        "share": null,
+        "source": null
+      }
+    ],
+    "p316f9f7aa": [
+      {
+        "project": "RS-2024-00415602",
+        "share": 30,
+        "source": null
+      },
+      {
+        "project": "RS-2024-00509258",
+        "share": 50,
+        "source": null
+      },
+      {
+        "project": "RS-2024-00454666",
+        "share": 20,
+        "source": null
+      }
+    ],
+    "p922e84618": [
+      {
+        "project": "RS-2021-II210859",
+        "share": null,
+        "source": null
+      }
+    ],
+    "p17399877c": [
+      {
+        "project": "RS-2021-II210859",
+        "share": null,
+        "source": null
+      }
+    ],
+    "p95c9db2cf": [
+      {
+        "project": "Samsung-SNIC",
+        "share": null,
+        "source": null
+      }
+    ],
+    "pe4214c823": [
+      {
+        "project": "RS-2018-II181398",
+        "share": null,
+        "source": null
+      }
+    ],
+    "p95eab6c67": [
+      {
+        "project": "SRFC-IT1401-04",
+        "share": null,
+        "source": null
+      }
+    ],
+    "p3b7dbb967": [
+      {
+        "project": "RS-2018-II181398",
+        "share": null,
+        "source": null
+      }
+    ],
+    "p23f5116fe": [
+      {
+        "project": "Samsung-SNIC",
+        "share": null,
+        "source": null
+      }
+    ],
+    "pe99824123": [
+      {
+        "project": "RS-2018-II181398",
+        "share": null,
+        "source": null
+      }
+    ],
+    "p1d325a873": [
+      {
+        "project": "SRFC-IT1401-04",
+        "share": null,
+        "source": null
+      }
+    ],
+    "p9ef106685": [
+      {
+        "project": "RS-2018-II181398",
+        "share": null,
+        "source": null
+      }
+    ],
+    "p62b93279c": [
+      {
+        "project": "RS-2021-II210859",
+        "share": null,
+        "source": null
+      }
+    ],
+    "p2f901935e": [
+      {
+        "project": "RS-2018-II181398",
+        "share": null,
+        "source": null
+      }
+    ],
+    "p7ec37c679": [
+      {
+        "project": "SRFC-IT1401-53",
+        "share": null,
+        "source": null
+      }
+    ],
+    "p0336e3d59": [
+      {
+        "project": "RS-2018-II181398",
+        "share": null,
+        "source": null
+      }
+    ],
+    "p02545b293": [
+      {
+        "project": "RS-2018-II181398",
+        "share": null,
+        "source": null
+      }
+    ],
+    "pe11c90c95": [
+      {
+        "project": "Samsung-SDS-2020",
+        "share": null,
+        "source": null
+      }
+    ],
+    "pd0de88276": [
+      {
+        "project": "RS-2018-II181398",
+        "share": null,
+        "source": null
+      }
+    ],
+    "p3f2fa47d9": [
+      {
+        "project": "RS-2018-II181398",
+        "share": null,
+        "source": null
+      }
+    ],
+    "p4e83d3922": [
+      {
+        "project": "RS-2018-II181398",
+        "share": null,
+        "source": null
+      }
+    ],
+    "p27ceecefd": [
+      {
+        "project": "IITP-2015-R0346-15-1007",
+        "share": null,
+        "source": null
+      }
+    ],
+    "peeb3be6d3": [
+      {
+        "project": "NRF-2012M3C4A7033342",
+        "share": 5,
+        "source": null
+      },
+      {
+        "project": "NRF-2014R1A2A2A01004454",
+        "share": 25,
+        "source": null,
+        "printed": "2015021977"
+      },
+      {
+        "project": "IITP-2015-R0346-15-1007",
+        "share": 25,
+        "source": null
+      },
+      {
+        "project": "Microsoft-Subgraph",
+        "share": 45,
+        "source": null
+      }
+    ],
+    "pc48e6455f": [
+      {
+        "project": "NRF-2014R1A2A2A01004454",
+        "share": 33,
+        "source": null
+      },
+      {
+        "project": "IITP-2015-R0346-15-1007",
+        "share": 33,
+        "source": null,
+        "printed": "IITP-R0346-16-1007"
+      },
+      {
+        "project": "Microsoft-Subgraph",
+        "share": 34,
+        "source": null
+      }
+    ],
+    "pdc41a21f5": [
+      {
+        "project": "NRF-2012M3C4A7033342",
+        "share": 5,
+        "source": null
+      },
+      {
+        "project": "NRF-2014R1A2A2A01004454",
+        "share": 25,
+        "source": null,
+        "printed": "2015021977"
+      },
+      {
+        "project": "IITP-2015-R0346-15-1007",
+        "share": 25,
+        "source": null
+      },
+      {
+        "project": "Microsoft-Subgraph",
+        "share": 45,
+        "source": null
+      }
+    ],
+    "pfee756587": [
+      {
+        "project": "2013043490",
+        "share": null,
+        "source": null
+      }
+    ],
+    "p27dba2771": [
+      {
+        "project": "NRF-2012M3C4A7033342",
+        "share": 50,
+        "source": null,
+        "printed": "20130056"
+      },
+      {
+        "project": "NRF-2011-0016520",
+        "share": 50,
+        "source": null,
+        "printed": "2013030310"
+      }
+    ],
+    "pab1e83bbe": [
+      {
+        "project": "NRF-2011-0016520",
+        "share": null,
+        "source": null,
+        "printed": "201103460000"
+      }
+    ],
+    "pb0878df3d": [
+      {
+        "project": "KI10033545",
+        "share": null,
+        "source": null,
+        "printed": "201007360200"
+      }
+    ],
+    "pb3d2e8f08": [
+      {
+        "project": "KI10033545",
+        "share": null,
+        "source": null,
+        "printed": "201007360200"
+      }
+    ],
+    "pa4df7e33f": [
+      {
+        "project": "KI10033545",
+        "share": null,
+        "source": null,
+        "printed": "200907440200"
+      }
+    ],
+    "p15323269c": [
+      {
+        "project": "KI10033545",
+        "share": null,
+        "source": null,
+        "printed": "200907440200"
+      }
+    ],
+    "p617cbc07a": [
+      {
+        "project": "200803420100",
+        "share": null,
+        "source": null
       }
     ]
   }
