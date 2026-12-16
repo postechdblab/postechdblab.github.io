@@ -53,7 +53,7 @@ function brand(r, badge, tint) {
     'DASFAA':'springer.svg','ICIC':'springer.svg','Intell. Storage':'springer.svg','WWW J.':'springer.svg','DAPD':'springer.svg','MTAP':'springer.svg','GeoInformatica':'springer.svg',
     'IJDMB':'inderscience.svg',
     'BHI':'ieee.svg',
-    KIIT:'kiit.png',KOSMI:'kosmi.gif',JOT:'jot.png',CSSE:'crl.gif',IKE:'ike.png'};
+    KIIT:'kiit.png',KOSMI:'kosmi.gif',JOT:'jot.png','Telecom. Rev.':'skt.svg',CSSE:'crl.gif',IKE:'ike.png'};
   const host=hosts[badge];
   if(host){
     if(!fs.existsSync('../publications/marks/'+host))throw Error(host);
