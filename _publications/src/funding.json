@@ -203,6 +203,12 @@
       "name": "A Scalable Pipeline Data Processing Framework Using Database and Visualization Techniques",
       "agency": "KOGAS",
       "search": "한국가스공사"
+    },
+    "25DIH-33": {
+      "label": "ChatRPA-based ERP",
+      "name": "ChatRPA-based ERP Solution Utilizing MCP for Business Automation and Inventory Optimization in Fashion Brand Companies",
+      "agency": "DIP / MSIT / Daegu Metropolitan City",
+      "search": "패션 브랜드 기업 업무 자동화 재고 효율화 대구디지털혁신진흥원 25DIH-33"
     }
   },
   "papers": {
@@ -1252,6 +1258,171 @@
         "project": "Korea Gas",
         "share": null,
         "source": "http://dl.acm.org/citation.cfm?id=1777492"
+      }
+    ],
+    "p31d48483e": [
+      {
+        "project": "RS-2021-II210859",
+        "share": null,
+        "source": null
+      }
+    ],
+    "p3a7643699": [
+      {
+        "project": "25DIH-33",
+        "share": null,
+        "source": null
+      }
+    ],
+    "pb1e347ca8": [
+      {
+        "project": "RS-2018-II181398",
+        "share": null,
+        "source": null,
+        "printed": "2018-0-01398"
+      }
+    ],
+    "pffb76e5f4": [
+      {
+        "project": "RS-2021-II210859",
+        "share": null,
+        "source": null
+      }
+    ],
+    "pf901ec494": [
+      {
+        "project": "RS-2021-II210859",
+        "share": null,
+        "source": null
+      }
+    ],
+    "p65570a100": [
+      {
+        "project": "RS-2021-II210859",
+        "share": null,
+        "source": null
+      }
+    ],
+    "pe5ce202b3": [
+      {
+        "project": "RS-2021-II210859",
+        "share": null,
+        "source": null
+      }
+    ],
+    "p01a944fc3": [
+      {
+        "project": "RS-2024-00454666",
+        "share": null,
+        "source": null
+      }
+    ],
+    "p7360d3f72": [
+      {
+        "project": "RS-2021-II210859",
+        "share": null,
+        "source": null,
+        "printed": "2021-0-00859"
+      }
+    ],
+    "pf8c21bedb": [
+      {
+        "project": "RS-2021-II210859",
+        "share": null,
+        "source": null,
+        "printed": "2021-0-00859"
+      }
+    ],
+    "p65580a0d1": [
+      {
+        "project": "RS-2021-II210859",
+        "share": null,
+        "source": null,
+        "printed": "2021-0-00859"
+      }
+    ],
+    "p8085100de": [
+      {
+        "project": "RS-2021-II210859",
+        "share": null,
+        "source": null,
+        "printed": "2021-0-00859"
+      }
+    ],
+    "p1053234b7": [
+      {
+        "project": "RS-2018-II181398",
+        "share": 50,
+        "source": null,
+        "printed": "2018-0-01398"
+      },
+      {
+        "project": "RS-2019-II191906",
+        "share": 50,
+        "source": null,
+        "printed": "2019-0-01906"
+      }
+    ],
+    "pcff103165": [
+      {
+        "project": "RS-2021-II210859",
+        "share": null,
+        "source": null,
+        "printed": "2021-0-00859"
+      }
+    ],
+    "p18630ee57": [
+      {
+        "project": "RS-2021-II210859",
+        "share": null,
+        "source": null,
+        "printed": "2021-0-00859"
+      }
+    ],
+    "p789ef3fe8": [
+      {
+        "project": "RS-2021-II210859",
+        "share": null,
+        "source": null,
+        "printed": "2021-0-00859"
+      }
+    ],
+    "p65a878cbe": [
+      {
+        "project": "RS-2019-II191906",
+        "share": null,
+        "source": null,
+        "printed": "2019-0-01906"
+      }
+    ],
+    "paf367032b": [
+      {
+        "project": "RS-2021-II210859",
+        "share": null,
+        "source": null,
+        "printed": "2021-0-00859"
+      }
+    ],
+    "p0f01a605d": [
+      {
+        "project": "NRF-2017R1A2B3007116",
+        "share": null,
+        "source": null
+      }
+    ],
+    "p83b4c42d4": [
+      {
+        "project": "NRF-2017R1A2B3007116",
+        "share": null,
+        "source": null
+      }
+    ],
+    "p038bde859": [
+      {
+        "project": "RS-2018-II181398",
+        "share": null,
+        "source": null,
+        "printed": "2018-0-01398"
       }
     ]
   }
