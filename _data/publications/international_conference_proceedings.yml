@@ -7,7 +7,7 @@
   is_co-corresponding_author: true
   is_corresponding_author: false
   is_demo: false
-  link: 
+  link: https://dl.acm.org/doi/10.1145/3856320
   ppt: 
   month: June
   title: 'Cache Replacement in Direct-Access Cloud OLAP—An Experimental Comparison and Practical Guidance'
@@ -22,7 +22,7 @@
   is_co-corresponding_author: false
   is_corresponding_author: true
   is_demo: false
-  link: 
+  link: https://dl.acm.org/doi/10.1145/3837103
   ppt: https://drive.google.com/file/d/16gh8Ph4NR3YBBLebaEU2TouuqotdUefW/view?usp=sharing
   month: June
   title: 'CADENZA: Compiling Natural-Language Intent into Task-Specific Operator DAGs for Semantic Query Processing'
@@ -37,7 +37,7 @@
   is_co-corresponding_author: false
   is_corresponding_author: true
   is_demo: false
-  link: 
+  link: https://arxiv.org/pdf/2608.30468
   ppt: 
   month: December
   title: 'Hi-Q: Hierarchical Evidence-guided Query Refinement for Multi-Hop Question Answering'
@@ -52,7 +52,7 @@
   is_co-corresponding_author: true
   is_corresponding_author: false
   is_demo: false
-  link: 
+  link: https://arxiv.org/pdf/2608.23041
   ppt: 
   month: December
   title: 'AutoSaddler: Automatic Harness Optimization with Durable Updates from Agent Execution Traces'
@@ -67,7 +67,7 @@
   is_co-corresponding_author: false
   is_corresponding_author: true
   is_demo: false
-  link: 
+  link: https://aclanthology.org/2026.emnlp-main.2594.pdf
   ppt: 
   month: October
   title: 'TRACE: Table–Text Relationalization and Completion of Evidence for Coverage-Sensitive QA'
@@ -114,7 +114,7 @@
   is_co-corresponding_author: true
   is_corresponding_author: false
   is_demo: false
-  link: 
+  link: https://doi.org/10.1109/ICDE65706.2026.00158
   month: May
   title: 'Batcher: Learning to Construct Cost-Efficient Batches of Small Queries in Big Data Processing Platforms'
   year: 2026
@@ -916,7 +916,7 @@
   year: 2007
   
 - ISSN: null
-  authors: Kache, H., Han, W., Markl, V.,Raman, V., and Ewens, S.
+  authors: Kache, H., Han, W., Markl, V., Raman, V., and Ewens, S.
   description: null
   highlight: 0
   image: null
