@@ -591,8 +591,7 @@
   year: 2016
   
 - ISSN: null
-  authors: Lee, J., Shin, H., Park, C., Ko, S., Chun, Y., Noh, J., Stephan, W., and
-    Han, W.
+  authors: Lee, J., Shin, H., Park, C., Ko, S., Noh, J., Chuh, Y., Stephan, W., and Han, W.
   description: null
   highlight: 0
   image: null
@@ -626,7 +625,7 @@
   image: null
   info: In Proc. 21st ACM SIGKDD Conference on Knowledge Discovery and Data Mining,
     Sydney, Australia
-  is_co-corresponding_author: false
+  is_co-corresponding_author: true
   is_corresponding_author: false
   link: http://dl.acm.org/citation.cfm?id=2783322
   month: Aug.
@@ -640,7 +639,7 @@
   image: null
   info: In Proc. 40th Int'l conf. on Management of Data, ACM SIGMOD, Snowbird, Utah
   is_co-corresponding_author: false
-  is_corresponding_author: false
+  is_corresponding_author: true
   link: http://dl.acm.org/citation.cfm?id=2588563
   month: Jun.
   title: 'OPT: A New Framework for Overlapped and Parallel Triangulation in Large-scale
@@ -936,7 +935,7 @@
   image: null
   info: In Proc. IEEE Intelligence and Security Informatics Conf. (ISI 2006)
   is_co-corresponding_author: false
-  is_corresponding_author: false
+  is_corresponding_author: true
   link: http://dl.acm.org/citation.cfm?id=2107049
   month: May
   title: 'CC-GiST: Cache Conscious-Generalized Search Tree For Supporting Various

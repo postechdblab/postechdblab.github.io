@@ -1108,12 +1108,12 @@
   {
     "id": "p67b8d0148",
     "year": 2022,
-    "month": 5,
+    "month": 6,
     "section": "international-journals",
     "title": "Fast Subgraph Query Processing and Subgraph Matching via Static and Dynamic Equivalences",
     "authors": "Kim, H., Choi, Y., Park, K., Lin, X., Hong, S., and Han, W.",
     "venue": "VLDB J.",
-    "details": "The VLDB Journal, May 2022 (ISSN: 1066-8888) (Corresponding Author)",
+    "details": "The VLDB Journal, June 2022 (ISSN: 1066-8888) (Co-Corresponding Author)",
     "links": [
       {
         "label": "PDF",
@@ -1610,7 +1610,7 @@
     "title": "IDAR: Fast Supergraph Search Using DAG Integration",
     "authors": "Kim, H., Min, S., Park, K., Lin, X., Hong, S., and Han, W.",
     "venue": "VLDB",
-    "details": "In 46th Int’l Conf. on Very Large Data Bases (VLDB) / Proc. the VLDB Endowment (PVLDB), Vol. 13, No. 9, pp. 1456-1468, Aug. 2020 (ISSN: 2150-8097) (Corresponding Author)",
+    "details": "In 46th Int’l Conf. on Very Large Data Bases (VLDB) / Proc. the VLDB Endowment (PVLDB), Vol. 13, No. 9, pp. 1456-1468, Aug. 2020 (ISSN: 2150-8097) (Co-Corresponding Author)",
     "links": [
       {
         "label": "PDF",
@@ -2214,7 +2214,7 @@
     "month": 6,
     "section": "international-conference-proceedings",
     "title": "Hybrid Garbage Collection for Multi-Version Concurrency Control in SAP HANA",
-    "authors": "Lee, J., Shin, H., Park, C., Ko, S., Chun, Y., Noh, J., Stephan, W., and Han, W.",
+    "authors": "Lee, J., Shin, H., Park, C., Ko, S., Noh, J., Chuh, Y., Stephan, W., and Han, W.",
     "venue": "SIGMOD",
     "details": "In Proc. 42nd Int’l conf. on Management of Data, ACM SIGMOD, San Francisco, USA, Jun. 2016 (Corresponding Author)",
     "links": [
@@ -2329,7 +2329,7 @@
     "title": "Fast and Robust Parallel SGD Matrix Factorization",
     "authors": "Oh, J., Han, W., Yu, H., and Jiang, X.",
     "venue": "KDD",
-    "details": "In Proc. 21st ACM SIGKDD Conference on Knowledge Discovery and Data Mining, Sydney, Australia, Aug. 2015",
+    "details": "In Proc. 21st ACM SIGKDD Conference on Knowledge Discovery and Data Mining, Sydney, Australia, Aug. 2015 (Co-Corresponding Author)",
     "links": [
       {
         "label": "PDF",
@@ -2567,7 +2567,7 @@
     "title": "OPT: A New Framework for Overlapped and Parallel Triangulation in Large-scale Graphs",
     "authors": "Kim, J., Han, W., Lee, S., Park, K., and Yu, H.",
     "venue": "SIGMOD",
-    "details": "In Proc. 40th Int’l conf. on Management of Data, ACM SIGMOD, Snowbird, Utah, Jun. 2014",
+    "details": "In Proc. 40th Int’l conf. on Management of Data, ACM SIGMOD, Snowbird, Utah, Jun. 2014 (Corresponding Author)",
     "links": [
       {
         "label": "PDF",
@@ -3394,7 +3394,7 @@
     "month": 2,
     "section": "international-journals",
     "title": "Cost-Based Predictive Spatio-Temporal Join",
-    "authors": "Han, W., Kim, J., Lee, B., Tao, Y., and Markl, V.",
+    "authors": "Han, W., Kim, J., Lee, B., Tao, Y., Rantzau, R., and Markl, V.",
     "venue": "TKDE",
     "details": "IEEE Transactions on Knowledge and Data Engineering, Vol. 21, No. 2, pp. 220-233, Feb. 2009 (ISSN: 1041-4347)",
     "links": [
@@ -3616,7 +3616,7 @@
     "title": "CC-GiST: Cache Conscious-Generalized Search Tree For Supporting Various Fast Intelligent Applications",
     "authors": "Kim, W., Loh, W., and Han, W.",
     "venue": "ISI",
-    "details": "In Proc. IEEE Intelligence and Security Informatics Conf. (ISI 2006), May 2006",
+    "details": "In Proc. IEEE Intelligence and Security Informatics Conf. (ISI 2006), May 2006 (Corresponding Author)",
     "links": [
       {
         "label": "PDF",

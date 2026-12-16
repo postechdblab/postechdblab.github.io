@@ -148,10 +148,10 @@
   highlight: 0
   image: null
   info: The VLDB Journal
-  is_co-corresponding_author: false
-  is_corresponding_author: true
+  is_co-corresponding_author: true
+  is_corresponding_author: false
   link: https://dl.acm.org/doi/10.1007/s00778-022-00749-x
-  month: May
+  month: June
   title: 'Fast Subgraph Query Processing and Subgraph Matching via Static and Dynamic Equivalences'
   year: 2022
   
@@ -229,8 +229,8 @@
   image: null
   info: In 46th Int'l Conf. on Very Large Data Bases (VLDB) / Proc. the VLDB Endowment
     (PVLDB), Vol. 13, No. 9, pp. 1456-1468
-  is_co-corresponding_author: false
-  is_corresponding_author: true
+  is_co-corresponding_author: true
+  is_corresponding_author: false
   link: https://dl.acm.org/doi/10.14778/3397230.3397241
   month: Aug.
   title: 'IDAR: Fast Supergraph Search Using DAG Integration'
@@ -557,7 +557,7 @@
     Results Consistently'
   year: 2010
 - ISSN: 1041-4347
-  authors: Han, W., Kim, J., Lee, B., Tao, Y., and Markl, V.
+  authors: Han, W., Kim, J., Lee, B., Tao, Y., Rantzau, R., and Markl, V.
   description: null
   highlight: 0
   image: null
