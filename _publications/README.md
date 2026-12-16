@@ -31,7 +31,7 @@
 
 ## 사용한 리소스
 
-[POSTECH 대학 워드마크](https://commons.wikimedia.org/wiki/File:Postech_Logotype.svg)는 [학교의 공식 색상](https://www.postech.ac.kr/eng/about/logo.do)을 따릅니다. Inter 및 Source Serif 4 폰트의 라이선스는 publications/FONTS.txt에 있습니다. 상단 그래픽은 publications-new/wave.js에서 그립니다.
+[POSTECH 대학 워드마크](https://commons.wikimedia.org/wiki/File:Postech_Logotype.svg)는 [학교의 공식 색상](https://www.postech.ac.kr/eng/about/logo.do)을 따릅니다. Inter 및 Source Serif 4 폰트의 라이선스는 publications/FONTS.txt에 있습니다. 상단 그래픽은 publications/wave.js에서 그립니다.
 
 학회 로고는 각 게재처를 식별하기 위한 자료입니다. PODS는 2023년 SIGMOD/PODS 공동 행사의 표식을 사용합니다. 행사별 이미지가 없는 이전 ICDE 논문은 연도 없는 ICDE 워드마크를 사용합니다. 나머지 미확인 게재처는 약칭으로 표시합니다.
 
