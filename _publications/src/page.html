@@ -1,0 +1,173 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="robots" content="noindex, nofollow">
+  <meta name="description" content="Explore papers, patents, keynotes, and invited talks from the Data Systems Lab at POSTECH. Find publications by author, venue, and year.">
+  <title>Publications · Data Systems Lab at POSTECH</title>
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='7' fill='%23a61955'/%3E%3Cpath stroke='white' stroke-width='2' fill='none' d='M7 22 16 9 25 18M7 22l18-4'/%3E%3Cg fill='white'%3E%3Ccircle cx='7' cy='22' r='3'/%3E%3Ccircle cx='16' cy='9' r='4'/%3E%3Ccircle cx='25' cy='18' r='3'/%3E%3C/g%3E%3C/svg%3E">
+  <script>try{if(localStorage.getItem('dslab.theme')==='dark')document.documentElement.dataset.theme='dark'}catch{}</script>
+  <link rel="stylesheet" href="archive.css">
+  <noscript><style>.interactive,.act,.tabs,.toolbar,.counts button,.tool{display:none!important}.row .details,#main-nav{display:flex}.year-label{cursor:default}.year-label svg{display:none}.row h3 a{pointer-events:none}.hero{background:#fef3f7}</style></noscript>
+</head>
+<body id="top">
+  {{sprite}}
+  <a class="skip" href="#archive">Skip to publications</a>
+  <header>
+    <div class="wrap header-inner">
+      <div class="identity">
+        <a href="https://www.postech.ac.kr/eng/" aria-label="POSTECH"><img src="postech.svg" width="146" height="13" alt="POSTECH"></a>
+        <a class="lab" href="https://dslab.postech.ac.kr/">Data Systems Lab</a>
+      </div>
+      <nav id="main-nav" aria-label="Lab">
+        <a href="https://dslab.postech.ac.kr/">Home</a>
+        <a href="https://dslab.postech.ac.kr/news">News</a>
+        <a href="https://dslab.postech.ac.kr/team/">Team</a>
+        <a href="https://dslab.postech.ac.kr/research/">Research</a>
+        <a href="#top" aria-current="page">Publications</a>
+        <a href="https://dslab.postech.ac.kr/internship">Internship</a>
+      </nav>
+      <div class="tools interactive">
+        <button class="tool" id="theme" aria-label="Switch to dark mode">[[moon]][[sun]]</button>
+        <button class="tool" id="mobile-menu" aria-label="Navigation menu" aria-expanded="false" aria-controls="main-nav">[[menu]][[close]]</button>
+      </div>
+    </div>
+  </header>
+  <main>
+    <div class="hero">
+      <canvas id="art" aria-hidden="true"></canvas>
+      <div class="wrap">
+        <div class="eyebrow">Research archive</div>
+        <h1>Publications</h1>
+        <div class="counts">{{counts}}</div>
+      </div>
+    </div>
+    <div class="wrap" id="archive">
+      <div class="tabs">
+        <div class="kinds" role="group" aria-label="Publication type">
+          <button data-kind="paper" aria-pressed="true">International<span class="wide"> papers</span><span class="total">{{intl}}</span></button>
+          <button data-kind="domestic" aria-pressed="false" title="국내 논문">Domestic<span class="wide"> papers</span><span class="total">{{domestic}}</span></button>
+          <button data-kind="patent" aria-pressed="false">Patents</button>
+          <button data-kind="talk" aria-pressed="false">Talks</button>
+
+        </div>
+        <div class="tab-tools">
+          <button id="highlights" aria-label="Research highlights">[[chart]]<span>Highlights</span></button>
+          <button id="saved" aria-label="Saved publications" aria-pressed="false">[[bookmark]]<span>Saved</span><b hidden></b></button>
+        </div>
+      </div>
+      <div class="toolbar" role="search">
+        <div class="searchbox">
+          [[search]]<input type="search" id="query" autocomplete="off" placeholder="Search title, author, or project" aria-label="Search by title, author, venue, project name, or grant number" aria-keyshortcuts="/">
+          <kbd>/</kbd><button class="tool" id="clear-search" aria-label="Clear search" hidden>[[close]]</button>
+        </div>
+        <div class="pick year-pick">
+          <button class="control" id="year-select" aria-controls="year-options" aria-expanded="false">[[cal]]<span>All years</span>[[down]]</button>
+          <div class="popup" id="year-options" hidden><div class="choices" role="group" aria-label="Year"></div></div>
+        </div>
+        <div class="pick venue-pick">
+          <button class="control" id="venue-select" aria-controls="venue-options" aria-expanded="false">[[venue]]<span>All venues</span>[[down]]</button>
+          <div class="popup" id="venue-options" hidden>
+            <label class="venue-search">[[search]]<input type="search" autocomplete="off" placeholder="Find a venue" aria-label="Find a venue"></label>
+            <div class="choices" role="group" aria-label="Venue"></div>
+          </div>
+        </div>
+        <div class="pick project-pick">
+          <button class="control" id="project-select" aria-controls="project-options" aria-expanded="false">[[project]]<span>All projects</span>[[down]]</button>
+          <div class="popup" id="project-options" hidden>
+            <label class="venue-search">[[search]]<input type="search" autocomplete="off" placeholder="Project name or grant ID" aria-label="Search projects and grant numbers"></label>
+            <div class="choices" role="group" aria-label="Funding projects"></div>
+            <p>Based on available acknowledgments and funding records, including those of co-authors.</p>
+          </div>
+        </div>
+        <div class="pick more-pick">
+          <button class="control" id="filter-select" aria-label="Filters" aria-controls="filter-options" aria-expanded="false">[[filter]]Filters<b hidden></b></button>
+          <div class="popup" id="filter-options" hidden>
+            <div class="filter-title"><strong>Filters</strong><button class="text-btn" id="reset-more">Reset</button></div>
+            <fieldset class="paper-filters"><legend>Paper type</legend>
+              <label class="select"><select id="paper-type" aria-label="Paper type"><option value="">Conferences &amp; journals</option><option value="conference">Conference papers</option><option value="journal">Journal articles</option></select>[[down]]</label>
+            </fieldset>
+            <fieldset class="paper-filters"><legend>Author role</legend>
+              <label class="select"><select id="role-filter" aria-label="Author role"><option value="">All roles</option><option value="corresponding">Corresponding author</option><option value="co">Co-corresponding author</option></select>[[down]]</label>
+            </fieldset>
+            <fieldset><legend>Collection</legend>
+              <label class="select"><select id="collection" aria-label="Collection"><option value="">All collections</option>{{collections}}</select>[[down]]</label>
+            </fieldset>
+            <fieldset><legend>Available materials</legend>
+              <div class="materials">
+                <label><input type="checkbox" value="PDF">Paper / PDF</label>
+                <label><input type="checkbox" value="Code">Code</label>
+                <label><input type="checkbox" value="Slides">Slides</label>
+                <label><input type="checkbox" value="Video">Video</label>
+                <label><input type="checkbox" value="Poster">Poster</label>
+              </div>
+            </fieldset>
+            <button id="apply-filters" class="action primary">Show results</button>
+          </div>
+        </div>
+      </div>
+      <div id="summary" class="interactive" hidden><span></span><div id="chips"></div><button class="text-btn" id="reset">Clear all</button></div>
+      <div class="feed">
+        <div class="pick sort-pick interactive">
+          <button id="sort-select" aria-label="Sort by date, newest first" aria-controls="sort-options" aria-expanded="false">[[sort]]<span>Newest first</span>[[down]]</button>
+          <div class="popup" id="sort-options" hidden><div class="choices" role="group" aria-label="Sort by date"></div></div>
+        </div>
+        <div id="results">{{rows}}</div>
+        <section class="empty" hidden>
+          <div>[[search]][[bookmark]]</div>
+          <h2></h2><p></p>
+          <button class="action primary">Clear filters</button>
+        </section>
+      </div>
+      <div class="end-links">
+        <a href="https://dslab.postech.ac.kr/internship">Research internships</a>
+        <a href="#top">Back to top</a>
+      </div>
+    </div>
+  </main>
+  <footer>
+    <div class="wrap">
+      <div><a class="lab" href="https://dslab.postech.ac.kr/">Data Systems Lab</a><p>© POSTECH</p></div>
+      <address>Engineering Building 2, Room 202<br>77 Cheongam-ro, Nam-gu, Pohang, Republic of Korea</address>
+      <div><a href="mailto:wshan@dblab.postech.ac.kr">wshan@dblab.postech.ac.kr</a><br><a href="https://www.postech.ac.kr/kor/usage-guide/privacy_policy.do">Privacy policy</a></div>
+    </div>
+  </footer>
+  <a class="to-top interactive" href="#archive" aria-label="Back to filters" hidden>[[filter]]</a>
+  <dialog id="record" aria-labelledby="paper-title" class="sheet">
+    <div class="modal-head"><div class="paper-info"></div><button class="tool" data-close aria-label="Close publication" autofocus>[[close]]</button></div>
+    <h2 id="paper-title"></h2>
+    <p class="authors"></p>
+    <p class="details"></p>
+    <div class="verified-role" hidden></div>
+    <div class="paper-actions">
+      <div class="resources"></div>
+      <button class="text-btn" id="copy-link">[[link]]Copy link</button>
+      <button class="text-btn bookmark" aria-pressed="false">[[bookmark]]<span>Save</span></button>
+    </div>
+    <div class="funding-details"></div>
+    <section id="citation">
+      <div class="cite-tools">
+        <div role="group" aria-label="Citation format"><button data-format="bibtex" aria-pressed="true">BibTeX</button><button data-format="text" aria-pressed="false">Plain text</button></div>
+        <button class="tool" id="download-bib" aria-label="Download BibTeX" title="Download BibTeX">[[download]]</button>
+      </div>
+      <pre tabindex="0" id="entry"></pre>
+      <button id="copy-cite" class="action primary">[[copy]]<span>Copy BibTeX</span></button>
+    </section>
+  </dialog>
+  <dialog id="insights" class="sheet" aria-labelledby="insight-title">
+    <div class="modal-head"><div class="eyebrow">Group highlights</div><button class="tool" data-close aria-label="Close highlights" autofocus>[[close]]</button></div>
+    <h2 id="insight-title">Database research</h2>
+    <p>Select a year to explore papers from three flagship database conferences.</p>
+    <div class="legend"><span>SIGMOD</span><span>VLDB</span><span>ICDE</span></div>
+    <div class="chart"></div>
+    <button class="action" id="all-flagship">Browse all three venues</button>
+    <div class="internship"><h3>Undergraduate research</h3><p>Interested in big data, data management, or database systems? Work with our team through a research internship at POSTECH.</p><a class="text-btn" href="https://dslab.postech.ac.kr/internship">Explore internships</a></div>
+  </dialog>
+  <div class="toast" role="status" hidden></div><span class="sr" role="status" id="announcement"></span>
+  <script type="application/json" id="funding">{{funding}}</script>
+  <script src="wave.js"></script>
+  <script src="citations.js"></script>
+  <script src="archive.js"></script>
+</body>
+</html>

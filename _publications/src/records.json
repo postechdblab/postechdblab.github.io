@@ -1,0 +1,3898 @@
+[
+  {
+    "id": "p233f426b3",
+    "year": 2027,
+    "month": 8,
+    "section": "international-journals",
+    "title": "From Search Knobs to Workload Depth: Workload-Calibrated ANNS Evaluation for Cross-Modal Retrieval",
+    "authors": "Yun, H., Kim, H., and Han, W.",
+    "venue": "VLDB",
+    "details": "In 53rd Int’l Conf. on Very Large Data Bases (VLDB) / Proc. the VLDB Endowment (PVLDB), Aug. 2027 (ISSN: 2150-8097) (Co-Corresponding Author)",
+    "links": []
+  },
+  {
+    "id": "pb8b4ab419",
+    "year": 2027,
+    "month": 8,
+    "section": "international-journals",
+    "title": "The Case for TPU-Accelerated Analytical Query Processing",
+    "authors": "Ha, J., Chung, Y., Caminal, H., Kamath, A., Özcan, F., Krishnamurthy, A., and Levy, H.",
+    "venue": "VLDB",
+    "details": "In 53rd Int’l Conf. on Very Large Data Bases (VLDB) / Proc. the VLDB Endowment (PVLDB), Aug. 2027 (ISSN: 2150-8097)",
+    "links": []
+  },
+  {
+    "id": "pe106faee2",
+    "year": 2027,
+    "month": 6,
+    "section": "international-conference-proceedings",
+    "title": "Cache Replacement in Direct-Access Cloud OLAP—An Experimental Comparison and Practical Guidance",
+    "authors": "Yoon, T., Lee, T., Lee, J., Kim, K., Tak, B., and Han, W.",
+    "venue": "SIGMOD",
+    "details": "In Proc., 53rd Int’l Conf. on Management of Data, ACM SIGMOD, Huntington Beach, CA, USA, June 2027 (Corresponding Author)",
+    "links": []
+  },
+  {
+    "id": "p96f3137ff",
+    "year": 2027,
+    "month": 6,
+    "section": "international-conference-proceedings",
+    "title": "CADENZA: Compiling Natural-Language Intent into Task-Specific Operator DAGs for Semantic Query Processing",
+    "authors": "Ha, J., Park, Y., and Han, W.",
+    "venue": "SIGMOD",
+    "details": "In Proc., 53rd Int’l Conf. on Management of Data, ACM SIGMOD, Huntington Beach, CA, USA, June 2027 (Corresponding Author)",
+    "links": [
+      {
+        "label": "Slides",
+        "url": "https://drive.google.com/file/d/16gh8Ph4NR3YBBLebaEU2TouuqotdUefW/view?usp=sharing"
+      }
+    ]
+  },
+  {
+    "id": "pe313859c9",
+    "year": 2026,
+    "month": 12,
+    "section": "international-conference-proceedings",
+    "title": "Hi-Q: Hierarchical Evidence-guided Query Refinement for Multi-Hop Question Answering",
+    "authors": "Kim, J., Park, S., and Han, W.",
+    "venue": "NeurIPS",
+    "details": "In Proc., 40th Annual Conference on Neural Information Processing Systems, NeurIPS, Sydney, Australia, December 2026 (Corresponding Author)",
+    "links": []
+  },
+  {
+    "id": "pd403abcd1",
+    "year": 2026,
+    "month": 12,
+    "section": "international-conference-proceedings",
+    "title": "AutoSaddler: Automatic Harness Optimization with Durable Updates from Agent Execution Traces",
+    "authors": "Park, S., Kim, W., Tan, R., Zhang, J., Han, W., Gao, P., Park, C., Lin, Q., Rajmohan, S., and Zhang, D.",
+    "venue": "NeurIPS",
+    "details": "In Proc., 40th Annual Conference on Neural Information Processing Systems, NeurIPS, Sydney, Australia, December 2026 (Co-Corresponding Author)",
+    "links": []
+  },
+  {
+    "id": "p6f41a02ac",
+    "year": 2026,
+    "month": 10,
+    "section": "international-conference-proceedings",
+    "title": "TRACE: Table–Text Relationalization and Completion of Evidence for Coverage-Sensitive QA",
+    "authors": "Cha, S., Park, S., and Han, W.",
+    "venue": "EMNLP",
+    "details": "In Proc., the 2026 Conference on Empirical Methods in Natural Language Processing, EMNLP, Budapest, Hungary, October 2026 (Corresponding Author)",
+    "links": []
+  },
+  {
+    "id": "peeadbe7d3",
+    "year": 2026,
+    "month": 9,
+    "section": "international-patents",
+    "title": "Method of Processing User Query and Retrieval Apparatus for Executing the Same",
+    "authors": "Wook-Shin Han and Joohyung Yun",
+    "venue": "US App.",
+    "details": "U.S. App No. 19/801,367, Sep. 2026",
+    "links": []
+  },
+  {
+    "id": "p04dc926df",
+    "year": 2026,
+    "month": 8,
+    "section": "international-journals",
+    "title": "CADENZA in Action: Breaking the Monolith with Intent-Dependent Plan Spaces for Semantic Queries",
+    "authors": "Ha, J., Park, Y., and Han, W.",
+    "venue": "VLDB",
+    "details": "In 52nd Int’l Conf. on Very Large Data Bases (VLDB) / Proc. the VLDB Endowment (PVLDB), Aug. 2026 (Demo) (ISSN: 2150-8097) (Corresponding Author)",
+    "links": [
+      {
+        "label": "PDF",
+        "url": "https://drive.google.com/file/d/19AQ4dpsoE5WwBpdpR_eQVNy5-_MDW_Nw/view?usp=sharing"
+      },
+      {
+        "label": "Video",
+        "url": "https://youtu.be/nGlYnVEuqNk"
+      },
+      {
+        "label": "Code",
+        "url": "https://github.com/postechdblab/CADENZA"
+      }
+    ]
+  },
+  {
+    "id": "p42af109f4",
+    "year": 2026,
+    "month": 8,
+    "section": "international-journals",
+    "title": "TurboLynx in Action: A Schemaless Graph Engine for General-Purpose Analytics",
+    "authors": "Lee, T., Ha, J., Tak, B., and Han, W.",
+    "venue": "VLDB",
+    "details": "In 52nd Int’l Conf. on Very Large Data Bases (VLDB) / Proc. the VLDB Endowment (PVLDB), Aug. 2026 (Demo) (ISSN: 2150-8097) (Corresponding Author)",
+    "links": [
+      {
+        "label": "PDF",
+        "url": "https://drive.google.com/file/d/1dpDQcC8QYWoLG_ox_x1bHjVvR9mrUCUS/view?usp=sharing"
+      },
+      {
+        "label": "Video",
+        "url": "https://www.youtube.com/watch?v=DwdaBWL3cWs"
+      },
+      {
+        "label": "Code",
+        "url": "https://github.com/postechdblab/TurboLynx-Demo"
+      }
+    ]
+  },
+  {
+    "id": "p21b6e3223",
+    "year": 2026,
+    "month": 8,
+    "section": "international-journals",
+    "title": "TurboLynx: Schemaless Graph Engine Strikes Back for General-Purpose Analytics",
+    "authors": "Lee, T., Ha, J., Tak, B., and Han, W.",
+    "venue": "VLDB",
+    "details": "In 52nd Int’l Conf. on Very Large Data Bases (VLDB) / Proc. the VLDB Endowment (PVLDB), Aug. 2026 (ISSN: 2150-8097) (Co-Corresponding Author)",
+    "links": [
+      {
+        "label": "PDF",
+        "url": "https://dlnext.acm.org/doi/10.14778/3797919.3797932"
+      },
+      {
+        "label": "Slides",
+        "url": "https://drive.google.com/file/d/1rDGDhtoFKQVLpMLSUioMRc6X09UPiLk-/view?usp=sharing"
+      },
+      {
+        "label": "Code",
+        "url": "https://github.com/turbolynx-dslab/TurboLynx"
+      }
+    ]
+  },
+  {
+    "id": "p7639fde23",
+    "year": 2026,
+    "month": 7,
+    "section": "international-conference-proceedings",
+    "title": "Bring My Cup! Personalizing Vision-Language-Action Models with Visual Attentive Prompting",
+    "authors": "Lee, S., Mo, S., and Han, W.",
+    "venue": "ICML",
+    "details": "In Proc., 43rd International Conference on Machine Learning, ICML, Seoul, South Korea, July 2026 (Co-Corresponding Author)",
+    "links": [
+      {
+        "label": "PDF",
+        "url": "https://drive.google.com/file/d/1QeKZwEmCa3MFmJOTKW-qhUt1fmayCOhP/view?usp=sharing"
+      },
+      {
+        "label": "Slides",
+        "url": "https://drive.google.com/file/d/19_SJPEExhSukVLW8tJWv1Be2_JPcuVU-/view?usp=drive_link"
+      },
+      {
+        "label": "Code",
+        "url": "https://github.com/Leesangoh/VAP"
+      }
+    ]
+  },
+  {
+    "id": "pa39c51baf",
+    "year": 2026,
+    "month": 7,
+    "section": "international-conference-proceedings",
+    "title": "FAILURE IS FEEDBACK: History-Aware Backtracking for Agentic Traversal in Multimodal Graphs",
+    "authors": "Yun, J., Lee, D., and Han, W.",
+    "venue": "ICML",
+    "details": "In Proc., 43rd International Conference on Machine Learning, ICML, Seoul, South Korea, July 2026 (Corresponding Author)",
+    "links": [
+      {
+        "label": "PDF",
+        "url": "https://drive.google.com/file/d/1IxaHY6YUZbmT4psG-2oRVzIqNPhgb1ZM/view?usp=sharing"
+      },
+      {
+        "label": "Slides",
+        "url": "https://docs.google.com/presentation/d/1_Y8NjO9HLK75uBY-6IGF_WvJ4EJz2b_8/edit?usp=drivesdk&ouid=107893369645455108100&rtpof=true&sd=true"
+      },
+      {
+        "label": "Code",
+        "url": "https://github.com/joohyung00/failure_is_feedback"
+      }
+    ]
+  },
+  {
+    "id": "p3d8c6d809",
+    "year": 2026,
+    "month": 5,
+    "section": "international-conference-proceedings",
+    "title": "Batcher: Learning to Construct Cost-Efficient Batches of Small Queries in Big Data Processing Platforms",
+    "authors": "Park, Y., Lee, T., Tak, B., and Han, W.",
+    "venue": "ICDE",
+    "details": "In Proc., 42nd IEEE International Conference on Data Engineering, IEEE ICDE, Montreal, Canada, May 2026 (Corresponding Author)",
+    "links": []
+  },
+  {
+    "id": "p9483a09ef",
+    "year": 2026,
+    "month": 5,
+    "section": "international-patents",
+    "title": "Method and Device for Detecting Anomaly in Log Data",
+    "authors": "Wook-Shin Han, Hyukkyu Kang, and Sungho Park",
+    "venue": "US Patent",
+    "details": "U.S. Patent No. 12,632,440 B2, May 2026",
+    "links": []
+  },
+  {
+    "id": "p17e7c1b3c",
+    "year": 2026,
+    "month": 5,
+    "section": "international-patents",
+    "title": "Method of Processing User Query and Retrieval Apparatus for Executing the Same",
+    "authors": "Wook-Shin Han and Joohyung Yun",
+    "venue": "PCT",
+    "details": "App No. PCT/KR2026/006317, May 2026",
+    "links": []
+  },
+  {
+    "id": "pda8e54432",
+    "year": 2026,
+    "month": 4,
+    "section": "international-conference-proceedings",
+    "title": "SPARTA: Scalable and Principled Benchmark of Tree-Structured Multi-hop QA over Text and Tables",
+    "authors": "Park, S., Kim, J., and Han, W.",
+    "venue": "ICLR",
+    "details": "In Proc., 14th International Conference on Learning Representations, ICLR, Rio de Janeiro, Brazil, April 2026 (Corresponding Author)",
+    "links": [
+      {
+        "label": "PDF",
+        "url": "https://openreview.net/pdf?id=8KE9qvKhM4"
+      },
+      {
+        "label": "Poster",
+        "url": "https://iclr.cc/media/PosterPDFs/ICLR%202026/10011215.png?t=1771766164.126033"
+      },
+      {
+        "label": "Code",
+        "url": "https://github.com/pshlego/SPARTA"
+      }
+    ]
+  },
+  {
+    "id": "p83c9cdc97",
+    "year": 2026,
+    "month": 4,
+    "section": "international-patents",
+    "title": "Method and Apparatus for Optimizing Query of Graph Database, and Graph Database System Including Same",
+    "authors": "Wook-Shin Han, Taesung Lee, and Jaehyun Ha",
+    "venue": "US App.",
+    "details": "U.S. App No. 19/583,636, Apr. 2026",
+    "links": []
+  },
+  {
+    "id": "pc3b5d8aad",
+    "year": 2026,
+    "month": 4,
+    "section": "keynotes",
+    "title": "The Long Journey from Subgraphs to Autonomous Agents: Evolution of Graph Intelligence",
+    "authors": "",
+    "venue": "DASFAA",
+    "details": "the 31st International Conference on Database Systems for Advanced Applications (DASFAA), Jeju, Korea, April 2026",
+    "links": []
+  },
+  {
+    "id": "p6af9f7958",
+    "year": 2026,
+    "month": 4,
+    "section": "keynotes",
+    "title": "The Long Journey from Subgraphs to Autonomous Agents: Evolution of Graph Intelligence",
+    "authors": "",
+    "venue": "Data Intelligence",
+    "details": "Data Intelligence Workshop, Korea, April 2026",
+    "links": []
+  },
+  {
+    "id": "pa29e7edad",
+    "year": 2026,
+    "month": 1,
+    "section": "international-patents",
+    "title": "Method for Enhancing Learning Data Set in Natural Language Processing System",
+    "authors": "Wook-Shin Han, Hyukkyu Kang, and Hyeonji Kim",
+    "venue": "US Patent",
+    "details": "U.S. Patent No. 12,530,344 B2, Jan. 2026",
+    "links": [
+      {
+        "label": "PDF",
+        "url": "https://drive.google.com/file/d/1acK2X_hJJDXt3i4AMDLeGagjV37xdgaq/view?usp=sharing"
+      }
+    ]
+  },
+  {
+    "id": "p79f39cd62",
+    "year": 2025,
+    "month": 12,
+    "section": "international-conference-proceedings",
+    "title": "MAD: Multimodal Framework for Adaptive Time-Series Anomaly Detection",
+    "authors": "Seok, J. and Han, W.",
+    "venue": "BigData",
+    "details": "In Proc., the 13th IEEE International Conference on Big Data, IEEE BigData, Macau SAR, China, December 2025 (Corresponding Author)",
+    "links": [
+      {
+        "label": "PDF",
+        "url": "https://ieeexplore.ieee.org/document/11402523"
+      },
+      {
+        "label": "Slides",
+        "url": "https://drive.google.com/file/d/1mSXaDNrZxN4x3ZoRuokZqOjL5dv83y_P/view?usp=sharing"
+      },
+      {
+        "label": "Code",
+        "url": "https://github.com/seokjeongeum/MAD"
+      }
+    ]
+  },
+  {
+    "id": "p7dbcc242b",
+    "year": 2025,
+    "month": 12,
+    "section": "international-patents",
+    "title": "Apparatus and Method for Processing Natural Language Query about Relational Database Using Transformer Neural Network",
+    "authors": "Wook-Shin Han, Hyukkyu Kang, and Hyeonji Kim",
+    "venue": "US Patent",
+    "details": "U.S. Patent No. 12,505,098 B2, Dec. 2025",
+    "links": [
+      {
+        "label": "PDF",
+        "url": "https://drive.google.com/file/d/1vzzbwZqaECb9094IshRRVUm7WM4mRlb9/view?usp=sharing"
+      }
+    ]
+  },
+  {
+    "id": "p9f14f77cc",
+    "year": 2025,
+    "month": 11,
+    "section": "international-conference-proceedings",
+    "title": "SAFE: Schema-Driven Approximate Distance Join for Efficient Knowledge Graph Querying",
+    "authors": "Lee, S., Park, S., and Han, W.",
+    "venue": "EMNLP",
+    "details": "In Proc., the 2025 Conference on Empirical Methods in Natural Language Processing, EMNLP, Suzhou, China, November 2025 (Corresponding Author)",
+    "links": [
+      {
+        "label": "PDF",
+        "url": "https://aclanthology.org/2025.emnlp-main.883/"
+      },
+      {
+        "label": "Slides",
+        "url": "https://drive.google.com/file/d/1Ba1w28YaXV7LkBz7SdIWvA8RRnviSOLA/view?usp=sharing"
+      },
+      {
+        "label": "Code",
+        "url": "https://github.com/Leesangoh/SAGE"
+      }
+    ]
+  },
+  {
+    "id": "p5f13e010e",
+    "year": 2025,
+    "month": 11,
+    "section": "international-conference-proceedings",
+    "title": "LILaC: Late Interacting in Layered Component Graph for Open-domain Multimodal Multihop Retrieval",
+    "authors": "Yun, J., Lee, D., and Han, W.",
+    "venue": "EMNLP",
+    "details": "In Proc., the 2025 Conference on Empirical Methods in Natural Language Processing, EMNLP, Suzhou, China, November 2025 (Corresponding Author)",
+    "links": [
+      {
+        "label": "PDF",
+        "url": "https://aclanthology.org/2025.emnlp-main.1037"
+      },
+      {
+        "label": "Slides",
+        "url": "https://drive.google.com/file/d/1GVpR3exqIOw4JpHIIfxGA8ljNZkttceX/view?usp=sharing"
+      },
+      {
+        "label": "Code",
+        "url": "https://github.com/joohyung00/lilac"
+      }
+    ]
+  },
+  {
+    "id": "pd21281f8f",
+    "year": 2025,
+    "month": 11,
+    "section": "international-conference-proceedings",
+    "title": "TRIAL: Token Relations and Importance Aware Late-interaction for Accurate Text Retrieval",
+    "authors": "Kang, H., Kim, I., and Han, W.",
+    "venue": "EMNLP",
+    "details": "In Proc., the 2025 Conference on Empirical Methods in Natural Language Processing, EMNLP, Suzhou, China, November 2025 (Corresponding Author) (oral presentation)",
+    "links": [
+      {
+        "label": "PDF",
+        "url": "https://aclanthology.org/2025.emnlp-main.854"
+      },
+      {
+        "label": "Slides",
+        "url": "https://drive.google.com/file/d/1VJ7ByrzDWDUfV_8swlgTTgoKy5koD_RK/view?usp=sharing"
+      },
+      {
+        "label": "Code",
+        "url": "https://github.com/postechdblab/TRIAL"
+      }
+    ]
+  },
+  {
+    "id": "pef72713f2",
+    "year": 2025,
+    "month": 9,
+    "section": "international-journals",
+    "title": "Themis: A GPU-accelerated Relational Query Execution Engine",
+    "authors": "Hong, K., Kim, K., Lee, Y., Moon, Y., Bhowmick, S., and Han, W.",
+    "venue": "VLDB",
+    "details": "In 51st Int’l Conf. on Very Large Data Bases (VLDB) / Proc. the VLDB Endowment (PVLDB), Sept. 2025 (ISSN: 2150-8097) (Corresponding Author)",
+    "links": [
+      {
+        "label": "PDF",
+        "url": "https://dl.acm.org/doi/10.14778/3705829.3705856"
+      }
+    ]
+  },
+  {
+    "id": "p092cef6e6",
+    "year": 2025,
+    "month": 7,
+    "section": "international-conference-proceedings",
+    "title": "HELIOS: Harmonizing Early Fusion, Late Fusion, and LLM Reasoning for Multi-Granular Table-Text Retrieval",
+    "authors": "Park, S., Yun, J., Lee, J., and Han, W.",
+    "venue": "ACL",
+    "details": "In Proc., 63rd Annual Meeting of the Association for Computational Linguistics, ACL, Vienna, Austria, July 2025 (Corresponding Author)",
+    "links": [
+      {
+        "label": "PDF",
+        "url": "https://aclanthology.org/2025.acl-long.1559/"
+      },
+      {
+        "label": "Slides",
+        "url": "https://drive.google.com/file/d/1Wy1O8-NxYW9Svksz8g1_C-O0xbJXpydB/view?usp=sharing"
+      },
+      {
+        "label": "Code",
+        "url": "https://github.com/pshlego/HELIOS"
+      }
+    ]
+  },
+  {
+    "id": "p13b83496c",
+    "year": 2025,
+    "month": 7,
+    "section": "international-patents",
+    "title": "Technology-Integrated Apparatus and Method for Determining Semantic Correlation between Structured and Unstructured Data and for High-Accuracy Data Retrieval Relevant to Query",
+    "authors": "Wook-Shin Han, Sungho Park, Juhyun Yun, and Jeong-Hoon Lee",
+    "venue": "US App.",
+    "details": "U.S. App No. 19/283,091, Jul. 2025",
+    "links": []
+  },
+  {
+    "id": "p0dfeb6101",
+    "year": 2025,
+    "month": 6,
+    "section": "international-patents",
+    "title": "GPU-based Query Processing Acceleration Method and Computing System",
+    "authors": "Wook-Shin Han, Taesung Lee, and Kijae Hong",
+    "venue": "US App.",
+    "details": "U.S. App No. 19/144,304, Jun. 2025",
+    "links": []
+  },
+  {
+    "id": "p316f9f7aa",
+    "year": 2025,
+    "month": 3,
+    "section": "international-patents",
+    "title": "Table and Document Search Device and Search Method According to Question",
+    "authors": "Wook-Shin Han, Sungho Park, Juhyun Yun, and Jeong-Hoon Lee",
+    "venue": "PCT",
+    "details": "App No. PCT/KR2025/003037, Mar. 2025",
+    "links": []
+  },
+  {
+    "id": "p922e84618",
+    "year": 2024,
+    "month": 10,
+    "section": "international-patents",
+    "title": "Method and Device for Optimizing Query in Graph Database, and Graph Database System Including the Same",
+    "authors": "Wook-Shin Han, Taesung Lee, and Jaehyun Ha",
+    "venue": "PCT",
+    "details": "App No. PCT/KR2024/015578, Oct. 2024",
+    "links": []
+  },
+  {
+    "id": "p154732a06",
+    "year": 2024,
+    "month": 9,
+    "section": "keynotes",
+    "title": "Directions for Korea-US AI Cooperation through the Global AI Frontier Lab",
+    "authors": "",
+    "venue": "Global AI Frontier Lab",
+    "details": "Global AI Frontier Lab, New York, NY, USA, September 2024",
+    "links": []
+  },
+  {
+    "id": "pfd1305eda",
+    "year": 2024,
+    "month": 8,
+    "section": "international-journals",
+    "title": "ReCG: Bottom-Up JSON Schema Discovery Using a Repetitive Cluster-and-Generalize Framework",
+    "authors": "Yun, J., Tak, B., and Han, W.",
+    "venue": "VLDB",
+    "details": "In 50th Int’l Conf. on Very Large Data Bases (VLDB) / Proc. the VLDB Endowment (PVLDB), Aug. 2024 (ISSN: 2150-8097) (Corresponding Author)",
+    "links": [
+      {
+        "label": "PDF",
+        "url": "https://dl.acm.org/doi/10.14778/3681954.3682019"
+      },
+      {
+        "label": "Slides",
+        "url": "https://docs.google.com/presentation/d/1hi5kdNyrbeUn_OaYcB7X7-0Fpd8qb8AX/edit?usp=sharing&ouid=107893369645455108100&rtpof=true&sd=true"
+      },
+      {
+        "label": "Code",
+        "url": "https://github.com/postechdblab/VLDB2024_ReCG"
+      }
+    ]
+  },
+  {
+    "id": "p53f3241ca",
+    "year": 2024,
+    "month": 8,
+    "section": "international-journals",
+    "title": "DoppelGanger++ in Action: A Database Replay System with Fast Dependency Graph Generation",
+    "authors": "Lee, W., Ha, J., Han, W., Park, C., Park, M., and Han, J.",
+    "venue": "VLDB",
+    "details": "In 50th Int’l Conf. on Very Large Data Bases (VLDB) / Proc. the VLDB Endowment (PVLDB), Aug. 2024 (Demo) (ISSN: 2150-8097) (Corresponding Author)",
+    "links": [
+      {
+        "label": "PDF",
+        "url": "https://dl.acm.org/doi/10.14778/3685800.3685863"
+      },
+      {
+        "label": "Slides",
+        "url": "https://docs.google.com/presentation/d/1j7kTbD92SAC2aKdrkABIdJ2flYjPiAtk/edit?usp=sharing&ouid=107893369645455108100&rtpof=true&sd=true"
+      }
+    ]
+  },
+  {
+    "id": "p138e1d2df",
+    "year": 2024,
+    "month": 8,
+    "section": "international-journals",
+    "title": "Cardinality Estimation of Subgraph Matching: A Filtering-Sampling Approach",
+    "authors": "Shin, W., Song, S., Park, K., and Han, W.",
+    "venue": "VLDB",
+    "details": "In 50th Int’l Conf. on Very Large Data Bases (VLDB) / Proc. the VLDB Endowment (PVLDB), Vol. 14, No. 1, Aug. 2024 (ISSN: 2150-8097)",
+    "links": [
+      {
+        "label": "PDF",
+        "url": "https://dl.acm.org/doi/10.14778/3654621.3654635"
+      }
+    ]
+  },
+  {
+    "id": "p0a8b7e959",
+    "year": 2024,
+    "month": 6,
+    "section": "international-conference-proceedings",
+    "title": "In-depth Analysis of Continuous Subgraph Matching in a Common Delta Query Compilation Framework",
+    "authors": "Lee, Y., Kim, K., Lee, W., and Han, W.",
+    "venue": "SIGMOD",
+    "details": "In Proc., 50th Int’l Conf. on Management of Data, ACM SIGMOD, Santiago, Chile, June 2024 (Corresponding Author)",
+    "links": [
+      {
+        "label": "PDF",
+        "url": "https://dl.acm.org/doi/10.1145/3654950"
+      },
+      {
+        "label": "Slides",
+        "url": "https://docs.google.com/presentation/d/1fA5jJaOMIYOY6c8GH6kDs8Dg6woHj_f8/edit?usp=sharing&ouid=107893369645455108100&rtpof=true&sd=true"
+      }
+    ]
+  },
+  {
+    "id": "p29182c631",
+    "year": 2024,
+    "month": 6,
+    "section": "international-conference-proceedings",
+    "title": "ASM: Harmonizing Autoregressive model, Sampling, and Multi-dimensional Statistics Merging for Cardinality Estimation",
+    "authors": "Kim, K., Lee, S., Kim, I., and Han, W.",
+    "venue": "SIGMOD",
+    "details": "In Proc., 50th Int’l Conf. on Management of Data, ACM SIGMOD, Santiago, Chile, June 2024 (Corresponding Author)",
+    "links": [
+      {
+        "label": "PDF",
+        "url": "https://dl.acm.org/doi/abs/10.1145/3639300"
+      },
+      {
+        "label": "Slides",
+        "url": "https://docs.google.com/presentation/d/1QSGkefMTCgnpE8ailSLcFnDdxNOgaTCy/edit?usp=sharing&ouid=107893369645455108100&rtpof=true&sd=true"
+      },
+      {
+        "label": "Code",
+        "url": "https://github.com/postechdblab/ASM"
+      }
+    ]
+  },
+  {
+    "id": "p55ba1af3f",
+    "year": 2024,
+    "month": 6,
+    "section": "international-conference-proceedings",
+    "title": "DoppelGanger++: Towards Fast Dependency Graph Generation for Database Replay",
+    "authors": "Lee, W., Ha, J., Han, W., Park, C., Park, M., Han, J., and Lee, J.",
+    "venue": "SIGMOD",
+    "details": "In Proc., 50th Int’l Conf. on Management of Data, ACM SIGMOD, Santiago, Chile, June 2024 (Corresponding Author)",
+    "links": [
+      {
+        "label": "PDF",
+        "url": "https://dl.acm.org/doi/10.1145/3639322"
+      },
+      {
+        "label": "Slides",
+        "url": "https://docs.google.com/presentation/d/10LJw7VDdTrpmK4sKhHUHHVzYlYFJbobH/edit?usp=sharing&ouid=107893369645455108100&rtpof=true&sd=true"
+      }
+    ]
+  },
+  {
+    "id": "p8d1839120",
+    "year": 2024,
+    "month": 6,
+    "section": "international-conference-proceedings",
+    "title": "ASM in Action: Fast and Practical Learned Cardinality Estimation",
+    "authors": "Lee, S., Kim, K., and Han, W.",
+    "venue": "SIGMOD",
+    "details": "In Proc., 50th Int’l Conf. on Management of Data, ACM SIGMOD, Santiago, Chile, June 2024 (Demo) (Corresponding Author)",
+    "links": [
+      {
+        "label": "PDF",
+        "url": "https://dl.acm.org/doi/10.1145/3626246.3654728"
+      },
+      {
+        "label": "Slides",
+        "url": "https://docs.google.com/presentation/d/1P2kmRdEBzSFObxki1Ur5JXLglqGKJGNf/edit?usp=sharing&ouid=107893369645455108100&rtpof=true&sd=true"
+      }
+    ]
+  },
+  {
+    "id": "p316f7aee9",
+    "year": 2024,
+    "month": 5,
+    "section": "international-conference-proceedings",
+    "title": "Time-Constrained Continuous Subgraph Matching Using Temporal Information for Filtering and Backtracking",
+    "authors": "Min, S., Jang, J., Park, K., Giammarresi, D., Italiano, G., and Han, W.",
+    "venue": "ICDE",
+    "details": "In Proc., 40th IEEE International Conference on Data Engineering, IEEE ICDE, Utrecht, Netherlands, May 2024",
+    "links": [
+      {
+        "label": "PDF",
+        "url": "https://ieeexplore.ieee.org/document/10598135"
+      }
+    ]
+  },
+  {
+    "id": "p648053d0d",
+    "year": 2023,
+    "month": 12,
+    "section": "international-conference-proceedings",
+    "title": "Locality-Aware Generalizable Implicit Neural Representation",
+    "authors": "Lee, D., Kim, C., Cho, M., and Han, W.",
+    "venue": "NeurIPS",
+    "details": "In Proc., 37th Annual Conference on Neural Information Processing Systems, NeurIPS, New Orleans, Louisiana, USA, December 2023 (Co-Corresponding Author)",
+    "links": [
+      {
+        "label": "PDF",
+        "url": "https://proceedings.neurips.cc//paper_files/paper/2023/hash/9713d53ee4f31781304b1ca43266f8d1-Abstract-Conference.html"
+      }
+    ]
+  },
+  {
+    "id": "p17399877c",
+    "year": 2023,
+    "month": 12,
+    "section": "international-patents",
+    "title": "GPU-based Query Processing Acceleration Method and Computing System",
+    "authors": "Wook-Shin Han, Taesung Lee, and Kijae Hong",
+    "venue": "PCT",
+    "details": "App No. PCT/KR2023/021074, Dec. 2023",
+    "links": []
+  },
+  {
+    "id": "p95c9db2cf",
+    "year": 2023,
+    "month": 7,
+    "section": "international-patents",
+    "title": "Distributed Processing System and Method for Processing Data",
+    "authors": "Wook-Shin Han, Yeonsu Park, and Kijae Hong",
+    "venue": "PCT",
+    "details": "App No. PCT/KR2023/010882, July 2023",
+    "links": []
+  },
+  {
+    "id": "p78164ca45",
+    "year": 2023,
+    "month": 6,
+    "section": "international-conference-proceedings",
+    "title": "Guaranteeing the O(AGM/OUT) Runtime for Uniform Sampling and Size Estimation over Joins",
+    "authors": "Kim, K., Ha, J., Fletcher, G., and Han, W.",
+    "venue": "PODS",
+    "details": "In Proc., 42nd Symposium on Principles of Database Systems, ACM PODS, Seattle, WA, USA, June 2023 (Corresponding Author)",
+    "links": [
+      {
+        "label": "PDF",
+        "url": "https://dl.acm.org/doi/10.1145/3584372.3588676"
+      }
+    ]
+  },
+  {
+    "id": "pd6672b4bf",
+    "year": 2023,
+    "month": 6,
+    "section": "international-conference-proceedings",
+    "title": "Generalizable Implicit Neural Representations via Instance Pattern Composers",
+    "authors": "Kim, C., Lee, D., Kim, S., Cho, M., and Han, W.",
+    "venue": "CVPR",
+    "details": "In Proc., the IEEE/CVF Conference on Computer Vision and Pattern Recognition 2023, CVPR, Vancouver, Canada, June 2023 (Corresponding Author) (selected as a highlight of CVPR, 2.5% acceptance rate)",
+    "links": [
+      {
+        "label": "PDF",
+        "url": "https://www.computer.org/csdl/proceedings-article/cvpr/2023/012900l1808/1PORVLUifNm"
+      }
+    ]
+  },
+  {
+    "id": "peae4cb3f4",
+    "year": 2023,
+    "month": 6,
+    "section": "international-conference-proceedings",
+    "title": "QaaD (Query-as-a-Data): Scalable Execution of Massive Number of Small Queries in Spark",
+    "authors": "Park, Y., Tak, B., and Han, W.",
+    "venue": "SIGMOD",
+    "details": "In Proc., 49th Int’l Conf. on Management of Data, ACM SIGMOD, Seattle, WA, USA, June 2023 (Corresponding Author)",
+    "links": [
+      {
+        "label": "PDF",
+        "url": "https://dl.acm.org/doi/10.1145/3589279"
+      }
+    ]
+  },
+  {
+    "id": "p249a217cd",
+    "year": 2022,
+    "month": 11,
+    "section": "international-conference-proceedings",
+    "title": "Draft-and-Revise: Effective Image Generation with Contextual RQ-Transformer",
+    "authors": "Lee, D., Kim, C., Kim, S., Cho, M., Han, W.",
+    "venue": "NeurIPS",
+    "details": "In Proc., 36th Conf. on Neural Information Processing Systems, NeurIPS, New Orleans, USA, November 2022 (Corresponding Author)",
+    "links": [
+      {
+        "label": "PDF",
+        "url": "https://papers.neurips.cc/paper_files/paper/2022/file/c276c3303c0723c83a43b95a44a1fcbf-Paper-Conference.pdf"
+      }
+    ]
+  },
+  {
+    "id": "paafb431e1",
+    "year": 2022,
+    "month": 6,
+    "section": "international-conference-proceedings",
+    "title": "Learned Cardinality Estimation: An In-depth Study",
+    "authors": "Kim, K., Jeong, J., Seo, I., Han, W., Choi, K., and Chong, J.",
+    "venue": "SIGMOD",
+    "details": "In Proc., 48th Int’l Conf. on Management of Data, ACM SIGMOD, Philadelphia, USA, June 2022 (Corresponding Author)",
+    "links": [
+      {
+        "label": "PDF",
+        "url": "https://dl.acm.org/doi/10.1145/3514221.3526154"
+      },
+      {
+        "label": "Video",
+        "url": "https://youtu.be/RhjFcTlKRCc"
+      }
+    ]
+  },
+  {
+    "id": "pcfa99f067",
+    "year": 2022,
+    "month": 6,
+    "section": "international-conference-proceedings",
+    "title": "Autoregressive Image Generation using Residual Quantization",
+    "authors": "Lee, D., Kim, C., Kim, S., Cho, M., and Han, W.",
+    "venue": "CVPR",
+    "details": "In Proc., IEEE Conf. on Computer Vision and Pattern Recognition, CVPR 2022, Louisiana, USA, June 2022 (Corresponding Author)",
+    "links": [
+      {
+        "label": "PDF",
+        "url": "https://www.computer.org/csdl/proceedings-article/cvpr/2022/694600l1513/1H1j9AbZXBm"
+      }
+    ]
+  },
+  {
+    "id": "pd42f13934",
+    "year": 2022,
+    "month": 6,
+    "section": "international-conference-proceedings",
+    "title": "PLAYPEN: Plug-and-Play Visual Graph Query Interfaces for Top-down and Bottom-Up Search on Large Networks",
+    "authors": "Yuan, Z., Chua, H., Bhowmick, S., Ye, Z., Choi, B., and Han, W.",
+    "venue": "SIGMOD",
+    "details": "In Proc., 48th Int’l Conf. on Management of Data, ACM SIGMOD, Philadelphia, USA, June 2022 (Demo)",
+    "links": [
+      {
+        "label": "PDF",
+        "url": "https://dl.acm.org/doi/10.1145/3514221.3520157"
+      }
+    ]
+  },
+  {
+    "id": "p67b8d0148",
+    "year": 2022,
+    "month": 5,
+    "section": "international-journals",
+    "title": "Fast Subgraph Query Processing and Subgraph Matching via Static and Dynamic Equivalences",
+    "authors": "Kim, H., Choi, Y., Park, K., Lin, X., Hong, S., and Han, W.",
+    "venue": "VLDB J.",
+    "details": "The VLDB Journal, May 2022 (ISSN: 1066-8888) (Corresponding Author)",
+    "links": [
+      {
+        "label": "PDF",
+        "url": "https://dl.acm.org/doi/10.1007/s00778-022-00749-x"
+      }
+    ]
+  },
+  {
+    "id": "p8051c612e",
+    "year": 2022,
+    "month": 5,
+    "section": "international-conference-proceedings",
+    "title": "Efficient Graph Isomorphism Query Processing using Degree Sequences and Color-Label Distributions",
+    "authors": "Gu, G., Nam, Y., Park, K., Galil, Z., Italiano, G., and Han, W.",
+    "venue": "ICDE",
+    "details": "In Proc., 38th Int’l Conf. on Data Engineering, (Virtual) Kuala Lumpur, Malaysia, May 2022 (Corresponding Author)",
+    "links": [
+      {
+        "label": "PDF",
+        "url": "https://www.computer.org/csdl/proceedings-article/icde/2022/088300a872/1FwFwLEQelO"
+      }
+    ]
+  },
+  {
+    "id": "p46d77a47b",
+    "year": 2021,
+    "month": 12,
+    "section": "international-conference-proceedings",
+    "title": "Lognroll: Discovering Accurate Log Templates by Iterative Filtering",
+    "authors": "Tak, B. and Han, W.",
+    "venue": "Middleware",
+    "details": "In Proc., 22nd ACM/IFIP International Middleware Conference, Québec, Canada, Dec. 2021 (Corresponding Author)",
+    "links": [
+      {
+        "label": "PDF",
+        "url": "https://dl.acm.org/doi/10.1145/3464298.3493400"
+      }
+    ]
+  },
+  {
+    "id": "pe4214c823",
+    "year": 2021,
+    "month": 12,
+    "section": "international-patents",
+    "title": "Method for Augmenting Training Data Set in Natural Language Processing System",
+    "authors": "Wook-Shin Han, Hyukkyu Kang, and Hyeonji Kim",
+    "venue": "PCT",
+    "details": "App No. PCT/KR2021/020301, Dec. 2021",
+    "links": []
+  },
+  {
+    "id": "p95eab6c67",
+    "year": 2021,
+    "month": 12,
+    "section": "international-patents",
+    "title": "Graph Data Processing Method and Apparatus Thereof",
+    "authors": "Wook-Shin Han and Seongyun Ko",
+    "venue": "US Patent",
+    "details": "U.S. Patent No. 11,210,343 B2, Dec. 2021",
+    "links": [
+      {
+        "label": "PDF",
+        "url": "https://drive.google.com/file/d/1mb2ALVlrUkTHsvBP4_s30YTHYcZTdeQW/view?usp=sharing"
+      }
+    ]
+  },
+  {
+    "id": "p3b7dbb967",
+    "year": 2021,
+    "month": 12,
+    "section": "domestic-patents",
+    "title": "자연어 단어를 데이터베이스의 컬럼 및 테이블과 연결하는 방법",
+    "authors": "한 욱신, 나 인혁, 김 현지, 강 혁규",
+    "venue": "KR Patent",
+    "details": "특허청, 특허등록번호 10-2345568, 등록일, 2021년 12월",
+    "links": [
+      {
+        "label": "PDF",
+        "url": "https://drive.google.com/file/d/1RFc5YY6--fLkzm1PKHErwYOd-n_k4a3l/view?usp=sharing"
+      }
+    ]
+  },
+  {
+    "id": "p23f5116fe",
+    "year": 2021,
+    "month": 12,
+    "section": "domestic-patents",
+    "title": "전자 장치 및 이의 데이터 처리 방법과 분산 처리 시스템",
+    "authors": "한 욱신, 박 연수, 김 현지, 이 영화",
+    "venue": "KR App.",
+    "details": "특허청, 특허출원번호 10-2021-0172678, 출원일, 2021년 12월",
+    "links": []
+  },
+  {
+    "id": "pe99824123",
+    "year": 2021,
+    "month": 12,
+    "section": "domestic-patents",
+    "title": "자연어 처리 시스템의 학습 데이터셋 증강 방법",
+    "authors": "한 욱신, 김 현지, 강 혁규",
+    "venue": "KR App.",
+    "details": "특허청, 특허출원번호 10-2021-0192460, 출원일, 2021년 12월",
+    "links": []
+  },
+  {
+    "id": "p1d325a873",
+    "year": 2021,
+    "month": 11,
+    "section": "domestic-patents",
+    "title": "그래프 데이터 처리 방법 및 그래프 데이터 처리 장치",
+    "authors": "한 욱신, 고 성윤",
+    "venue": "KR Patent",
+    "details": "특허청, 특허등록번호 10-2325057, 등록일, 2021년 11월",
+    "links": [
+      {
+        "label": "PDF",
+        "url": "https://drive.google.com/file/d/1tPgb5RHuUKT9Mjvhc2q4lWCPqUgZ2gjC/view?usp=sharing"
+      }
+    ]
+  },
+  {
+    "id": "p9ef106685",
+    "year": 2021,
+    "month": 11,
+    "section": "domestic-patents",
+    "title": "트랜스포머 신경망 기반 자연어 질의와 관계형 데이터베이스를 의미있는 표현으로 인코딩하는 방법 및 장치",
+    "authors": "한 욱신, 강 혁규, 김 현지",
+    "venue": "KR App.",
+    "details": "특허청, 특허출원번호 10-2021-0169562, 출원일, 2021년 11월",
+    "links": []
+  },
+  {
+    "id": "p62b93279c",
+    "year": 2021,
+    "month": 11,
+    "section": "domestic-patents",
+    "title": "질의 처리 가속 방법 및 장치",
+    "authors": "한 욱신, 이 태성, 홍 기재, 고 진호",
+    "venue": "KR App.",
+    "details": "특허청, 특허출원번호 10-2021-0165278, 출원일, 2021년 11월",
+    "links": []
+  },
+  {
+    "id": "pdb3918cd7",
+    "year": 2021,
+    "month": 9,
+    "section": "invited-talks",
+    "title": "Towards Scalable and Incremental Graph Processing Engines",
+    "authors": "",
+    "venue": "eBay",
+    "details": "eBay, USA, September 2021",
+    "links": []
+  },
+  {
+    "id": "p8acf9caaf",
+    "year": 2021,
+    "month": 8,
+    "section": "international-journals",
+    "title": "Towards Plug-and-Play Visual Graph Query Interfaces: Data-driven Canned Pattern Selection for Large Networks",
+    "authors": "Yuan, Z., Chua, H., Bhowmick, S., Ye, Z., Han, W., and Choi, B.",
+    "venue": "VLDB",
+    "details": "In 47th Int’l Conf. on Very Large Data Bases (VLDB) / Proc. the VLDB Endowment (PVLDB), Vol. 14, No. 11, pp. 1979-1991, Aug. 2021 (ISSN: 2150-8097)",
+    "links": [
+      {
+        "label": "PDF",
+        "url": "https://dl.acm.org/doi/10.14778/3476249.3476256"
+      }
+    ]
+  },
+  {
+    "id": "p2372c28de",
+    "year": 2021,
+    "month": 8,
+    "section": "international-journals",
+    "title": "Symmetric Continuous Subgraph Matching with Bidirectional Dynamic Programming",
+    "authors": "Min, S., Park, S., Park, K., Giammarresi, D., Italiano, G., and Han, W.",
+    "venue": "VLDB",
+    "details": "In 47th Int’l Conf. on Very Large Data Bases (VLDB) / Proc. the VLDB Endowment (PVLDB), Vol. 14, No. 8, pp.1298-1310, Aug. 2021 (ISSN: 2150-8097) (Co-Corresponding Author)",
+    "links": [
+      {
+        "label": "PDF",
+        "url": "https://dl.acm.org/doi/10.14778/3457390.3457395"
+      }
+    ]
+  },
+  {
+    "id": "p2f901935e",
+    "year": 2021,
+    "month": 7,
+    "section": "domestic-patents",
+    "title": "신경망 기반 자연어로부터 SQL 질의 번역 시 사용되는 컬럼 및 테이블을 예측하는 방법",
+    "authors": "한 욱신, 강 혁규, 김 현지, 나 인혁",
+    "venue": "KR Patent",
+    "details": "특허청, 특허등록번호 10-2277787, 등록일, 2021년 7월",
+    "links": [
+      {
+        "label": "PDF",
+        "url": "https://drive.google.com/file/d/1Evz3e1mnYKHOj8igqx-5AwNbQFppU6q-/view?usp=sharing"
+      }
+    ]
+  },
+  {
+    "id": "p5cdcffe40",
+    "year": 2021,
+    "month": 6,
+    "section": "international-conference-proceedings",
+    "title": "iTurboGraph: Scaling and Automating Incremental Graph Analytics",
+    "authors": "Ko, S., Lee, T., Hong, K., Lee, W., Seo, I., Seo, J., and Han, W.",
+    "venue": "SIGMOD",
+    "details": "In Proc., 47th Int’l Conf. on Management of Data, ACM SIGMOD, pp. 977-990, Xian, Shaanxi, China, Jun. 2021 (Corresponding Author)",
+    "links": [
+      {
+        "label": "PDF",
+        "url": "https://dl.acm.org/doi/10.1145/3448016.3457243"
+      }
+    ]
+  },
+  {
+    "id": "p11c73ef30",
+    "year": 2021,
+    "month": 6,
+    "section": "international-conference-proceedings",
+    "title": "Combining Sampling and Synopses with Worst-Case Optimal Runtime and Quality Guarantees for Graph Pattern Cardinality Estimation",
+    "authors": "Kim, K., Kim, H., Fletcher, G., and Han, W.",
+    "venue": "SIGMOD",
+    "details": "In Proc., 47th Int’l Conf. on Management of Data, ACM SIGMOD, pp.964-976, Xian, Shaanxi, China, Jun. 2021 (Corresponding Author)",
+    "links": [
+      {
+        "label": "PDF",
+        "url": "https://dl.acm.org/doi/abs/10.1145/3448016.3457246"
+      }
+    ]
+  },
+  {
+    "id": "pdb432a4fa",
+    "year": 2021,
+    "month": 6,
+    "section": "international-conference-proceedings",
+    "title": "Versatile Equivalences: Speeding up Subgraph Query Processing and Subgraph Matching",
+    "authors": "Kim, H., Choi, Y., Park, K., Lin, X., Hong, S., and Han, W.",
+    "venue": "SIGMOD",
+    "details": "In Proc., 47th Int’l Conf. on Management of Data, ACM SIGMOD, pp.925-937, Xian, Shaanxi, China, Jun. 2021 (Co-Corresponding Author)",
+    "links": [
+      {
+        "label": "PDF",
+        "url": "https://dl.acm.org/doi/10.1145/3448016.3457265"
+      }
+    ]
+  },
+  {
+    "id": "p7ec37c679",
+    "year": 2021,
+    "month": 6,
+    "section": "domestic-patents",
+    "title": "그래프 데이터 처리 방법 및 그래프 데이터 처리 장치",
+    "authors": "한 욱신, 고 성윤, 이 태성",
+    "venue": "KR App.",
+    "details": "특허청, 특허출원번호 10-2021-0081010, 출원일, 2021년 6월",
+    "links": []
+  },
+  {
+    "id": "pc25bc3b71",
+    "year": 2021,
+    "month": 6,
+    "section": "keynotes",
+    "title": "Natural Language Exploration with Relational Databases in Chatbot",
+    "authors": "",
+    "venue": "SIGMOD",
+    "details": "ACM SIGMOD, China (minikeynote), June 2021",
+    "links": []
+  },
+  {
+    "id": "p5899326a9",
+    "year": 2021,
+    "month": 4,
+    "section": "international-conference-proceedings",
+    "title": "Scalable Graph Isomorphism: Combining Pairwise Color Refinement and Backtracking via Compressed Candidate Space",
+    "authors": "Gu, G., Nam, Y., Park, K., Galil, Z., Italiano, G., and Han, W.",
+    "venue": "ICDE",
+    "details": "In 36th IEEE International Conference on Data Engineering, ICDE 2021, pp.1368-1379, Crete, Greece, Apr. 2021 (Co-Corresponding Author)",
+    "links": [
+      {
+        "label": "PDF",
+        "url": "https://ieeexplore.ieee.org/document/9458740"
+      }
+    ]
+  },
+  {
+    "id": "p2d91e80e4",
+    "year": 2021,
+    "month": 2,
+    "section": "international-conference-proceedings",
+    "title": "Regularizing Attention Networks for Anomaly Detection in Visual Question Answering",
+    "authors": "Lee, D., Cheon, Y., and Han, W.",
+    "venue": "AAAI",
+    "details": "In Proc., 35th AAAI Conf. on Artificial Intelligence, pp.1845-1853, Feb. 2021 (Corresponding Author)",
+    "links": [
+      {
+        "label": "PDF",
+        "url": "https://ojs.aaai.org/index.php/AAAI/article/view/16279"
+      }
+    ]
+  },
+  {
+    "id": "p0336e3d59",
+    "year": 2021,
+    "month": 1,
+    "section": "domestic-patents",
+    "title": "자연어를 SQL로 변환하는 시스템을 위한 훈련 세트 수집 장치 및 그 방법",
+    "authors": "한 욱신, 나 인혁, 강 혁규",
+    "venue": "KR App.",
+    "details": "특허청, 특허출원번호 10-2021-0013642, 출원일, 2021년 1월",
+    "links": []
+  },
+  {
+    "id": "p02545b293",
+    "year": 2021,
+    "month": 1,
+    "section": "domestic-patents",
+    "title": "자연어 질의를 QGM 질의로 변환하는 방법 및 장치",
+    "authors": "한 욱신, 나 인혁, 강 혁규",
+    "venue": "KR App.",
+    "details": "특허청, 특허출원번호 10-2021-0013643, 출원일, 2021년 1월",
+    "links": []
+  },
+  {
+    "id": "pe11c90c95",
+    "year": 2021,
+    "month": 1,
+    "section": "domestic-patents",
+    "title": "문서-개체 그래프 생성 장치 및 방법, 부분 그래프 생성 장치 및 방법",
+    "authors": "한 욱신, 이 정훈, 나 인혁, 김 민우, 신 승현, 김 소현, 김 민수",
+    "venue": "KR App.",
+    "details": "특허청, 특허출원번호 10-2021-0011087, 출원일, 2021년 1월",
+    "links": []
+  },
+  {
+    "id": "pdc9a92bf3",
+    "year": 2020,
+    "month": 8,
+    "section": "international-journals",
+    "title": "Natural language to SQL: Where are we today?",
+    "authors": "Kim, H., So, B., Han, W., and Lee, H.",
+    "venue": "VLDB",
+    "details": "In 46th Int’l Conf. on Very Large Data Bases (VLDB) / Proc. the VLDB Endowment (PVLDB), Vol. 13, No. 10, pp. 1737-1750, Aug. 2020 (ISSN: 2150-8097) (Corresponding Author)",
+    "links": [
+      {
+        "label": "PDF",
+        "url": "https://dl.acm.org/doi/10.14778/3401960.3401970"
+      }
+    ]
+  },
+  {
+    "id": "p8b71873e0",
+    "year": 2020,
+    "month": 8,
+    "section": "international-journals",
+    "title": "Towards Multi-way Join Aware Optimizer in SAP HANA",
+    "authors": "Wi, S., Han, W., Chang, C., and Kim, K.",
+    "venue": "VLDB",
+    "details": "In 46th Int’l Conf. on Very Large Data Bases (VLDB) / Proc. the VLDB Endowment (PVLDB), Vol. 13, No. 12, pp. 3019-3031, Aug. 2020 (ISSN: 2150-8097) (Corresponding Author)",
+    "links": [
+      {
+        "label": "PDF",
+        "url": "https://dl.acm.org/doi/10.14778/3415478.3415531"
+      }
+    ]
+  },
+  {
+    "id": "p8479dd94b",
+    "year": 2020,
+    "month": 8,
+    "section": "international-journals",
+    "title": "Asymmetric-Partition Replication for Highly Scalable Distributed Transaction Processing in Practice",
+    "authors": "Lee, J., Lee, H., Ko, S., Kim, K., Andrei, M., Keller, F., and Han, W.",
+    "venue": "VLDB",
+    "details": "In 46th Int’l Conf. on Very Large Data Bases (VLDB) / Proc. the VLDB Endowment (PVLDB), Vol. 13, No. 12, pp. 3112-3124, Aug. 2020 (ISSN: 2150-8097) (Corresponding Author)",
+    "links": [
+      {
+        "label": "PDF",
+        "url": "https://dl.acm.org/doi/10.14778/3415478.3415538"
+      }
+    ]
+  },
+  {
+    "id": "pdac5354f6",
+    "year": 2020,
+    "month": 8,
+    "section": "international-journals",
+    "title": "IDAR: Fast Supergraph Search Using DAG Integration",
+    "authors": "Kim, H., Min, S., Park, K., Lin, X., Hong, S., and Han, W.",
+    "venue": "VLDB",
+    "details": "In 46th Int’l Conf. on Very Large Data Bases (VLDB) / Proc. the VLDB Endowment (PVLDB), Vol. 13, No. 9, pp. 1456-1468, Aug. 2020 (ISSN: 2150-8097) (Corresponding Author)",
+    "links": [
+      {
+        "label": "PDF",
+        "url": "https://dl.acm.org/doi/10.14778/3397230.3397241"
+      }
+    ]
+  },
+  {
+    "id": "p038bde859",
+    "year": 2020,
+    "month": 8,
+    "section": "domestic-journals",
+    "title": "자연언어 문장에서 SQL 질의로 번역하는 기술 동향",
+    "authors": "한 욱신, 이 정훈, 김 현지, 소 병훈",
+    "venue": "정보과학회지",
+    "details": "정보과학회지, Vol. 38, No. 8, pp. 30-35, 2020년 8월",
+    "links": []
+  },
+  {
+    "id": "pd0de88276",
+    "year": 2020,
+    "month": 8,
+    "section": "domestic-patents",
+    "title": "텍스트 데이터에서 의미상 대응하는 자연어-SQL의 매핑 방법",
+    "authors": "한 욱신, 조 정호, 이 유경, 김 현지, 홍 기재",
+    "venue": "KR Patent",
+    "details": "특허청, 특허등록번호 10-2149701, 등록일, 2020년 8월",
+    "links": [
+      {
+        "label": "PDF",
+        "url": "https://drive.google.com/file/d/1xc3QeLtB1l8xBCnAFlXK94XV5E2xOez-/view?usp=sharing"
+      }
+    ]
+  },
+  {
+    "id": "p2fc41a44c",
+    "year": 2020,
+    "month": 6,
+    "section": "international-conference-proceedings",
+    "title": "G-CARE: A Framework for Performance Benchmarking of Cardinality Estimation Techniques for Subgraph Matching",
+    "authors": "Park, Y., Ko, S., Bhowmick, S., Kim, K., Hong, K., and Han, W.",
+    "venue": "SIGMOD",
+    "details": "In Proc., 46th Int’l Conf. on Management of Data, ACM SIGMOD, Portland, OR, USA, Jun. 2020 (Corresponding Author)",
+    "links": [
+      {
+        "label": "PDF",
+        "url": "https://dl.acm.org/doi/10.1145/3318464.3389702"
+      }
+    ]
+  },
+  {
+    "id": "p3f2fa47d9",
+    "year": 2020,
+    "month": 5,
+    "section": "domestic-patents",
+    "title": "구조화 질의어 간의 동치성 판별 방법 및 장치",
+    "authors": "한 욱신, 소 병훈, 김 현지",
+    "venue": "KR Patent",
+    "details": "특허청, 특허등록번호 10-2113470, 등록일, 2020년 5월",
+    "links": [
+      {
+        "label": "PDF",
+        "url": "https://drive.google.com/file/d/1hxYRlzhOtIUyIoevSBLVP2FxZghCVb3A/view?usp=sharing"
+      }
+    ]
+  },
+  {
+    "id": "p44848e09b",
+    "year": 2019,
+    "month": 12,
+    "section": "domestic-conference-proceedings",
+    "title": "거대 지식베이스로부터의 규칙 마이닝 조사 방법",
+    "authors": "서 인, 안 종민, 한 욱신",
+    "venue": "KSC",
+    "details": "한국소프트웨어종합학술대회 추계학술발표대회, Vol. 46, No. 2, pp. 138-140, 2019년 12월",
+    "links": []
+  },
+  {
+    "id": "p4e83d3922",
+    "year": 2019,
+    "month": 12,
+    "section": "international-patents",
+    "title": "Column and Table Prediction Method for Text to SQL Query Translation Based on a Neural Network",
+    "authors": "Wook-Shin Han, InHyuk Na, Hyeonji Kim, and Hyukkyu Kang",
+    "venue": "PCT",
+    "details": "App No. PCT/KR2019/018491, Dec. 2019",
+    "links": []
+  },
+  {
+    "id": "pcbfad2b88",
+    "year": 2019,
+    "month": 11,
+    "section": "domestic-conference-proceedings",
+    "title": "분산 환경에서 그래프 질의 수행을 위한 그래프 분할 기법 조사",
+    "authors": "이 원석, 고 성윤, 서 명원, 이 정훈, 한 욱신",
+    "venue": "KIPS",
+    "details": "한국정보처리학회 추계학술발표대회, Vol. 26, No. 2, pp. 734-736, 2019년 11월",
+    "links": []
+  },
+  {
+    "id": "p8c9777f58",
+    "year": 2019,
+    "month": 11,
+    "section": "domestic-conference-proceedings",
+    "title": "데이터로그 시스템들의 재귀 질의 처리 성능 평가",
+    "authors": "이 유경, 김 현지, 홍 기재, 강 혁규, 한 욱신",
+    "venue": "KIPS",
+    "details": "한국정보처리학회 추계학술발표대회, Vol. 26, No. 2, 2019년 11월",
+    "links": []
+  },
+  {
+    "id": "p10b61a6f5",
+    "year": 2019,
+    "month": 8,
+    "section": "international-journals",
+    "title": "Fast and Robust Distributed Subgraph Enumeration",
+    "authors": "Ren, X., Wang, J., Yu, J., and Han, W.",
+    "venue": "VLDB",
+    "details": "In 45th Int’l Conf. on Very Large Data Bases (VLDB) / Proc. the VLDB Endowment (PVLDB), Vol. 12, No. 11, pp. 1344-1356, Aug. 2019 (ISSN: 2150-8097)",
+    "links": [
+      {
+        "label": "PDF",
+        "url": "https://dl.acm.org/doi/10.14778/3342263.3342272"
+      }
+    ]
+  },
+  {
+    "id": "p27ceecefd",
+    "year": 2019,
+    "month": 7,
+    "section": "domestic-patents",
+    "title": "컨벌루션 신경망 기반 영문 텍스트로부터 관계형 데이터베이스의 튜플을 추출하는 방법",
+    "authors": "한 욱신, 소 병훈, 박 용희, 김 현지, 김 경민",
+    "venue": "KR Patent",
+    "details": "특허청, 특허등록번호 10-1999152, 등록일, 2019년 7월",
+    "links": [
+      {
+        "label": "PDF",
+        "url": "https://drive.google.com/open?id=1AAJwg_2EPERkq8g36p0aL0r6jWOVhk8i"
+      }
+    ]
+  },
+  {
+    "id": "p9966a6e36",
+    "year": 2019,
+    "month": 6,
+    "section": "international-conference-proceedings",
+    "title": "Efficient Subgraph Matching: Harmonizing Dynamic Programming, Adaptive Matching Order, and Failing Set Together",
+    "authors": "Han, M., Kim, H., Gu, G., Park, K., and Han, W.",
+    "venue": "SIGMOD",
+    "details": "In Proc. 45th Int’l Conf. on Management of Data, ACM SIGMOD, pp. 1429-1446, Amsterdam, NL, Jun. 2019 (Corresponding Author)",
+    "links": [
+      {
+        "label": "PDF",
+        "url": "https://dl.acm.org/doi/10.1145/3299869.3319880"
+      }
+    ]
+  },
+  {
+    "id": "p907367e1f",
+    "year": 2019,
+    "month": 5,
+    "section": "domestic-conference-proceedings",
+    "title": "프로그램 합성을 사용하 테이블 데이터에 대한 랭글링 프로그램의 학습",
+    "authors": "김 유리, 서 인, 한 욱신",
+    "venue": "KIPS",
+    "details": "한국정보처리학회 춘계학술발표대회, Vol. 26, No. 1, pp. 354-356., 2019년 5월",
+    "links": []
+  },
+  {
+    "id": "p632f6f509",
+    "year": 2018,
+    "month": 10,
+    "section": "domestic-conference-proceedings",
+    "title": "르포그램 합성을 사용한 서브그래프 매칭 프로그램의 학습",
+    "authors": "김 유리, 서 인, 이 정훈, 한 욱신",
+    "venue": "KDBC",
+    "details": "한국데이터베이스학술대회, pp. 33-35, 2018년 10월",
+    "links": []
+  },
+  {
+    "id": "p36802a636",
+    "year": 2018,
+    "month": 8,
+    "section": "international-journals",
+    "title": "PANDA: A System for Partial Topology-based Search on Large Networks",
+    "authors": "Xie, M., Bhowmick, S., Su, H., Cong, G., and Han, W.",
+    "venue": "VLDB",
+    "details": "In 44th Int’l Conf. on Very Large Data Bases (VLDB) / Proc. the VLDB Endowment (PVLDB), Vol. 11, No. 12, Rio De Janeiro, Brazil, Aug. 2018",
+    "links": [
+      {
+        "label": "PDF",
+        "url": "https://dl.acm.org/doi/10.14778/3229863.3236236"
+      }
+    ]
+  },
+  {
+    "id": "peeb3be6d3",
+    "year": 2018,
+    "month": 7,
+    "section": "domestic-patents",
+    "title": "중첩 오버래핑 기반의 서브 그래프 리스팅 방법",
+    "authors": "한 욱신, 이 준영, 이 진수, 김 현지",
+    "venue": "KR Patent",
+    "details": "특허청, 특허등록번호 10-1878844, 등록일, 2018년 7월",
+    "links": [
+      {
+        "label": "PDF",
+        "url": "https://drive.google.com/open?id=1Wiw7blLAgk089ELzDrY-0XXhOh1qjJc_"
+      }
+    ]
+  },
+  {
+    "id": "pfb0d75c93",
+    "year": 2018,
+    "month": 6,
+    "section": "international-conference-proceedings",
+    "title": "TurboFlux: A Fast Continuous Subgraph Matching System for Streaming Graph Data",
+    "authors": "Kim, K., Seo, I., Han, W., Lee, J., Hong, S., Chafi, H., Shin, H., and Jeong, G.",
+    "venue": "SIGMOD",
+    "details": "In Proc. 44th Int’l Conf. on Management of Data, ACM SIGMOD, Houston, USA, Jun. 2018 (Corresponding Author)",
+    "links": [
+      {
+        "label": "PDF",
+        "url": "https://dl.acm.org/citation.cfm?id=3196917"
+      }
+    ]
+  },
+  {
+    "id": "p6183f2833",
+    "year": 2018,
+    "month": 6,
+    "section": "international-conference-proceedings",
+    "title": "TurboGraph++: A Scalable and Fast Graph Analytics System",
+    "authors": "Ko, S., and Han, W.",
+    "venue": "SIGMOD",
+    "details": "In Proc. 44th Int’l Conf. on Management of Data, ACM SIGMOD, Houston, USA, Jun. 2018 (Corresponding Author)",
+    "links": [
+      {
+        "label": "PDF",
+        "url": "https://dl.acm.org/citation.cfm?id=3183713.3196915"
+      }
+    ]
+  },
+  {
+    "id": "pf3ed90439",
+    "year": 2018,
+    "month": 6,
+    "section": "domestic-conference-proceedings",
+    "title": "상향식, 하향식의 귀납적 논리 프로그래밍 방법 조사",
+    "authors": "서 인, 이 정훈, 김 경민, 홍 기재, 소 병훈, 한 욱신",
+    "venue": "KCC",
+    "details": "한국컴퓨터종합학술대회, Vol. 45, No. 1, pp. 268-270, 2018년 6월",
+    "links": []
+  },
+  {
+    "id": "p5254caf26",
+    "year": 2018,
+    "month": 6,
+    "section": "domestic-conference-proceedings",
+    "title": "Worst-case 최적 조인 알고리즘 연구 조사",
+    "authors": "박 연수, 이 태성, 이 승민, 황 준승, 한 욱신",
+    "venue": "KCC",
+    "details": "한국컴퓨터종합학술대회, Vol. 45, No. 1, pp. 191-193, 2018년 6월",
+    "links": []
+  },
+  {
+    "id": "p0fb094388",
+    "year": 2018,
+    "month": 6,
+    "section": "domestic-conference-proceedings",
+    "title": "데이터로그 질의 수행 방법에 관한 연구 조사",
+    "authors": "황 준승, 고 성윤, 김 현지, 소 병훈, 한 욱신",
+    "venue": "KCC",
+    "details": "한국컴퓨터종합학술대회, Vol. 45, No. 1, pp. 176-178, 2018년 6월",
+    "links": []
+  },
+  {
+    "id": "p616f9d38e",
+    "year": 2018,
+    "month": 6,
+    "section": "domestic-conference-proceedings",
+    "title": "최신 그래프 처리 시스템에서의 동적 그래프를 위한 업데이트 수행 방식에 대한 조사",
+    "authors": "이 승민, 김 정환, 소 병훈, 박 연수, 한 욱신",
+    "venue": "KCC",
+    "details": "한국컴퓨터종합학술대회, Vol. 45, No. 1, pp. 167-169, 2018년 6월",
+    "links": []
+  },
+  {
+    "id": "p6aa45df63",
+    "year": 2018,
+    "month": 6,
+    "section": "domestic-conference-proceedings",
+    "title": "최신 그래프 처리 시스템에서의 약한 연결 요소 처리 성능 평가",
+    "authors": "홍 기재, 이 태성, 이 승민, 한 욱신",
+    "venue": "KCC",
+    "details": "한국컴퓨터종합학술대회, Vol. 45, No. 1, pp. 170-172, 2018년 6월",
+    "links": []
+  },
+  {
+    "id": "p44194a4ae",
+    "year": 2018,
+    "month": 5,
+    "section": "domestic-conference-proceedings",
+    "title": "컨볼루션 신경망을 이용한 구인 광고 데이터 정형화 시스템",
+    "authors": "김 현지, 서 인, 이 승민, 황 준승, 홍 기재, 한 욱신",
+    "venue": "KIPS",
+    "details": "한국정보처리학회 춘계학술발표대회, Vol. 25, No. 1, pp. 285-288, 2018년 5월",
+    "links": []
+  },
+  {
+    "id": "p6e9659668",
+    "year": 2018,
+    "month": 5,
+    "section": "domestic-conference-proceedings",
+    "title": "그래프 가시화 기술 조사",
+    "authors": "전 효림, 이 정훈, 한 욱신",
+    "venue": "KIPS",
+    "details": "한국정보처리학회 춘계학술발표대회, Vol. 25, No. 1, pp. 304-305, 2018년 5월",
+    "links": []
+  },
+  {
+    "id": "p1a509e8ff",
+    "year": 2018,
+    "month": 4,
+    "section": "international-journals",
+    "title": "Parallel Replication across Formats for Scaling Out Mixed OLTP/OLAP Workloads in Main-Memory Databases",
+    "authors": "Lee, J., Han, W., Na, H., Park, C., Kim, K., Kim, D., Lee, J., Cha, S., and Moon, S.",
+    "venue": "VLDB J.",
+    "details": "The VLDB Journal, pp. 1-24, Apr. 2018 (ISSN: 2150-8097)",
+    "links": [
+      {
+        "label": "PDF",
+        "url": "https://dl.acm.org/doi/10.1007/s00778-018-0503-z"
+      }
+    ]
+  },
+  {
+    "id": "p24d0eee4c",
+    "year": 2017,
+    "month": 11,
+    "section": "international-journals",
+    "title": "Scalable and Parallelizable Influence Maximization with Random Walk Ranking and Rank Merge Pruning",
+    "authors": "Kim, S., Kim, D., Oh, J., Hwang, J., Han, W., Chen, W., and Yu, H.",
+    "venue": "Inf. Sci.",
+    "details": "Information Sciences, Vol. 415-416, pp. 171-189, Nov. 2017 (ISSN: 0020-0255)",
+    "links": [
+      {
+        "label": "PDF",
+        "url": "https://www.sciencedirect.com/science/article/pii/S002002551730796X"
+      }
+    ]
+  },
+  {
+    "id": "p0c09d30f3",
+    "year": 2017,
+    "month": 11,
+    "section": "domestic-conference-proceedings",
+    "title": "그래프 기반 불법/이상 행위 탐지 기술을 활용하는 인터넷 전자상거래 기반의 데모 시스템 개발",
+    "authors": "이 정훈, 전 효림, 소 병훈, 한 욱신",
+    "venue": "KCC",
+    "details": "한국컴퓨터종합학술대회, 2017년 11월",
+    "links": []
+  },
+  {
+    "id": "p0c4d11c63",
+    "year": 2017,
+    "month": 11,
+    "section": "domestic-conference-proceedings",
+    "title": "레이블 확산을 기반으로 한 커뮤니티 추출 알고리즘의 성능 분석",
+    "authors": "나 인혁, 김 현지, 이 정훈, 한 욱신",
+    "venue": "KCC",
+    "details": "한국컴퓨터종합학술대회, 2017년 11월",
+    "links": []
+  },
+  {
+    "id": "pc48e6455f",
+    "year": 2017,
+    "month": 11,
+    "section": "domestic-patents",
+    "title": "단일머신 상의 대규모 그래프에서 서브그래프를 열거하는 병렬 기법",
+    "authors": "한 욱신, 이 준영, 김 현지",
+    "venue": "KR Patent",
+    "details": "특허청, 특허등록번호 10-1801468, 등록일, 2017년 11월",
+    "links": [
+      {
+        "label": "PDF",
+        "url": "https://drive.google.com/file/d/14ep8l1LyWbh2kOFRBYdA2Hl6xCNrQj7h/view?usp=sharing"
+      }
+    ]
+  },
+  {
+    "id": "p32a77729e",
+    "year": 2017,
+    "month": 8,
+    "section": "international-journals",
+    "title": "Parallel Replication across Formats in SAP HANA for Scaling Out Mixed OLTP/OLAP Workloads",
+    "authors": "Lee, J., Moon, S., Kim, K., Kim, D., Cha, S., Han, W., Park, C., Na, H., and Lee, J.",
+    "venue": "VLDB",
+    "details": "In 43rd Int’l Conf. on Very Large Data Bases (VLDB)/Proc. the VLDB Endowment (PVLDB), Vol. 10, No. 12, pp. 1598-1609, Aug. 2017 (ISSN: 2150-8097) (Corresponding Author)",
+    "links": [
+      {
+        "label": "PDF",
+        "url": "https://dl.acm.org/doi/10.14778/3137765.3137767"
+      }
+    ]
+  },
+  {
+    "id": "p3a88e4416",
+    "year": 2017,
+    "month": 8,
+    "section": "international-conference-proceedings",
+    "title": "PAMAE: Parallel k-Medoids Clustering with High Accuracy and Efficiency",
+    "authors": "Song, H., Lee, J., and Han, W.",
+    "venue": "KDD",
+    "details": "In Proc. 23rd ACM KDD Conference on Knowledge Discovery and Data Mining, Halifax, Nova Scotia, Canada, Aug. 2017",
+    "links": [
+      {
+        "label": "PDF",
+        "url": "https://dl.acm.org/doi/10.1145/3097983.3098098"
+      }
+    ]
+  },
+  {
+    "id": "p35df16258",
+    "year": 2017,
+    "month": 7,
+    "section": "international-journals",
+    "title": "Influence Maximization Based on Reachability Sketches in Dynamic Graphs",
+    "authors": "Kim, D., Hyeon, D., Oh, J., Han, W., and Yu, H.",
+    "venue": "Inf. Sci.",
+    "details": "Information Sciences, Vol. 394, pp. 217-231, Jul. 2017 (ISSN: 0020-0255)",
+    "links": [
+      {
+        "label": "PDF",
+        "url": "http://www.sciencedirect.com/science/article/pii/S0020025517305121"
+      }
+    ]
+  },
+  {
+    "id": "p342997de7",
+    "year": 2017,
+    "month": 6,
+    "section": "invited-talks",
+    "title": "DualSim: Parallel Subgraph Enumeration in a Massive Graph on a Single Machine",
+    "authors": "",
+    "venue": "Korea Univ.",
+    "details": "Korea University, Korea, June 2017",
+    "links": []
+  },
+  {
+    "id": "peb188fc5d",
+    "year": 2017,
+    "month": 4,
+    "section": "domestic-conference-proceedings",
+    "title": "불법/이상 행위 탐지를 위한 그래프 기반 가시화 툴 개발",
+    "authors": "문 승현, 전 효림, 서 인, 한 욱신",
+    "venue": "KIPS",
+    "details": "한국정보처리학회 춘계학술발표대회, Vol. 24, No. 1, pp. 781-784, 2017년 4월",
+    "links": []
+  },
+  {
+    "id": "p1b5d10b87",
+    "year": 2017,
+    "month": 4,
+    "section": "domestic-conference-proceedings",
+    "title": "Graph Compression by Identifying Recurring Subgraphs",
+    "authors": "무하메드 이자즈 아메드, 이 정훈, 나 인혁, 손 샘, 한 욱신",
+    "venue": "KIPS",
+    "details": "한국정보처리학회 춘계학술발표대회, Vol. 24, No. 1, pp. 816-819, 2017년 4월",
+    "links": []
+  },
+  {
+    "id": "p2c4eeedfd",
+    "year": 2017,
+    "month": 4,
+    "section": "domestic-conference-proceedings",
+    "title": "최신 분산 그래프 처리 시스템에서의 PageRank/BFS 질의 처리 성능 평가",
+    "authors": "이 경준, 김 현지, 이 유경, 이 준영, 김 강수, 한 욱신",
+    "venue": "KIPS",
+    "details": "한국정보처리학회 춘계학술발표대회, Vol. 24, No. 1, pp. 826-828, 2017년 4월",
+    "links": []
+  },
+  {
+    "id": "p7fef83473",
+    "year": 2017,
+    "month": 4,
+    "section": "domestic-conference-proceedings",
+    "title": "효율적인 Regular Path Query 처리에 관한 연구 조사",
+    "authors": "이 태성, 백 은진, 황 준승, 김 경민, 한 욱신",
+    "venue": "KIPS",
+    "details": "한국정보처리학회 춘계학술발표대회, Vol. 24, No. 1, pp. 785-786, 2017년 4월",
+    "links": []
+  },
+  {
+    "id": "p26cfad0bc",
+    "year": 2017,
+    "month": 4,
+    "section": "domestic-conference-proceedings",
+    "title": "분산 그래프 처리 시스템에 대한 연구 조사",
+    "authors": "고 성윤, 서 인, 신 현규, 이 진수, 한 욱신",
+    "venue": "KIPS",
+    "details": "한국정보처리학회 춘계학술발표대회, Vol. 24, No. 1, pp. 58-59, 2017년 4월",
+    "links": []
+  },
+  {
+    "id": "pa5afcd68e",
+    "year": 2017,
+    "month": 4,
+    "section": "domestic-conference-proceedings",
+    "title": "대용량 그래프 데이터를 효율적으로 시각화하는 방법에 대한 최신 연구 조사",
+    "authors": "곽 우석, 나 인주, 김 현지, 이 경준, 서 인, 한 욱신",
+    "venue": "KIPS",
+    "details": "한국정보처리학회 춘계학술발표대회, Vol. 24, No. 1, pp. 802-803, 2017년 4월",
+    "links": []
+  },
+  {
+    "id": "p1b06e94f3",
+    "year": 2017,
+    "month": 3,
+    "section": "invited-talks",
+    "title": "DualSim: Parallel Subgraph Enumeration in a Massive Graph on a Single Machine",
+    "authors": "",
+    "venue": "Kyung Hee Univ.",
+    "details": "Kyung Hee University, Korea, March 2017",
+    "links": []
+  },
+  {
+    "id": "p8dc1a1947",
+    "year": 2017,
+    "month": 3,
+    "section": "invited-talks",
+    "title": "DualSim: Parallel Subgraph Enumeration in a Massive Graph on a Single Machine",
+    "authors": "",
+    "venue": "Sungkyunkwan Univ.",
+    "details": "Sungkyunkwan University, Korea, March 2017",
+    "links": []
+  },
+  {
+    "id": "p925fed17c",
+    "year": 2017,
+    "month": 1,
+    "section": "invited-talks",
+    "title": "Big Graph Data Processing Techniques",
+    "authors": "",
+    "venue": "SWCS",
+    "details": "the Software Convergence Symposium 2017 (SWCS 2017), Seoul, Korea, January 2017",
+    "links": []
+  },
+  {
+    "id": "p7065bf3a0",
+    "year": 2017,
+    "month": 1,
+    "section": "invited-talks",
+    "title": "Big Graph Data Processing",
+    "authors": "",
+    "venue": "Apache CouchDB",
+    "details": "Apache CouchDB, USA, January 2017",
+    "links": []
+  },
+  {
+    "id": "pdc41a21f5",
+    "year": 2016,
+    "month": 9,
+    "section": "domestic-patents",
+    "title": "RBI 그래프 기반의 서브 그래프 리스팅 방법",
+    "authors": "한 욱신, 이 준영, 이 진수, 김 현지",
+    "venue": "KR Patent",
+    "details": "특허청, 특허등록번호 10-1656619, 등록일, 2016년 9월",
+    "links": [
+      {
+        "label": "PDF",
+        "url": "https://drive.google.com/file/d/0BwivuuKuLhbMOUZCbmE0ekdnSVE/view?usp=sharing"
+      }
+    ]
+  },
+  {
+    "id": "p5615e2277",
+    "year": 2016,
+    "month": 6,
+    "section": "international-conference-proceedings",
+    "title": "DualSim: Parallel Subgraph Enumeration in a Massive Graph on a Single Machine",
+    "authors": "Kim, H., Lee, J., Bhowmick, S., Han, W., Lee, J., Ko, S., and Jarrah, M.",
+    "venue": "SIGMOD",
+    "details": "In Proc. 42nd Int’l conf. on Management of Data, ACM SIGMOD, San Francisco, USA, Jun. 2016 (Corresponding Author)",
+    "links": [
+      {
+        "label": "PDF",
+        "url": "http://dl.acm.org/citation.cfm?id=2915209&CFID=809483035&CFTOKEN=29044645"
+      }
+    ]
+  },
+  {
+    "id": "pae63c7535",
+    "year": 2016,
+    "month": 6,
+    "section": "international-conference-proceedings",
+    "title": "Hybrid Garbage Collection for Multi-Version Concurrency Control in SAP HANA",
+    "authors": "Lee, J., Shin, H., Park, C., Ko, S., Chun, Y., Noh, J., Stephan, W., and Han, W.",
+    "venue": "SIGMOD",
+    "details": "In Proc. 42nd Int’l conf. on Management of Data, ACM SIGMOD, San Francisco, USA, Jun. 2016 (Corresponding Author)",
+    "links": [
+      {
+        "label": "PDF",
+        "url": "http://dl.acm.org/citation.cfm?id=2903734&CFID=809483035&CFTOKEN=29044645"
+      }
+    ]
+  },
+  {
+    "id": "pfee756587",
+    "year": 2016,
+    "month": 6,
+    "section": "domestic-patents",
+    "title": "삼각형 식별 장치 및 이를 이용한 삼각형 식별 방법",
+    "authors": "한 욱신, 유 환조, 김 진하",
+    "venue": "KR Patent",
+    "details": "특허청, 특허등록번호 10-1635307, 등록일, 2016년 6월",
+    "links": [
+      {
+        "label": "PDF",
+        "url": "https://drive.google.com/file/d/0B50YpedMzv68Ylk4S2dSVzZRWjQ/view?usp=sharing"
+      }
+    ]
+  },
+  {
+    "id": "p9ab9f48d8",
+    "year": 2016,
+    "month": 5,
+    "section": "international-conference-proceedings",
+    "title": "DSP-CC: I/O Efficient Parallel Computation of Connected Components in Billion-scale Networks (Extended Abstract)",
+    "authors": "Kim, M., Lee, S., Han, W., Park, H., and Lee, J.",
+    "venue": "ICDE",
+    "details": "In Proc. 32nd Int’l Conf. on Data Engineering (ICDE 2016), Helsinki, Filand, May 2016 (Corresponding Author)",
+    "links": [
+      {
+        "label": "PDF",
+        "url": "http://ieeexplore.ieee.org/xpl/login.jsp?tp=&arnumber=7498396&url=http%3A%2F%2Fieeexplore.ieee.org%2Fiel7%2F7491900%2F7498210%2F07498396.pdf%3Farnumber%3D7498396"
+      }
+    ]
+  },
+  {
+    "id": "p4ddde1f22",
+    "year": 2016,
+    "month": 4,
+    "section": "invited-talks",
+    "title": "Recent Research Progress in Databases",
+    "authors": "",
+    "venue": "Korea Univ.",
+    "details": "Korea University, Korea, April 2016",
+    "links": []
+  },
+  {
+    "id": "pe18ddcf85",
+    "year": 2016,
+    "month": 1,
+    "section": "invited-talks",
+    "title": "Data Processing Techniques",
+    "authors": "",
+    "venue": "Samsung Electronics",
+    "details": "Samsung Electronics, Korea, January 2016",
+    "links": []
+  },
+  {
+    "id": "p3dca283cd",
+    "year": 2015,
+    "month": 12,
+    "section": "international-journals",
+    "title": "The G* Graph Database: Efficiently Managing Large Distributed Dynamic Graphs",
+    "authors": "Labouseur, A., Birnbaum, J., Olsen, P., Spillane, S., Vijayan, J., Han, W., and Hwang, J.",
+    "venue": "DAPD",
+    "details": "Distributed and Parallel Databases, Vol. 33, Issue 4, pp. 479-514, Dec. 2015 (ISSN: 0926-8782)",
+    "links": [
+      {
+        "label": "PDF",
+        "url": "http://link.springer.com/article/10.1007/s10619-014-7140-3"
+      }
+    ]
+  },
+  {
+    "id": "pb138e6848",
+    "year": 2015,
+    "month": 12,
+    "section": "invited-talks",
+    "title": "Taming Subgraph Isomorphism for RDF Query Processing",
+    "authors": "",
+    "venue": "Korea Univ.",
+    "details": "Korea University, Korea, December 2015",
+    "links": []
+  },
+  {
+    "id": "p27dba2771",
+    "year": 2015,
+    "month": 9,
+    "section": "domestic-patents",
+    "title": "후보 영역 탐색 기법을 활용한 부분 그래프 동형 검색",
+    "authors": "한 욱신, 이 정훈",
+    "venue": "KR Patent",
+    "details": "특허청, 특허등록번호 10-1556060, 등록일, 2015년 9월",
+    "links": [
+      {
+        "label": "PDF",
+        "url": "https://drive.google.com/file/d/0B50YpedMzv68Q3ptRTNWWnBjTVk/view?usp=sharing"
+      }
+    ]
+  },
+  {
+    "id": "pd4749a232",
+    "year": 2015,
+    "month": 8,
+    "section": "international-conference-proceedings",
+    "title": "Fast and Robust Parallel SGD Matrix Factorization",
+    "authors": "Oh, J., Han, W., Yu, H., and Jiang, X.",
+    "venue": "KDD",
+    "details": "In Proc. 21st ACM SIGKDD Conference on Knowledge Discovery and Data Mining, Sydney, Australia, Aug. 2015",
+    "links": [
+      {
+        "label": "PDF",
+        "url": "http://dl.acm.org/citation.cfm?id=2783322"
+      }
+    ]
+  },
+  {
+    "id": "pc3dca18c3",
+    "year": 2015,
+    "month": 8,
+    "section": "invited-talks",
+    "title": "Taming Subgraph Isomorphism for RDF Query Processing",
+    "authors": "",
+    "venue": "Hong Kong Baptist Univ.",
+    "details": "Hong Kong Baptist University, Hong Kong, August 2015",
+    "links": []
+  },
+  {
+    "id": "p1d4d1c01e",
+    "year": 2015,
+    "month": 7,
+    "section": "international-journals",
+    "title": "Taming Subgraph Isomorphism for RDF Query Processing",
+    "authors": "Kim, J., Shin, H., Han, W., Hong, S., and Chafi, H.",
+    "venue": "VLDB",
+    "details": "In 41st Int’l Conf. on Very Large Data Bases (VLDB) / Proc. the VLDB Endowment (PVLDB), Vol. 8, No. 11, pp. 1238-1249, Jul. 2015 (ISSN: 2150-8097) (Corresponding Author)",
+    "links": [
+      {
+        "label": "PDF",
+        "url": "http://dl.acm.org/citation.cfm?id=2809985"
+      }
+    ]
+  },
+  {
+    "id": "pabc70019a",
+    "year": 2015,
+    "month": 7,
+    "section": "invited-talks",
+    "title": "Big Graph Data Processing",
+    "authors": "",
+    "venue": "Facebook",
+    "details": "Facebook, USA, July 2015",
+    "links": []
+  },
+  {
+    "id": "p915f1eb5e",
+    "year": 2015,
+    "month": 5,
+    "section": "international-journals",
+    "title": "Developing a Hybrid Dictionary-based Bio-entity Recognition Technique",
+    "authors": "Song, M., Yu, H., and Han, W.",
+    "venue": "BMC MIDM",
+    "details": "BMC Medical Informatics and Decision Making, 15(Suppl 1):S9, May 2015 (ISSN: 1472-6947) (Corresponding Author)",
+    "links": [
+      {
+        "label": "PDF",
+        "url": "http://www.biomedcentral.com/1472-6947/15/S1/S9"
+      }
+    ]
+  },
+  {
+    "id": "p47bc0a0ac",
+    "year": 2015,
+    "month": 5,
+    "section": "international-journals",
+    "title": "Towards intelligent in-vehicle sensor database management systems",
+    "authors": "Lee, J., Han, W., An, K., and Sung, K.",
+    "venue": "MTAP",
+    "details": "Multimedia Tools and Applications, Vol. 74, Issue 10, pp. 3599-3615, May 2015 (ISSN: 1380-7501) (Corresponding Author)",
+    "links": [
+      {
+        "label": "PDF",
+        "url": "http://link.springer.com/article/10.1007%2Fs11042-013-1672-9#page-1"
+      }
+    ]
+  },
+  {
+    "id": "p2f61058dc",
+    "year": 2015,
+    "month": 5,
+    "section": "international-journals",
+    "title": "DB-IR integration using tight-coupling in the Odysseus DBMS",
+    "authors": "Whang, K., Lee, J., Lee, M., Han, W., Kim, M., and Kim, J.",
+    "venue": "WWW J.",
+    "details": "World Wide Web Journal, Vol. 18, Issue 3, pp. 491-520, May 2015",
+    "links": [
+      {
+        "label": "PDF",
+        "url": "http://link.springer.com/article/10.1007%2Fs11280-013-0264-y#"
+      }
+    ]
+  },
+  {
+    "id": "p0a40d6caf",
+    "year": 2015,
+    "month": 5,
+    "section": "invited-talks",
+    "title": "Big Graph Data Processing",
+    "authors": "",
+    "venue": "Sookmyung Women’s Univ.",
+    "details": "Sookmyung Women’s University, Korea, May 2015",
+    "links": []
+  },
+  {
+    "id": "p725d7e404",
+    "year": 2015,
+    "month": 4,
+    "section": "international-journals",
+    "title": "DSP-CC: I/O Efficient Parallel Computation of Connected Components in Billion-scale Networks",
+    "authors": "Kim, M., Lee, S., Han, W., Park, H., and Lee, J.",
+    "venue": "TKDE",
+    "details": "IEEE Transactions on Knowledge and Data Engineering, Vol. 27, No. 11, pp. 2658-2671, Apr. 2015 (ISSN: 1041-4347) (Corresponding Author)",
+    "links": [
+      {
+        "label": "PDF",
+        "url": "http://ieeexplore.ieee.org/xpl/articleDetails.jsp?reload=true&arnumber=7079453"
+      }
+    ]
+  },
+  {
+    "id": "pb8c6d2afa",
+    "year": 2015,
+    "month": 1,
+    "section": "invited-talks",
+    "title": "Big Graph Data Processing",
+    "authors": "",
+    "venue": "Kyungpook National Univ.",
+    "details": "Kyungpook National University, Korea, January 2015",
+    "links": []
+  },
+  {
+    "id": "pfe47af8fb",
+    "year": 2015,
+    "month": 1,
+    "section": "invited-talks",
+    "title": "Big Graph Data Processing",
+    "authors": "",
+    "venue": "SAP Labs Korea",
+    "details": "SAP Labs Korea, Korea, January 2015",
+    "links": []
+  },
+  {
+    "id": "pb286ed805",
+    "year": 2015,
+    "month": 0,
+    "section": "international-journals",
+    "title": "An Efficient Algorithm for Updating Regular Expression Indexes in RDF Databases",
+    "authors": "Lee, J., Kasperovics, R., Han, W., Kim, M., Lee, J., and Cho, H.",
+    "venue": "IJDMB",
+    "details": "Int’l Journal of Data Mining and Bioinformatics, Vol. 11, No. 2, pp. 205-222, 2015 (ISSN: 1748-5673) (Corresponding Author)",
+    "links": [
+      {
+        "label": "PDF",
+        "url": "http://www.inderscience.com/info/ingeneral/forthcoming.php?jcode=ijdmb"
+      }
+    ]
+  },
+  {
+    "id": "peb4b0beb2",
+    "year": 2014,
+    "month": 12,
+    "section": "invited-talks",
+    "title": "Big Graph Data Processing",
+    "authors": "",
+    "venue": "UNIST",
+    "details": "Ulsan National Institute of Science and Technology, Korea, December 2014",
+    "links": []
+  },
+  {
+    "id": "p409089e47",
+    "year": 2014,
+    "month": 12,
+    "section": "invited-talks",
+    "title": "Big Graph Data Processing",
+    "authors": "",
+    "venue": "KAIST",
+    "details": "Korea Advanced Institute of Science and Technology, Korea, December 2014",
+    "links": []
+  },
+  {
+    "id": "pf07c29cea",
+    "year": 2014,
+    "month": 10,
+    "section": "international-patents",
+    "title": "Scalable Algorithms for Mapping-Based XML Transformation",
+    "authors": "Wook-Shin Han, Ching-Tien Ho, Haifeng Jiang, and Lucian Popa",
+    "venue": "US Patent",
+    "details": "U.S. Patent No. 8,862,636 B2, Oct. 2014",
+    "links": []
+  },
+  {
+    "id": "p610aae012",
+    "year": 2014,
+    "month": 7,
+    "section": "invited-talks",
+    "title": "Big Graph Data Processing",
+    "authors": "",
+    "venue": "HKUST",
+    "details": "the Hong Kong University of Science and Technology, Hong Kong, July 2014",
+    "links": []
+  },
+  {
+    "id": "p7dcfc1268",
+    "year": 2014,
+    "month": 7,
+    "section": "invited-talks",
+    "title": "Big Graph Data Processing",
+    "authors": "",
+    "venue": "HKU",
+    "details": "the University of Hong Kong, Hong Kong, July 2014",
+    "links": []
+  },
+  {
+    "id": "pbdf26db38",
+    "year": 2014,
+    "month": 7,
+    "section": "invited-talks",
+    "title": "Big Graph Data Processing",
+    "authors": "",
+    "venue": "CUHK",
+    "details": "the Chinese University of Hong Kong, Hong Kong, July 2014",
+    "links": []
+  },
+  {
+    "id": "pfedef99df",
+    "year": 2014,
+    "month": 6,
+    "section": "international-conference-proceedings",
+    "title": "OPT: A New Framework for Overlapped and Parallel Triangulation in Large-scale Graphs",
+    "authors": "Kim, J., Han, W., Lee, S., Park, K., and Yu, H.",
+    "venue": "SIGMOD",
+    "details": "In Proc. 40th Int’l conf. on Management of Data, ACM SIGMOD, Snowbird, Utah, Jun. 2014",
+    "links": [
+      {
+        "label": "PDF",
+        "url": "http://dl.acm.org/citation.cfm?id=2588563"
+      }
+    ]
+  },
+  {
+    "id": "pb39a2e4fe",
+    "year": 2014,
+    "month": 6,
+    "section": "domestic-journals",
+    "title": "빅 그래프 데이터 처리 연구 동향",
+    "authors": "이 정훈, 한 욱신",
+    "venue": "Telecom. Rev.",
+    "details": "Telecommunication Review, Vol. 24, No. 3, pp. 348-356, 2014년 6월",
+    "links": []
+  },
+  {
+    "id": "pab1e83bbe",
+    "year": 2014,
+    "month": 6,
+    "section": "domestic-patents",
+    "title": "분할-트리 중첩 루프 조인 방법",
+    "authors": "한 욱신, 이 진수, 이정훈",
+    "venue": "KR Patent",
+    "details": "특허청, 특허등록번호 10-1409672, 등록일, 2014년 6월",
+    "links": [
+      {
+        "label": "PDF",
+        "url": "https://drive.google.com/file/d/1RAwwBHgyibp-_EiXy-LjlWh6O_4Gh0bo/view?usp=sharing"
+      }
+    ]
+  },
+  {
+    "id": "pb6f4c8190",
+    "year": 2014,
+    "month": 4,
+    "section": "keynotes",
+    "title": "Big Graph Data Processing",
+    "authors": "",
+    "venue": "DASFAA",
+    "details": "the 19th International Conference on Database Systems for Advanced Applications (DASFAA), Bali, Indonesia, April 2014",
+    "links": []
+  },
+  {
+    "id": "p3b33ecc25",
+    "year": 2014,
+    "month": 3,
+    "section": "international-journals",
+    "title": "Leveraging spatial join for robust tuple extraction from web pages",
+    "authors": "Han, W., Kwak, W., Yu, H., Lee, J., and Kim, M.",
+    "venue": "Inf. Sci.",
+    "details": "Information Sciences, Vol. 261, pp. 132-148, Mar. 2014",
+    "links": [
+      {
+        "label": "PDF",
+        "url": "http://www.sciencedirect.com/science/article/pii/S0020025513006695"
+      }
+    ]
+  },
+  {
+    "id": "pb81bb63cf",
+    "year": 2014,
+    "month": 3,
+    "section": "invited-talks",
+    "title": "Big Graph Data Processing",
+    "authors": "",
+    "venue": "UIC",
+    "details": "University of Illinois at Chicago, USA, March 2014",
+    "links": []
+  },
+  {
+    "id": "p6fea61dc3",
+    "year": 2014,
+    "month": 2,
+    "section": "international-journals",
+    "title": "iKernel: Exact indexing for support vector machines",
+    "authors": "Kim, Y., Ko, I., Han, W., and Yu, H.",
+    "venue": "Inf. Sci.",
+    "details": "Information Sciences, Vol. 257, pp. 32-53, Feb. 2014",
+    "links": [
+      {
+        "label": "PDF",
+        "url": "http://www.sciencedirect.com/science/article/pii/S0020025513006592"
+      }
+    ]
+  },
+  {
+    "id": "p01bdbcda2",
+    "year": 2014,
+    "month": 1,
+    "section": "international-journals",
+    "title": "Processing time-dependent shortest path queries without pre-computed speed information on road networks",
+    "authors": "Kim, J., Han, W., Oh, J., Kim, S., and Yu, H.",
+    "venue": "Inf. Sci.",
+    "details": "Information Sciences, Vol. 255, pp. 135-154, Jan. 2014 (ISSN: 0020-0255)",
+    "links": [
+      {
+        "label": "PDF",
+        "url": "http://www.sciencedirect.com/science/article/pii/S0020025513005203"
+      }
+    ]
+  },
+  {
+    "id": "p1f72fce5d",
+    "year": 2013,
+    "month": 11,
+    "section": "invited-talks",
+    "title": "Big Graph Data Processing",
+    "authors": "",
+    "venue": "Google",
+    "details": "Google, USA, November 2013",
+    "links": []
+  },
+  {
+    "id": "p33aeb6dc5",
+    "year": 2013,
+    "month": 10,
+    "section": "invited-talks",
+    "title": "Big Graph Data Processing",
+    "authors": "",
+    "venue": "IBM",
+    "details": "IBM, USA, October 2013",
+    "links": []
+  },
+  {
+    "id": "p7525dd3a7",
+    "year": 2013,
+    "month": 10,
+    "section": "invited-talks",
+    "title": "Big Graph Data Processing",
+    "authors": "",
+    "venue": "HP",
+    "details": "HP, USA, October 2013",
+    "links": []
+  },
+  {
+    "id": "p9775b9c17",
+    "year": 2013,
+    "month": 10,
+    "section": "invited-talks",
+    "title": "Big Graph Data Processing",
+    "authors": "",
+    "venue": "Facebook",
+    "details": "Facebook, USA, October 2013",
+    "links": []
+  },
+  {
+    "id": "pea8f946ff",
+    "year": 2013,
+    "month": 10,
+    "section": "invited-talks",
+    "title": "Big Graph Data Processing",
+    "authors": "",
+    "venue": "Oracle",
+    "details": "Oracle, USA, October 2013",
+    "links": []
+  },
+  {
+    "id": "p51ad4c3df",
+    "year": 2013,
+    "month": 10,
+    "section": "invited-talks",
+    "title": "Big Graph Data Processing",
+    "authors": "",
+    "venue": "KT",
+    "details": "Distinguished Seminar, KT, Korea, October 2013",
+    "links": []
+  },
+  {
+    "id": "pf70297d5f",
+    "year": 2013,
+    "month": 9,
+    "section": "invited-talks",
+    "title": "Big Graph Data Processing",
+    "authors": "",
+    "venue": "Data Streams",
+    "details": "Data Streams, Korea, September 2013",
+    "links": []
+  },
+  {
+    "id": "p69892d12e",
+    "year": 2013,
+    "month": 8,
+    "section": "international-conference-proceedings",
+    "title": "TurboGraph: A Fast Parallel Graph Engine Handling Billion-scale Graphs in a Single PC",
+    "authors": "Han, W., Lee, S., Park, K., Lee, J., Kim, M., Kim, J. and Yu, H.",
+    "venue": "KDD",
+    "details": "In Proc. 19th ACM SIGKDD Int’l Conf. on Knowledge Discovery and Data Mining, Chicago, Illinois, Aug. 2013",
+    "links": [
+      {
+        "label": "PDF",
+        "url": "http://dl.acm.org/citation.cfm?id=2487575.2487581&coll=DL&dl=ACM&CFID=244747254&CFTOKEN=59063050"
+      }
+    ]
+  },
+  {
+    "id": "pf29c054c3",
+    "year": 2013,
+    "month": 8,
+    "section": "invited-talks",
+    "title": "Big Graph Data Processing",
+    "authors": "",
+    "venue": "Samsung Electronics",
+    "details": "Samsung Electronics, Korea, August 2013",
+    "links": []
+  },
+  {
+    "id": "pb0878df3d",
+    "year": 2013,
+    "month": 7,
+    "section": "domestic-patents",
+    "title": "RDF 데이터에 대한 SPARQL 질의 결과의 개체 관계 변형 시스템 및 그 방법",
+    "authors": "한 욱신, 이 정훈",
+    "venue": "KR Patent",
+    "details": "특허청, 특허등록번호 10-1288208, 등록일, 2013년 7월",
+    "links": [
+      {
+        "label": "PDF",
+        "url": "https://drive.google.com/file/d/1u18DvaJWWw4qXvM_JbefOPlNh63NkMaK/view?usp=sharing"
+      }
+    ]
+  },
+  {
+    "id": "pd1bd8187c",
+    "year": 2013,
+    "month": 6,
+    "section": "international-conference-proceedings",
+    "title": "TurboISO: Towards UltraFast and Robust Subgraph Isomorphism Search in Large Graph Databases",
+    "authors": "Han, W., Lee, J., and Lee, J.",
+    "venue": "SIGMOD",
+    "details": "In Proc. 39th Int’l conf. on Management of Data, ACM SIGMOD, New York, USA, Jun. 2013",
+    "links": [
+      {
+        "label": "PDF",
+        "url": "http://dl.acm.org/citation.cfm?id=2465300"
+      }
+    ]
+  },
+  {
+    "id": "pb3d2e8f08",
+    "year": 2013,
+    "month": 5,
+    "section": "domestic-patents",
+    "title": "대용량 온톨로지 데이터를 위한 메디톨로지 시스템 및 그 방법",
+    "authors": "한 욱신, 이 정훈",
+    "venue": "KR Patent",
+    "details": "특허청, 특허등록번호 10-1263583, 등록일, 2013년 5월",
+    "links": [
+      {
+        "label": "PDF",
+        "url": "https://drive.google.com/file/d/1SG3bYjrBfO5osvRu637q_xAi6Otwzcb8/view?usp=sharing"
+      }
+    ]
+  },
+  {
+    "id": "pc9c919835",
+    "year": 2012,
+    "month": 12,
+    "section": "international-journals",
+    "title": "An In-depth Comparison of Subgraph Isomorphism Algorithms in Graph Databases",
+    "authors": "Lee, J., Han, W., Kasperovics, R., and Lee, J.",
+    "venue": "VLDB",
+    "details": "In 39th Int’l Conf. on Very Large Data Bases (VLDB) / Proc. the VLDB Endowment (PVLDB), Vol. 6, No. 2, pp. 133-144, Dec. 2012 (ISSN: 2150-8097)",
+    "links": [
+      {
+        "label": "PDF",
+        "url": "http://dl.acm.org/citation.cfm?id=2448946"
+      }
+    ]
+  },
+  {
+    "id": "pae14616cb",
+    "year": 2012,
+    "month": 12,
+    "section": "domestic-journals",
+    "title": "자율 군집 소프트웨어 플랫폼 라우터들을 위한 데이터 관리 시스템의 설계",
+    "authors": "이 정훈, 누엔비밍치, 한 욱신",
+    "venue": "데이터베이스 연구회지",
+    "details": "데이터베이스 연구회지, Vol 28, No. 3, pp. 105-118, 2012년 12월",
+    "links": []
+  },
+  {
+    "id": "p6d9c106b8",
+    "year": 2012,
+    "month": 10,
+    "section": "international-conference-proceedings",
+    "title": "Mapping the Field of Bioinformatics with a Content and Co-authorship Analysis",
+    "authors": "Song, M., Yang, C. C., Tang, X., and Han, W.",
+    "venue": "BHI",
+    "details": "In 2012 Int’l Workshop on Biomedical and Health Informatics (BHI 2012), in conjunction with BIBM conf., Philadelphia, USA, Oct. 2012",
+    "links": [
+      {
+        "label": "PDF",
+        "url": "http://ieeexplore.ieee.org/xpls/abs_all.jsp?arnumber=6470238&tag=1"
+      }
+    ]
+  },
+  {
+    "id": "pa4df7e33f",
+    "year": 2012,
+    "month": 9,
+    "section": "domestic-patents",
+    "title": "멀티 코어 씨피유 환경에서 병렬 질의 최적화 방법 및 시스템",
+    "authors": "한 욱신, 이 진수",
+    "venue": "KR Patent",
+    "details": "특허청, 특허등록번호 10-1185706, 등록일, 2012년 9월",
+    "links": [
+      {
+        "label": "PDF",
+        "url": "https://drive.google.com/file/d/1waLbQKvVOnRtHUosXChSeP019VdjGS2T/view?usp=sharing"
+      }
+    ]
+  },
+  {
+    "id": "p76f741dd7",
+    "year": 2012,
+    "month": 7,
+    "section": "invited-talks",
+    "title": "New Approach for Processing Ranked Subsequence Matching Based on Ranked Union",
+    "authors": "",
+    "venue": "iDB",
+    "details": "the 4th Int’l Workshop with Mentors on Databases (iDB), Web and Information Management for Young Researchers, Nagoya, Japan, July 2012",
+    "links": []
+  },
+  {
+    "id": "p680f38ed1",
+    "year": 2012,
+    "month": 4,
+    "section": "international-conference-proceedings",
+    "title": "Data Management Challenges and Opportunities in Cloud Computing",
+    "authors": "Shim, K., Cha, S., Chen, L., Han, W., Srivastava, D., Tanaka, K., Yu, H., and Zhou, X.",
+    "venue": "DASFAA",
+    "details": "In 17th Int’l Conf. on Database Systems for Advanced Applications (DASFAA), Busan, South Korea, Apr. 2012",
+    "links": [
+      {
+        "label": "PDF",
+        "url": "http://www.springerlink.com/content/k232582677u36327/"
+      }
+    ]
+  },
+  {
+    "id": "p17b4dccb4",
+    "year": 2012,
+    "month": 4,
+    "section": "international-patents",
+    "title": "System, Method, And Apparatus for Parallelizing Query Optimization",
+    "authors": "Wook-Shin Han, Wooseong Kwak, Jinsoo Lee, Guy M. Lohman, and Volker Markl",
+    "venue": "US Patent",
+    "details": "U.S. Patent No. 8,166,022 B2, Apr. 2012",
+    "links": []
+  },
+  {
+    "id": "pde2750e1a",
+    "year": 2011,
+    "month": 12,
+    "section": "domestic-journals",
+    "title": "부분 매칭 Xpath를 이용하는 견고한 웹 페이지 데이터 추출 방법",
+    "authors": "이 정훈, 한 욱신",
+    "venue": "KIISE DB",
+    "details": "한국정보과학회 논문지: 데이타베이스, Vol. 38, No. 6, pp. 413-422, 2011년 12월",
+    "links": []
+  },
+  {
+    "id": "p15323269c",
+    "year": 2011,
+    "month": 12,
+    "section": "domestic-patents",
+    "title": "웹페이지에서 공간 조인을 활용한 튜플 추출 시스템 및 방법",
+    "authors": "한 욱신, 곽 우성",
+    "venue": "KR Patent",
+    "details": "특허청, 특허등록번호 10-1093427, 등록일, 2011년 12월",
+    "links": [
+      {
+        "label": "PDF",
+        "url": "https://drive.google.com/file/d/1kopbeuHjr_ZH2qUHakawgA2QAMVgNuX9/view?usp=sharing"
+      }
+    ]
+  },
+  {
+    "id": "p23d5f8948",
+    "year": 2011,
+    "month": 11,
+    "section": "international-conference-proceedings",
+    "title": "Extracting Biomedical Concepts from Fulltext by Relative Importance in a Graph Model",
+    "authors": "Song, M., Bleik, S., Yu, H., and Han, W.",
+    "venue": "BHI",
+    "details": "In 2011 Int’l Workshop on Biomedical and Health Informatics (BHI 2011), in conjunction with BIBM conf., Atlanta, GA, Nov. 2011",
+    "links": [
+      {
+        "label": "PDF",
+        "url": "http://ieeexplore.ieee.org/xpls/abs_all.jsp?arnumber=6112433"
+      }
+    ]
+  },
+  {
+    "id": "pbfebfd265",
+    "year": 2011,
+    "month": 10,
+    "section": "international-conference-proceedings",
+    "title": "On Supporting Efﬁcient Updates of Regular Expression Indexes in RDF Databases",
+    "authors": "Lee, J., Kasperovics, R., Han, W., and Cho, H.",
+    "venue": "DTMBIO",
+    "details": "In Proc. 5th Int’l Workshop on Data and Text Mining in Biomedical Informatics (DTMBIO 2011), in conjunction with CIKM conf., Glasgow, U.K., Oct. 2011 (Corresponding Author)",
+    "links": [
+      {
+        "label": "PDF",
+        "url": "http://dl.acm.org/citation.cfm?id=2064711"
+      }
+    ]
+  },
+  {
+    "id": "p2e5bd2582",
+    "year": 2011,
+    "month": 10,
+    "section": "domestic-journals",
+    "title": "RDF 데이터에 대한 SPARQL 질의 결과의 개체-관계 변형",
+    "authors": "이 정훈, 이 상연, 한 욱신",
+    "venue": "KIISE DB",
+    "details": "한국정보과학회 논문지: 데이타베이스, Vol. 38, No. 5, pp. 303-316, 2011년 10월",
+    "links": []
+  },
+  {
+    "id": "pc54ba3e7e",
+    "year": 2011,
+    "month": 8,
+    "section": "domestic-journals",
+    "title": "대용량 온톨로지 데이터의 편집을 위한 툴의 개발",
+    "authors": "이 정훈, 정 성문, 한 욱신",
+    "venue": "데이타베이스 연구",
+    "details": "데이타베이스 연구, Vol. 27, No. 2, pp. 3-26, 2011년 8월",
+    "links": []
+  },
+  {
+    "id": "pef6cb8daf",
+    "year": 2011,
+    "month": 6,
+    "section": "international-conference-proceedings",
+    "title": "A New Approach for Processing Ranked Subsequence Matching Based on Ranked Union",
+    "authors": "Han, W., Lee, J., Moon, Y., Hwang, S., and Yu, H.",
+    "venue": "SIGMOD",
+    "details": "In Proc. 37th Int’l Conf. on Management of Data, ACM SIGMOD, Athens, Greece, Jun. 2011",
+    "links": [
+      {
+        "label": "PDF",
+        "url": "http://dl.acm.org/citation.cfm?id=1989371"
+      }
+    ]
+  },
+  {
+    "id": "p72902d0bb",
+    "year": 2011,
+    "month": 6,
+    "section": "international-conference-proceedings",
+    "title": "iGraph in Action: Performance Analysis of Disk-Based Graph Indexing Techniques",
+    "authors": "Han, W., Duc, P., Lee, J., Kasperovics, R., and Yu, J.",
+    "venue": "SIGMOD",
+    "details": "In Proc. 37th Int’l Conf. on Management of Data, ACM SIGMOD, Athens, Greece, Jun. 2011",
+    "links": [
+      {
+        "label": "PDF",
+        "url": "http://dl.acm.org/citation.cfm?id=1989464"
+      }
+    ]
+  },
+  {
+    "id": "p9d493124a",
+    "year": 2011,
+    "month": 6,
+    "section": "international-conference-proceedings",
+    "title": "Exact Indexing for Support Vector Machines",
+    "authors": "Yu, H., Ko, I., Kim, Y., Hwang, S., and Han, W.",
+    "venue": "SIGMOD",
+    "details": "In Proc. 37th Int’l Conf. on Management of Data, ACM SIGMOD, Athens, Greece, Jun. 2011",
+    "links": [
+      {
+        "label": "PDF",
+        "url": "http://dl.acm.org/citation.cfm?id=1989398"
+      }
+    ]
+  },
+  {
+    "id": "p617cbc07a",
+    "year": 2011,
+    "month": 6,
+    "section": "domestic-patents",
+    "title": "부분 매칭을 이용한 웹 페이지의 데이터 추출 방법 및 그 기록매체",
+    "authors": "한 욱신, 양 진옥, 박 세영",
+    "venue": "KR Patent",
+    "details": "특허청, 특허등록번호 10-1045481, 등록일, 2011년 6월",
+    "links": [
+      {
+        "label": "PDF",
+        "url": "https://drive.google.com/file/d/1hBXyLYeVHRaDrY_Egay9RNl6DfBhuzsZ/view?usp=sharing"
+      }
+    ]
+  },
+  {
+    "id": "p7e2ad5691",
+    "year": 2011,
+    "month": 5,
+    "section": "domestic-conference-proceedings",
+    "title": "대용량 온톨로지 데이터의 가시화 연구",
+    "authors": "정 성문, 이 정훈, 한 욱신",
+    "venue": "KIPS",
+    "details": "제 35회 한국정보처리학회 춘계학술대회 논문집, Vol. 18, No. 1, pp. 1322-1323, 2011년 5월",
+    "links": []
+  },
+  {
+    "id": "p4cf70306e",
+    "year": 2011,
+    "month": 5,
+    "section": "domestic-conference-proceedings",
+    "title": "메디톨로지: 의료 온톨로지 데이터의 가시화를 위한 툴",
+    "authors": "이 정훈, 정 성문, 한 욱신",
+    "venue": "KIPS",
+    "details": "제 35회 한국정보처리학회 춘계학술대회 논문집, Vol. 18, No. 1, pp. 1321-1322, 2011년 5월",
+    "links": []
+  },
+  {
+    "id": "pbab25461a",
+    "year": 2011,
+    "month": 4,
+    "section": "domestic-journals",
+    "title": "시계열 데이터베이스에서 순위를 지원하는 서브시퀀스 매칭을 위한 시각화 툴",
+    "authors": "이 성진, 이 진수, 조 훈, 한 욱신",
+    "venue": "KIISE DB",
+    "details": "한국정보과학회 논문지: 데이타베이스, Vol. 38, No. 2, pp. 92-103, 2011년 4월",
+    "links": []
+  },
+  {
+    "id": "p772b88955",
+    "year": 2011,
+    "month": 0,
+    "section": "international-journals",
+    "title": "Combining Active Learning and Semi-supervised Learning Techniques to Extract Protein Interaction Sentences",
+    "authors": "Song, M., Yu, H., and Han, W.",
+    "venue": "BMC Bioinformatics",
+    "details": "BMC Bioinformatics, 2011 (ISSN: 1471-2105)",
+    "links": [
+      {
+        "label": "PDF",
+        "url": "http://link.springer.com/article/10.1186%2F1471-2105-12-S12-S4#"
+      }
+    ]
+  },
+  {
+    "id": "p61e4361de",
+    "year": 2011,
+    "month": 0,
+    "section": "international-journals",
+    "title": "Processing SPARQL Queries with Regular Expressions in RDF Databases",
+    "authors": "Lee, J., Pham, M., Lee, J., Han, W., Cho, H., Yu, H., and Lee, J.",
+    "venue": "BMC Bioinformatics",
+    "details": "BMC Bioinformatics, 2011 (ISSN: 1471-2105) (Corresponding Author)",
+    "links": [
+      {
+        "label": "PDF",
+        "url": "http://www.biomedcentral.com/1471-2105/12/S2/S6"
+      }
+    ]
+  },
+  {
+    "id": "pe6f18fc93",
+    "year": 2011,
+    "month": 0,
+    "section": "others",
+    "title": "Special issue: best papers of APWeb 2010",
+    "authors": "Han, W., Srivastava, D., and Yu, G.",
+    "venue": "WWW J.",
+    "details": "World Wide Web Journal, 2011",
+    "links": [
+      {
+        "label": "PDF",
+        "url": "http://www.springerlink.com/content/kl186v205845453t/fulltext.pdf"
+      }
+    ]
+  },
+  {
+    "id": "p4a4125545",
+    "year": 2010,
+    "month": 11,
+    "section": "international-journals",
+    "title": "Type-Level Access Pattern View: Enhancing Prefetching Performance Using the Iterative and Recursive Patterns",
+    "authors": "Han, W., Loh, W., and Whang, K.",
+    "venue": "Inf. Sci.",
+    "details": "Information Sciences, Vol. 180, No. 21, pp. 4118-4135, Nov. 2010 (ISSN: 0020-0255)",
+    "links": [
+      {
+        "label": "PDF",
+        "url": "http://ac.els-cdn.com/S0020025510003245/1-s2.0-S0020025510003245-main.pdf?_tid=f91c26bcff89259d7558d819e6ea7cf9&acdnat=1336010269_78c860a3fd765e4173cd8ca57c121836"
+      }
+    ]
+  },
+  {
+    "id": "pc3dbc8422",
+    "year": 2010,
+    "month": 10,
+    "section": "international-journals",
+    "title": "Tightly-Coupled Spatial Database Features in the Odysseus/OpenGIS DBMS for High-Performance",
+    "authors": "Whang, K., Lee, J., Kim, M., Lee, M., Lee, K., Han, W., and Kim, J.",
+    "venue": "GeoInformatica",
+    "details": "GeoInformatica, Vol. 14, No. 4, pp. 425-446, Oct. 2010 (ISSN: 1384-6175)",
+    "links": [
+      {
+        "label": "PDF",
+        "url": "http://www.springerlink.com/content/m6851246706v6n65/fulltext.pdf"
+      }
+    ]
+  },
+  {
+    "id": "p4e0cebefc",
+    "year": 2010,
+    "month": 10,
+    "section": "international-conference-proceedings",
+    "title": "Dynamic Concept Ontology Construction for PubMed Queries",
+    "authors": "Oh, J., Kim, T., Park, S., Han, W., and Yu, H.",
+    "venue": "DTMBIO",
+    "details": "In Proc. 4th Int’l Workshop on Data and Text Mining in Biomedical Informatics (DTMBIO 2010), in conjunction with CIKM conf., Toronto, Canada, Oct. 2010",
+    "links": [
+      {
+        "label": "PDF",
+        "url": "http://dl.acm.org/citation.cfm?id=1871885"
+      }
+    ]
+  },
+  {
+    "id": "p9fa1b8471",
+    "year": 2010,
+    "month": 9,
+    "section": "international-journals",
+    "title": "XMin: Minimizing Tree Pattern Queries with Minimality Guarantee",
+    "authors": "Lee, K., Whang, K., and Han, W.",
+    "venue": "WWW J.",
+    "details": "World Wide Web Journal, Vol. 13, No. 3, pp. 343-371, Sept., 2010 (ISSN: 1386-145X)",
+    "links": [
+      {
+        "label": "PDF",
+        "url": "http://www.springerlink.com/content/404448t43m80xr45/fulltext.pdf"
+      }
+    ]
+  },
+  {
+    "id": "pe31b041c8",
+    "year": 2010,
+    "month": 9,
+    "section": "international-journals",
+    "title": "iGraph: A Framework for Comparisons of Disk-based Graph Indexing Techniques",
+    "authors": "Han, W., Lee, J., Duc, P., and Yu, J.",
+    "venue": "VLDB",
+    "details": "In 36th Int’l Conf. on Very Large Data Bases (VLDB) / Proc. the VLDB Endowment (PVLDB), Vol. 3, No.1, pp. 449-459, Sept. 2010. (invited to VLDB Journal as best of VLDB, 2010 (ISSN: 2150-8097)",
+    "links": [
+      {
+        "label": "PDF",
+        "url": "http://dl.acm.org/citation.cfm?id=1920901"
+      }
+    ]
+  },
+  {
+    "id": "p85bc6551b",
+    "year": 2010,
+    "month": 8,
+    "section": "international-journals",
+    "title": "Structural Consistency: Enabling XML Keyword Search to Eliminate Spurious Results Consistently",
+    "authors": "Lee, K., Whang, K., Han, W., and Kim, M.",
+    "venue": "VLDB J.",
+    "details": "The VLDB Journal, Vol. 19, No. 4, pp. 503-529, Aug. 2010 (ISSN: 1066-8888)",
+    "links": [
+      {
+        "label": "PDF",
+        "url": "http://www.springerlink.com/content/83338762l176955t/"
+      }
+    ]
+  },
+  {
+    "id": "pb306f1b58",
+    "year": 2010,
+    "month": 7,
+    "section": "international-conference-proceedings",
+    "title": "Combining Active Learning and Semi-supervised Learning Techniques to Extract Protein Interaction Sentences",
+    "authors": "Song, M., Yu, H., and Han, W.",
+    "venue": "BIOKDD",
+    "details": "In Proc. 10th Int’l Workshop on Data Mining in Bioinformatics (BIOKDD 2010), in conjunction with SIGKDD conf., Washington, D.C., USA, Jul. 2010",
+    "links": [
+      {
+        "label": "PDF",
+        "url": "http://www.springerlink.com/content/a06r18053kq3mp47/fulltext.pdf"
+      }
+    ]
+  },
+  {
+    "id": "p7a92784b0",
+    "year": 2010,
+    "month": 7,
+    "section": "domestic-journals",
+    "title": "압축 지역성 수준에 기반한 캐쉬 인식 압축 색인",
+    "authors": "김 원식, 유 재준, 이 진수, 한 욱신",
+    "venue": "KMMS",
+    "details": "한국멀티미디어학회 논문지, Vol. 13, No. 7, pp. 1023-1043, 2010년 7월",
+    "links": []
+  },
+  {
+    "id": "p520981f7b",
+    "year": 2010,
+    "month": 3,
+    "section": "international-conference-proceedings",
+    "title": "On Supporting Effective Web Extraction",
+    "authors": "Han, W., Kwak, W., and Yu, H.",
+    "venue": "ICDE",
+    "details": "In Proc. 26th Int’l Conf. on Data Engineering (ICDE 2010), Los Angeles, USA, Mar. 2010",
+    "links": [
+      {
+        "label": "PDF",
+        "url": "http://www.computer.org/csdl/proceedings/icde/2010/5445/00/05447932-abs.html"
+      }
+    ]
+  },
+  {
+    "id": "p86de88a47",
+    "year": 2010,
+    "month": 0,
+    "section": "international-journals",
+    "title": "Enabling multi-level relevance feedback on PubMed by integrating rank learning into DBMS",
+    "authors": "Yu, H., Kim, T., Oh, J., Ko, I., Kim, S., and Han, W.",
+    "venue": "BMC Bioinformatics",
+    "details": "BMC Bioinformatics, 2010 (ISSN: 1471-2105) (Corresponding Author)",
+    "links": [
+      {
+        "label": "PDF",
+        "url": "http://dl.acm.org/citation.cfm?id=1651328"
+      }
+    ]
+  },
+  {
+    "id": "p71ed8bb1c",
+    "year": 2009,
+    "month": 11,
+    "section": "international-conference-proceedings",
+    "title": "Efficient Feature Weighting Methods for Ranking",
+    "authors": "Yu, H., Oh, J., and Han, W.",
+    "venue": "CIKM",
+    "details": "In Proc. 18th Int’l Conf. on Information and Knowledge Management (ACM CIKM), Hong Kong, Nov. 2009",
+    "links": [
+      {
+        "label": "PDF",
+        "url": "http://dl.acm.org/citation.cfm?id=1646100"
+      }
+    ]
+  },
+  {
+    "id": "p9ffb23038",
+    "year": 2009,
+    "month": 11,
+    "section": "international-conference-proceedings",
+    "title": "Enabling Multi-Level Relevance Feedback on PubMed by Integrating Rank Learning into DBMS",
+    "authors": "Yu, H., Kim, T., Oh, J., Ko, I., Kim, S., and Han, W.",
+    "venue": "DTMBIO",
+    "details": "In Proc. ACM Third Int’l Workshop on Data and Text Mining in Bioinformatics (in conjunction with ACM CIKM), Hong Kong, Nov. 2009",
+    "links": [
+      {
+        "label": "PDF",
+        "url": "http://dl.acm.org/citation.cfm?id=1651328"
+      }
+    ]
+  },
+  {
+    "id": "p03a1630b0",
+    "year": 2009,
+    "month": 11,
+    "section": "domestic-conference-proceedings",
+    "title": "시계열 데이터베이스에서 순위를 지원하는 서브시퀀스 매칭 방법을 위한 시각화 툴",
+    "authors": "이 성진,이 진수,조 훈,한 욱신",
+    "venue": "KIPS",
+    "details": "제 32회 한국정보처리학회 추계학술대회 논문집, Vol.1 6, No. 2, pp. 787-788, 2009년 11월",
+    "links": []
+  },
+  {
+    "id": "pb92c682e5",
+    "year": 2009,
+    "month": 10,
+    "section": "domestic-conference-proceedings",
+    "title": "LexGrid와 Galen 온톨로지 툴의 비교",
+    "authors": "정 성문,이 진수,김 화선,김 신영,조 훈,한 욱신",
+    "venue": "KOSMI",
+    "details": "2009년 대한의료 정보학회 추계학술대회, pp. 190, 2009년 10월",
+    "links": []
+  },
+  {
+    "id": "pb59e4dd25",
+    "year": 2009,
+    "month": 8,
+    "section": "domestic-journals",
+    "title": "허밍 대수를 이용한 허밍 질의처리 시스템",
+    "authors": "신 제용, 한 욱신, 이 종학",
+    "venue": "KIISE 컴퓨팅",
+    "details": "한국정보과학회 논문지: 컴퓨팅의 실제 및 레터, Vol. 15, No. 8., 2009년 8월",
+    "links": []
+  },
+  {
+    "id": "p8152a23a6",
+    "year": 2009,
+    "month": 6,
+    "section": "international-conference-proceedings",
+    "title": "Dependency-Aware Reordering for Parallelizing Query Optimization in Multi-Core CPUs",
+    "authors": "Han, W. and Lee, J.",
+    "venue": "SIGMOD",
+    "details": "In Proc. 35th Int’l Conf. on Management of Data, ACM SIGMOD, Providence, Rhode Island, Jun. 2009",
+    "links": [
+      {
+        "label": "PDF",
+        "url": "http://dl.acm.org/citation.cfm?id=1559853"
+      }
+    ]
+  },
+  {
+    "id": "pe3210f026",
+    "year": 2009,
+    "month": 2,
+    "section": "international-journals",
+    "title": "Cost-Based Predictive Spatio-Temporal Join",
+    "authors": "Han, W., Kim, J., Lee, B., Tao, Y., and Markl, V.",
+    "venue": "TKDE",
+    "details": "IEEE Transactions on Knowledge and Data Engineering, Vol. 21, No. 2, pp. 220-233, Feb. 2009 (ISSN: 1041-4347)",
+    "links": [
+      {
+        "label": "PDF",
+        "url": "http://citeseerx.ist.psu.edu/viewdoc/summary?doi=10.1.1.158.260"
+      }
+    ]
+  },
+  {
+    "id": "pbbd33dd88",
+    "year": 2008,
+    "month": 9,
+    "section": "invited-talks",
+    "title": "Advanced Query Optimization Techniques in a Parallel Computing Environment",
+    "authors": "",
+    "venue": "iDB",
+    "details": "the 1st Int’l Workshop with Mentors on Databases (iDB), Web and Information Management for Young Researchers, Fukushima, Japan, September 2008",
+    "links": []
+  },
+  {
+    "id": "p03f9d0495",
+    "year": 2008,
+    "month": 8,
+    "section": "international-journals",
+    "title": "Parallelizing Query Optimization",
+    "authors": "Han, W., Kwak, W., Lee, J., Lohman, G., and Markl, V.",
+    "venue": "VLDB",
+    "details": "In 34th Int’l Conf. on Very Large Data Bases (VLDB) / Proc. the VLDB Endowment (PVLDB), Vol. 1, No. 1, Aug. 2008 (ISSN: 2150-8097)",
+    "links": [
+      {
+        "label": "PDF",
+        "url": "http://dl.acm.org/citation.cfm?id=1453882"
+      }
+    ]
+  },
+  {
+    "id": "p123b2cf21",
+    "year": 2008,
+    "month": 8,
+    "section": "international-journals",
+    "title": "StreamTX: Extracting Tuples from Streaming XML Data",
+    "authors": "Han, W., Jiang, H., Ho, H., and Li, Q.",
+    "venue": "VLDB",
+    "details": "In 34th Int’l Conf. on Very Large Data Bases (VLDB) / Proc. the VLDB Endowment (PVLDB), Vol. 1, No. 1, Aug. 2008 (ISSN: 2150-8097)",
+    "links": [
+      {
+        "label": "PDF",
+        "url": "http://dl.acm.org/citation.cfm?id=1453891"
+      }
+    ]
+  },
+  {
+    "id": "pb48a29b56",
+    "year": 2008,
+    "month": 8,
+    "section": "domestic-journals",
+    "title": "DTW 거리를 지원하는 범위 서브시퀀스 매칭",
+    "authors": "한 욱신, 이 진수, 문 양세",
+    "venue": "KIISE 컴퓨팅",
+    "details": "한국정보과학회 논문지: 컴퓨팅의 실제 및 레터, Vol. 14, No. 6, 2008년 8월",
+    "links": []
+  },
+  {
+    "id": "p7813b980f",
+    "year": 2008,
+    "month": 6,
+    "section": "international-patents",
+    "title": "Efficient Tuple Extraction from Streaming XML Data",
+    "authors": "Han, W., Ho, C., Jiang, H., and Li, Q.",
+    "venue": "US App.",
+    "details": "U.S. App No. 12/134,080, June 2008",
+    "links": []
+  },
+  {
+    "id": "p3b802771f",
+    "year": 2007,
+    "month": 10,
+    "section": "domestic-journals",
+    "title": "T-Cache: 시계열 배관 데이터를 위한 고성능 캐시 관리자",
+    "authors": "신 제용, 이 진수, 김 원식, 김 선효, 윤 민아, 한 욱신, 정 순기, 박 세영",
+    "venue": "KIISE 컴퓨팅",
+    "details": "한국정보과학회 논문지: 컴퓨팅의 실제 및레터, Vol. 13, No. 5, pp. 293-299, 2007년 10월",
+    "links": []
+  },
+  {
+    "id": "pef73571bb",
+    "year": 2007,
+    "month": 9,
+    "section": "international-conference-proceedings",
+    "title": "Ranked Subsequence Matching in Time-series Databases",
+    "authors": "Han, W., Lee, J., Moon, Y., and Jiang, H.",
+    "venue": "VLDB",
+    "details": "In Proc. 33rd Int’l Conf. on Very Large Data Bases (VLDB), Vienna, Austria, Sept., 2007",
+    "links": [
+      {
+        "label": "PDF",
+        "url": "http://dl.acm.org/citation.cfm?id=1325902"
+      }
+    ]
+  },
+  {
+    "id": "p7c751e156",
+    "year": 2007,
+    "month": 8,
+    "section": "international-conference-proceedings",
+    "title": "A Scalable Pipeline Data Processing Framework Using Database and Visualization Techniques",
+    "authors": "Han, W., Jung, S., Shin, J., Lee, J., Yoon, M., Yoon, C., Seo, W., and Koo, S.",
+    "venue": "ICIC",
+    "details": "In Proc. Int’l Conf. on Intelligent Computing (ICIC 2007), Qing Dao, China, Aug. 2007",
+    "links": [
+      {
+        "label": "PDF",
+        "url": "http://dl.acm.org/citation.cfm?id=1777492"
+      }
+    ]
+  },
+  {
+    "id": "p6a8662ba6",
+    "year": 2007,
+    "month": 7,
+    "section": "international-journals",
+    "title": "The Dynamic Predicate: Integrating Access Control with Query Processing in XML Databases",
+    "authors": "Lee, J., Whang, K., Han, W., and Song, I.",
+    "venue": "VLDB J.",
+    "details": "The VLDB Journal , Vol. 16, No. 3, pp. 371-387, Jul. 2007 (ISSN: 1066-8888)",
+    "links": [
+      {
+        "label": "PDF",
+        "url": "http://dl.acm.org/citation.cfm?id=1265299"
+      }
+    ]
+  },
+  {
+    "id": "pd7d7f56eb",
+    "year": 2007,
+    "month": 6,
+    "section": "international-conference-proceedings",
+    "title": "Progressive Optimization in a Shared-Nothing Parallel Database",
+    "authors": "Han, W., Ng, J., Markl, V., Kache, H., and Kandil, M.",
+    "venue": "SIGMOD",
+    "details": "In Proc. 33rd Int’l Conf. on Management of Data, ACM SIGMOD, Beijing, China, Jun. 2007",
+    "links": [
+      {
+        "label": "PDF",
+        "url": "http://dl.acm.org/citation.cfm?id=1247569"
+      }
+    ]
+  },
+  {
+    "id": "pb556460d2",
+    "year": 2007,
+    "month": 5,
+    "section": "international-conference-proceedings",
+    "title": "Mapping-Driven XML Transformation",
+    "authors": "Jiang, H., Ho, H., Popa, L., and Han, W.",
+    "venue": "WWW",
+    "details": "In Proc. 16th Int’l World Wide Web Conf. (WWW), Banff, Canada, May 2007",
+    "links": [
+      {
+        "label": "PDF",
+        "url": "http://dl.acm.org/citation.cfm?id=1242715"
+      }
+    ]
+  },
+  {
+    "id": "pdb6d1b632",
+    "year": 2007,
+    "month": 2,
+    "section": "domestic-journals",
+    "title": "CC-Gist : 임의의 캐시 인식 검색 트리를 효율적으로 구현하기 위한 일반화된 프레임 워크",
+    "authors": "노 웅기, 김 원식, 한 욱신",
+    "venue": "KIPS DB",
+    "details": "한국정보처리학회 논문지:데이타베이스, Vol. 14, No. 1, pp. 21-34, 2007년 2월",
+    "links": []
+  },
+  {
+    "id": "p913817539",
+    "year": 2006,
+    "month": 11,
+    "section": "international-journals",
+    "title": "Hippocratic XML Databases: A Model and an Access Control Mechanism",
+    "authors": "Lee, J., Whang, K., Han, W., and Song, I.",
+    "venue": "CSSE",
+    "details": "Int’l Journal of Computer Systems Science & Engineering, Vol. 21, No. 6, pp. 395-404, Nov. 2006 (ISSN: 0267-6192)",
+    "links": [
+      {
+        "label": "PDF",
+        "url": "http://astp.jst.go.jp/modules/search/DocumentDetail/1226-2285%2B%2540%2B1229-7739%2B%2540%2B_31_6_Hippocratic%2BXML%2BDatabases%253A%2BA%2BModel%2Band%2BAccess%2BControl%2BMechanism_%25ED%259E%2588%25ED%258F%25AC%25ED%2581%25AC%25EB%259D%25BC%25ED%2585%258C%25EC%258A%25A4%2BXML%2B%25EB%258D%25B0%25EC%259D%25B4%25ED%2584%25B0%25EB%25B2%25A0%25EC%259D%25B4%25EC%258A%25A4%253A%2B%25EB%25AA%25A8%25EB%258D%25B8%2B%25EB%25B0%258F%2B%25EC%2595%25A1%25EC%2584%25B8%25EC%258A%25A4%2B%25ED%2586%25B5%25EC%25A0%259C%2B%25EB%25B0%25A9%25EB%25B2%2595"
+      }
+    ]
+  },
+  {
+    "id": "pf8dcb3400",
+    "year": 2006,
+    "month": 9,
+    "section": "international-conference-proceedings",
+    "title": "POP/FED: Progressive Query Optimization for Federated Queries in DB2",
+    "authors": "Kache, H., Han, W., Markl, V., Raman, V., and Ewens, S.",
+    "venue": "VLDB",
+    "details": "In Proc. 32nd Int’l Conf. on Very large data bases (VLDB), Seoul, Korea, pp. 1175-1178, Sept., 2006",
+    "links": [
+      {
+        "label": "PDF",
+        "url": "http://dl.acm.org/citation.cfm?id=1164237"
+      }
+    ]
+  },
+  {
+    "id": "pe60de7874",
+    "year": 2006,
+    "month": 5,
+    "section": "international-conference-proceedings",
+    "title": "CC-GiST: Cache Conscious-Generalized Search Tree For Supporting Various Fast Intelligent Applications",
+    "authors": "Kim, W., Loh, W., and Han, W.",
+    "venue": "ISI",
+    "details": "In Proc. IEEE Intelligence and Security Informatics Conf. (ISI 2006), May 2006",
+    "links": [
+      {
+        "label": "PDF",
+        "url": "http://dl.acm.org/citation.cfm?id=2107049"
+      }
+    ]
+  },
+  {
+    "id": "p83c066a7a",
+    "year": 2006,
+    "month": 5,
+    "section": "international-conference-proceedings",
+    "title": "Performance Analysis of the Cache Conscious-Generalized Search Tree",
+    "authors": "Kim, W., Loh, W., and Han, W.",
+    "venue": "Intell. Storage",
+    "details": "In Proc. Int’l Workshop on Intelligent Storage Technology, May 2006 (Corresponding Author)",
+    "links": [
+      {
+        "label": "PDF",
+        "url": "https://dl.acm.org/doi/abs/10.1007/11758532_85"
+      }
+    ]
+  },
+  {
+    "id": "p4d20ce888",
+    "year": 2006,
+    "month": 4,
+    "section": "international-conference-proceedings",
+    "title": "Type-Level Access Pattern View: A Technique for Enhancing Prefetching Performance",
+    "authors": "Han, W., Loh, W., and Whang, K.",
+    "venue": "DASFAA",
+    "details": "In Proc. 11th Int’l Conf. on Database Systems for Advanced Applications (DASFAA), Apr. 2006",
+    "links": [
+      {
+        "label": "PDF",
+        "url": "https://koasas.kaist.ac.kr/handle/10203/100829"
+      }
+    ]
+  },
+  {
+    "id": "p215ec0fcb",
+    "year": 2006,
+    "month": 4,
+    "section": "invited-talks",
+    "title": "Efficient Evaluation of Partial Match Queries for XML Documents Using Information Retrieval Techniques",
+    "authors": "",
+    "venue": "IBM Almaden",
+    "details": "IBM Almaden Research Center, USA, April 2006",
+    "links": []
+  },
+  {
+    "id": "pe4a146a9e",
+    "year": 2006,
+    "month": 2,
+    "section": "international-journals",
+    "title": "Efficient Evaluation of Linear Path Expressions on Large-Scale Heterogeneous XML Documents Using Information Retrieval Techniques",
+    "authors": "Park, Y., Whang, K., Lee, B., and Han, W.",
+    "venue": "JSS",
+    "details": "Journal of Systems and Software, Vol. 79, No. 2, pp. 180-190, Feb. 2006 (ISSN: 0164-1212)",
+    "links": [
+      {
+        "label": "PDF",
+        "url": "http://ac.els-cdn.com/S0164121205001007/1-s2.0-S0164121205001007-main.pdf?_tid=2e31315f757b8bab6f303e8c292c700e&acdnat=1336010610_463306b1672d900794c401a2075cb327"
+      }
+    ]
+  },
+  {
+    "id": "p92cdaf2f3",
+    "year": 2006,
+    "month": 2,
+    "section": "international-journals",
+    "title": "Transform-Space View: Performing Spatial Join in the Transform Space Using Original-Space Indexes",
+    "authors": "Lee, M., Whang, K., Han, W., and Song, I.",
+    "venue": "TKDE",
+    "details": "IEEE Transactions on Knowledge and Data Engineering, Vol. 18, No. 2, pp. 245-260, Feb. 2006 (ISSN: 1041-4347)",
+    "links": [
+      {
+        "label": "PDF",
+        "url": "http://dl.acm.org/citation.cfm?id=1107342"
+      }
+    ]
+  },
+  {
+    "id": "p8d6141a36",
+    "year": 2005,
+    "month": 12,
+    "section": "international-journals",
+    "title": "Adaptive Row Major Order: a New Space Filling Curve for Efficient Spatial Join Processing in the Transform Space",
+    "authors": "Lee, M., Whang, K., Han, W., and Song, I.",
+    "venue": "JSS",
+    "details": "Journal of Systems and Software, Vol. 78, No. 3, pp. 257-269, Dec. 2005 (ISSN: 0164-1212)",
+    "links": [
+      {
+        "label": "PDF",
+        "url": "http://ac.els-cdn.com/S016412120400202X/1-s2.0-S016412120400202X-main.pdf?_tid=20e536a58b8c28ced451781e5f3180a7&acdnat=1336010761_4987ede379315ea3e7aac447f6470e02"
+      }
+    ]
+  },
+  {
+    "id": "pc1d36fd04",
+    "year": 2005,
+    "month": 11,
+    "section": "domestic-conference-proceedings",
+    "title": "배관시계열 데이터를 위한 캐시 관리자의 설계 및 구현",
+    "authors": "김 선효, 김 원식, 신 제용, 한 욱신",
+    "venue": "KIPS",
+    "details": "한국정보처리학회 추계학술대회 논문집, Vol. 12, No. 2, pp. 109-112, 2005년 11월",
+    "links": []
+  },
+  {
+    "id": "pada4c5c08",
+    "year": 2005,
+    "month": 10,
+    "section": "international-journals",
+    "title": "A Formal Framework for Prefetching Based on the Type-Level Access Pattern in Object-Relational DBMSs",
+    "authors": "Han, W., Whang, K., and Moon, Y.",
+    "venue": "TKDE",
+    "details": "IEEE Transactions on Knowledge and Data Engineering, Vol. 17, No. 10, pp. 1436-1488, Oct. 2005 (ISSN: 1041-4347)",
+    "links": [
+      {
+        "label": "PDF",
+        "url": "http://dl.acm.org/citation.cfm?id=1083969"
+      }
+    ]
+  },
+  {
+    "id": "pd291ede5c",
+    "year": 2005,
+    "month": 10,
+    "section": "domestic-journals",
+    "title": "동적 프레디킷: 히포크라테스 XML 데이타베이스를위한 효율적인 액세스 통제 방법",
+    "authors": "이 재길 , 한 욱신, 황 규영",
+    "venue": "KIISE DB",
+    "details": "한국정보과학회 논문지: 데이타베이스, Vol. 32, No. 5, pp. 473-486, 2005년 10월",
+    "links": []
+  },
+  {
+    "id": "pa4564f7a6",
+    "year": 2005,
+    "month": 8,
+    "section": "domestic-journals",
+    "title": "프리픽스 매취 조인을 이용한 XML 문서에 대한 분기경로 질의 처리",
+    "authors": "박 영호 , 한 욱신, 황 규영",
+    "venue": "KIISE DB",
+    "details": "한국정보과학회 논문지: 데이타베이스, Vol. 32, No. 4, pp. 452-472, 2005년 8월",
+    "links": []
+  },
+  {
+    "id": "pc7d1e3d28",
+    "year": 2005,
+    "month": 8,
+    "section": "domestic-journals",
+    "title": "적응형 행 기준 순서: 변환공간 뷰 조인의 성능 최적화 방법",
+    "authors": "이 민재, 한 욱신, 황 규영",
+    "venue": "KIISE DB",
+    "details": "한국정보과학회 논문지: 데이타베이스, Vol. 32, No. 4, pp. 345-361, 2005년 8월",
+    "links": []
+  },
+  {
+    "id": "p42d6fba06",
+    "year": 2005,
+    "month": 6,
+    "section": "domestic-journals",
+    "title": "오디세우스/IR: 정보 검색 기능과 밀결합된 고성능 객체 관계형 DBMS",
+    "authors": "황 규영, 이 민재, 이 재길, 김 민수, 한 욱신",
+    "venue": "KIISE DB",
+    "details": "한국정보과학회논문지: 데이타베이스, Vol. 11, No. 3, pp. 209-215, 2005년 6월",
+    "links": []
+  },
+  {
+    "id": "p0cb8467dc",
+    "year": 2005,
+    "month": 4,
+    "section": "international-conference-proceedings",
+    "title": "Efficient Evaluation of Partial Match Queries for XML Documents Using Information Retrieval Techniques",
+    "authors": "Park, Y., Whang, K., Lee, B., and Han, W.",
+    "venue": "DASFAA",
+    "details": "In Proc. 10th Int’l Conf. on Database Systems for Advanced Applications (DASFAA), Beijing, China, Apr. 2005",
+    "links": [
+      {
+        "label": "PDF",
+        "url": "http://dl.acm.org/citation.cfm?id=2151791"
+      }
+    ]
+  },
+  {
+    "id": "p02365eba2",
+    "year": 2005,
+    "month": 4,
+    "section": "international-conference-proceedings",
+    "title": "Odysseus: a High-Performance ORDBMS Tightly-Coupled with IR Features",
+    "authors": "Whang, K., Lee, M., Lee, J., Kim, M., and Han, W.",
+    "venue": "ICDE",
+    "details": "In Proc. the 21st IEEE Int’l Conf. on Data Engineering (ICDE), Tokyo, Japan, Apr. 2005",
+    "links": [
+      {
+        "label": "PDF",
+        "url": "http://ieeexplore.ieee.org/xpl/articleDetails.jsp?arnumber=1410222&tag=1"
+      }
+    ]
+  },
+  {
+    "id": "pf772a8156",
+    "year": 2004,
+    "month": 12,
+    "section": "domestic-journals",
+    "title": "히포크라테스 XML 데이타베이스: 모델 및 엑세스 통제 방법",
+    "authors": "이 재길 , 한 욱신, 황 규영",
+    "venue": "KIISE DB",
+    "details": "한국정보과학회 논문지: 데이타베이스, Vol. 31, No. 6, pp. 684-698, 2004년 12월",
+    "links": []
+  },
+  {
+    "id": "p7d5caef01",
+    "year": 2004,
+    "month": 11,
+    "section": "international-journals",
+    "title": "Transformation-Based Spatial Partition Join",
+    "authors": "Lee, M., Han, W., and Whang, K.",
+    "venue": "CSSE",
+    "details": "Int’l Journal of Computer Systems Science and Engineering, Vol. 19, No. 6, pp. 355-362, Nov. 2004 (ISSN: 0267-6192)",
+    "links": [
+      {
+        "label": "PDF",
+        "url": "https://www.researchgate.net/publication/220403985_Transformation-Based_Spatial_Partition_Join"
+      }
+    ]
+  },
+  {
+    "id": "p7d0adb8a8",
+    "year": 2004,
+    "month": 11,
+    "section": "domestic-conference-proceedings",
+    "title": "부분키를 사용한 캐쉬인식 B+ 트리의 성능 평가",
+    "authors": "김 원식, 한 욱신",
+    "venue": "한국콘텐츠학회",
+    "details": "한국콘텐츠학회 추계종합학술대회 논문지, Vol. 2, No. 2, pp. 448-452, 2004년 11월",
+    "links": []
+  },
+  {
+    "id": "p96e213d82",
+    "year": 2004,
+    "month": 10,
+    "section": "domestic-journals",
+    "title": "정보 검색 기술을 이용한 대규모 이질적인 XML 문서에 대한 효율적인 선형 경로 질의 처리",
+    "authors": "박 영호 , 한 욱신, 황 규영",
+    "venue": "KIISE DB",
+    "details": "한국정보과학회 논문지:데이타베이스, Vol. 31, No. 5, pp. 540-552, 2004년 10월",
+    "links": []
+  },
+  {
+    "id": "pbbed7f5d8",
+    "year": 2004,
+    "month": 8,
+    "section": "domestic-journals",
+    "title": "정보검색시스템에서 조인 시퀀스 분리성 기반 논리곱 불리언 질의 최적화",
+    "authors": "박 병권, 한 욱신, 황 규영",
+    "venue": "KIISE DB",
+    "details": "한국정보과학회 논문지: 데이타베이스, Vol. 31, No. 4, pp. 395-408, 2004년 8월",
+    "links": []
+  },
+  {
+    "id": "p2690b7a23",
+    "year": 2004,
+    "month": 8,
+    "section": "domestic-journals",
+    "title": "변환기반 공간 파티션 조인",
+    "authors": "이 민재, 한 욱신, 이 재길 , 황 규영",
+    "venue": "KIISE DB",
+    "details": "한국정보과학회 논문지: 데이타베이스, Vol. 31, No. 4, pp. 352-361, 2004년 8월",
+    "links": []
+  },
+  {
+    "id": "pe139f2b43",
+    "year": 2004,
+    "month": 6,
+    "section": "international-conference-proceedings",
+    "title": "An XML Storage System Using Object-Relational DBMSs: Syntax, Semantics, and Implementation",
+    "authors": "Han, W., Lee, K., Lee, B., and Kim, W.",
+    "venue": "IKE",
+    "details": "In Proc. Int’l Conf. on Information and Knowledge Engineering (IKE), Las Vegas, pp. 358-361, Jun. 2004",
+    "links": [
+      {
+        "label": "PDF",
+        "url": "https://www.researchgate.net/publication/221057993_An_XML_Storage_System_Using_Object-Relational_DBMSs_Syntax_Semantics_and_Implementation"
+      }
+    ]
+  },
+  {
+    "id": "p4957552b4",
+    "year": 2004,
+    "month": 4,
+    "section": "domestic-conference-proceedings",
+    "title": "CC-GiST: 캐쉬 인식하는 일반화된 검색 트리",
+    "authors": "김 원식, 이 동민, 김 재화, 한 욱신",
+    "venue": "KIISE",
+    "details": "한국정보과학회 춘계학술대회발표 논문집, Vol. 31, No. 1, pp. 88-90, 2004년 4월",
+    "links": []
+  },
+  {
+    "id": "p19f9d07af",
+    "year": 2004,
+    "month": 4,
+    "section": "domestic-conference-proceedings",
+    "title": "부분키를 사용한 캐쉬인식 B+ 트리",
+    "authors": "이 동민, 김 원식, 한 욱신",
+    "venue": "KIISE",
+    "details": "한국정보과학회 춘계학술대회 논문집(B), Vol. 31, No. 1, pp. 94-96, 2004년 4월",
+    "links": []
+  },
+  {
+    "id": "pd6c14e6e0",
+    "year": 2004,
+    "month": 2,
+    "section": "domestic-journals",
+    "title": "오디세우스 객체관계형 DBMS를 위한 오브젝트뷰",
+    "authors": "이 재길, 한 욱신, 이 민재, 이 종학, 황 규영",
+    "venue": "KIISE 컴퓨팅",
+    "details": "한국정보과학회 논문지: 컴퓨팅의실제, Vol. 10, No. 1, pp. 14-24, 2004년 2월",
+    "links": []
+  },
+  {
+    "id": "p4913162a5",
+    "year": 2003,
+    "month": 11,
+    "section": "international-journals",
+    "title": "Dynamic Buffer Allocation in Video-on-Demand Systems",
+    "authors": "Lee, S., Whang, K., Moon, Y., Han, W., and Song, I.",
+    "venue": "TKDE",
+    "details": "IEEE Transactions on Knowledge and Data Engineering, Vol. 15, No. 6, pp. 1535-1551, Nov. 2003 (ISSN: 1041-4347)",
+    "links": [
+      {
+        "label": "PDF",
+        "url": "http://ieeexplore.ieee.org/stamp/stamp.jsp?arnumber=1245291"
+      }
+    ]
+  },
+  {
+    "id": "pf0d95e62a",
+    "year": 2003,
+    "month": 10,
+    "section": "domestic-journals",
+    "title": "변환공간뷰를 기반으로한 공간 조인",
+    "authors": "이 민재, 한 욱신, 황 규영",
+    "venue": "KIISE DB",
+    "details": "한국정보과학회논문지: 데이타베이스, Vol. 30, No. 5, pp. 438-450, 2003년 10월",
+    "links": []
+  },
+  {
+    "id": "pca803e76f",
+    "year": 2003,
+    "month": 6,
+    "section": "international-journals",
+    "title": "PrefetchGuide: Capturing Navigational Access Patterns for Prefetching in Client/Server Object-Oriented/Object-Relational DBMSs",
+    "authors": "Han, W., Moon, Y., and Whang, K.",
+    "venue": "Inf. Sci.",
+    "details": "Information Sciences, Vol. 152, No. 1, pp. 47-61, Jun. 2003 (ISSN: 0020-0255)",
+    "links": [
+      {
+        "label": "PDF",
+        "url": "http://ac.els-cdn.com/S0020025502004127/1-s2.0-S0020025502004127-main.pdf?_tid=dcc12bed22dbe85c67661364703d176e&acdnat=1336011561_98471675a222523f7c687a795992aabe"
+      }
+    ]
+  },
+  {
+    "id": "pbaca1e54b",
+    "year": 2003,
+    "month": 5,
+    "section": "international-journals",
+    "title": "An XML Storage System for Object-Oriented/Object-Relational DBMSs",
+    "authors": "Han, W., Lee, K., and Lee, B.",
+    "venue": "JOT",
+    "details": "Journal of Object Technology, Vol. 2, No. 1, pp. 113-126, May 2003 (ISSN: 1660-1769)",
+    "links": [
+      {
+        "label": "PDF",
+        "url": "http://www.jot.fm/contents/issue_2003_05/article2.html"
+      }
+    ]
+  },
+  {
+    "id": "p7a7b0339d",
+    "year": 2003,
+    "month": 4,
+    "section": "domestic-journals",
+    "title": "ODYSSEUS/XMLStore : 오디세우스 객체관계형 DBMS를 위한 XML 저장 시스템의 설계 및 구현",
+    "authors": "이 기훈, 한 욱신, 김 민수, 이 종학, 황 규영",
+    "venue": "KIISE 컴퓨팅",
+    "details": "한국정보과학회논문지:컴퓨팅의실제, Vol. 9, No. 2, pp. 109-122, 2003년 4월",
+    "links": []
+  },
+  {
+    "id": "pfe42fbb58",
+    "year": 2003,
+    "month": 4,
+    "section": "domestic-conference-proceedings",
+    "title": "SOAP 기반 응용프로그램 디스패쳐의 설계 및 구현",
+    "authors": "김 신강, 임 효상, 이 정훈, 한 욱신, 황 규영",
+    "venue": "KIISE",
+    "details": "한국정보과학회 춘계학술대회발표 논문집, Vol. 30, No. 1, pp. 755-757, 2003년 4월",
+    "links": []
+  },
+  {
+    "id": "p12414f228",
+    "year": 2002,
+    "month": 10,
+    "section": "domestic-conference-proceedings",
+    "title": "오디세우스 객체관계형 DBMS를 이용한 XML 저장시스템",
+    "authors": "이 기훈, 한 욱신, 김 민수, 이 종학, 황 규영",
+    "venue": "KIISE",
+    "details": "한국정보과학회 추계학술대회발표 논문집, Vol. 29, No. 2, pp. 40-42, 2002년 10월",
+    "links": []
+  },
+  {
+    "id": "p3f79a64a8",
+    "year": 2002,
+    "month": 6,
+    "section": "international-conference-proceedings",
+    "title": "General Match: A Subsequence Matching Method in Time-Series Databases Based on Generalized Windows",
+    "authors": "Moon, Y., Whang, K., and Han, W.",
+    "venue": "SIGMOD",
+    "details": "In Proc. Int’l Conf. on Management of Data, ACM SIGMOD, Madison, Wisconsin, pp. 382-393, Jun. 2002",
+    "links": [
+      {
+        "label": "PDF",
+        "url": "http://dl.acm.org/citation.cfm?id=564735"
+      }
+    ]
+  },
+  {
+    "id": "pd543f62fd",
+    "year": 2002,
+    "month": 5,
+    "section": "international-journals",
+    "title": "The Clustering Property of Corner Transformation for Spatial Database Applications",
+    "authors": "Song, J., Whang, K., Lee, Y., Lee, M., Han, W., and Park, B.",
+    "venue": "IST",
+    "details": "Information and Software Technology, Vol. 44, No. 7, pp. 419-429, May 2002 (ISSN: 0950-5849)",
+    "links": [
+      {
+        "label": "PDF",
+        "url": "http://ac.els-cdn.com/S0950584902000265/1-s2.0-S0950584902000265-main.pdf?_tid=9c81030dbe2aa4cf395fffa4a327bf09&acdnat=1336011887_4d08709e74f39a4a942dad674c6791cf"
+      }
+    ]
+  },
+  {
+    "id": "pf35559873",
+    "year": 2002,
+    "month": 2,
+    "section": "international-patents",
+    "title": "Inverted Index Storage Structure Using Subindexes and Large Objects for Tight Coupling of Information Retrieval with Database Management Systems",
+    "authors": "Kyu-Young Whang, Byung-Kwon Park, Wook-Shin Han, and Young-Koo Lee",
+    "venue": "US Patent",
+    "details": "U.S. Patent No. 6,349,308 B1, Feb. 2002",
+    "links": []
+  },
+  {
+    "id": "pb51a302d5",
+    "year": 2001,
+    "month": 12,
+    "section": "domestic-journals",
+    "title": "객체관계형 DBMS에서 타입수준 액세스 패턴을 이용한 선인출 전략",
+    "authors": "한 욱신, 문 양세, 황 규영",
+    "venue": "KIISE DB",
+    "details": "한국정보과학회 논문지: 데이타베이스, Vol. 28, No. 4, pp. 529-544, 2001년 12월",
+    "links": []
+  },
+  {
+    "id": "p629e51279",
+    "year": 2001,
+    "month": 11,
+    "section": "international-journals",
+    "title": "A Tunable Class Hierarchy Index for Object-Oriented Databases Using a Multi-dimensional Index Structure",
+    "authors": "Lee, J., Whang, K., Han, W., Cho, W., and Song, I.",
+    "venue": "IST",
+    "details": "Information & Software Technology, Vol. 43, No. 5, pp. 309-323, Nov. 2001 (ISSN: 0950-5849) (Corresponding Author)",
+    "links": [
+      {
+        "label": "PDF",
+        "url": "http://ac.els-cdn.com/S0950584900001683/1-s2.0-S0950584900001683-main.pdf?_tid=2242b27a7aa5e87064460034a68320e0&acdnat=1336012139_97b577738065b67a93d7865094b59b37"
+      }
+    ]
+  },
+  {
+    "id": "p8e7585046",
+    "year": 2001,
+    "month": 10,
+    "section": "domestic-conference-proceedings",
+    "title": "오디세우스 객체관계형 DBMS를 위한 XML 스키마 생성자의 설계 및 구현",
+    "authors": "백 승현, 김 민수, 한 욱신, 황 규영",
+    "venue": "KIISE",
+    "details": "한국정보과학회 추계학술대회발표 논문집, Vol. 28, No. 2, pp. 52-54, 2001년 10월",
+    "links": []
+  },
+  {
+    "id": "pec2b26423",
+    "year": 2001,
+    "month": 9,
+    "section": "domestic-journals",
+    "title": "시계열 서브 시쿼스매칭에서 윈도우 구성의 일반화",
+    "authors": "문 양세, 한 욱신, 황 규영",
+    "venue": "KIISE DB",
+    "details": "한국정보과학회 논문지: 데이타베이스, Vol. 28, No. 3, pp. 357-372, 2001년 9월",
+    "links": []
+  },
+  {
+    "id": "p04c7ed9d8",
+    "year": 2001,
+    "month": 7,
+    "section": "invited-talks",
+    "title": "Prefetching Based on the Type-Level Access Pattern in Object-Relational DBMSs",
+    "authors": "",
+    "venue": "IBM Almaden",
+    "details": "IBM Almaden Research Lab., USA, July 2001",
+    "links": []
+  },
+  {
+    "id": "p04f4b33ce",
+    "year": 2001,
+    "month": 4,
+    "section": "international-conference-proceedings",
+    "title": "Prefetching Based on the Type-Level Access Pattern in Object-Relational DBMSs",
+    "authors": "Han, W., Whang, K., Moon, Y., and Song, I.",
+    "venue": "ICDE",
+    "details": "In Proc. the 17th IEEE Int’l Conf. on Data Engineering (ICDE), Heidelberg, Germany, pp. 651-660, Apr. 2001",
+    "links": [
+      {
+        "label": "PDF",
+        "url": "http://ieeexplore.ieee.org/xpls/abs_all.jsp?arnumber=914880"
+      }
+    ]
+  },
+  {
+    "id": "p65809768b",
+    "year": 2001,
+    "month": 1,
+    "section": "domestic-patents",
+    "title": "데이터베이스 관리시스템과 정보 검색의 밀결합을 위하여 서브인덱스와 대용량 객체를 이용한 역인덱스 저장구조",
+    "authors": "황 규영, 박 병권, 한 욱신, 이 영구",
+    "venue": "KR Patent",
+    "details": "특허청, 특허등록번호 10-0285265, 등록일, 2001년 1월",
+    "links": [
+      {
+        "label": "PDF",
+        "url": "https://drive.google.com/file/d/1wmAMU9tWIK3nDwUxskM3_JpJDRu9rekI/view?usp=sharing"
+      }
+    ]
+  },
+  {
+    "id": "p42c94df70",
+    "year": 2000,
+    "month": 11,
+    "section": "international-conference-proceedings",
+    "title": "Estimating Nested Selectivity in Object-Oriented Databases",
+    "authors": "Cho, W., Han, W., Whang, K., and Hong, K.",
+    "venue": "CIKM",
+    "details": "In Proc. the 9th ACM Int’l Conf. on Information and Knowledge Management (CIKM), Washington, DC, pp. 94-101, Nov. 2000",
+    "links": [
+      {
+        "label": "PDF",
+        "url": "http://dl.acm.org/citation.cfm?doid=354756.354806"
+      }
+    ]
+  },
+  {
+    "id": "p7e17ae8ca",
+    "year": 2000,
+    "month": 10,
+    "section": "international-conference-proceedings",
+    "title": "2D-CHI: A Tunable Two-Dimensional Class Hierarchy Index for Object- Oriented Databases",
+    "authors": "Lee, J., Whang, K., Han, W., Cho, W., and Song, I.",
+    "venue": "COMPSAC",
+    "details": "In Proc. IEEE Int’l Computer Software and Application Conf. (COMPSAC), Taipei , pp. 598-697, Oct. 2000",
+    "links": [
+      {
+        "label": "PDF",
+        "url": "http://ieeexplore.ieee.org/xpls/abs_all.jsp?arnumber=884786"
+      }
+    ]
+  },
+  {
+    "id": "pbe528ec70",
+    "year": 2000,
+    "month": 10,
+    "section": "domestic-conference-proceedings",
+    "title": "오디세우스 객체관계형 멀티미디어 DBMS의 아키텍쳐",
+    "authors": "한 욱신, 이 민재, 이 재길, 박 상영, 황 규영",
+    "venue": "KIISE",
+    "details": "한국정보과학회 추계학술대회발표 논문집, Vol. 27, No. 2, 2000년 10월",
+    "links": []
+  },
+  {
+    "id": "p5cd68dac2",
+    "year": 2000,
+    "month": 4,
+    "section": "domestic-conference-proceedings",
+    "title": "오디세우스 객체지향 멀티미디어 데이타베이스 관리시스템을 위한 웹-데이타베이스 게이트웨이의 설계 및 구현",
+    "authors": "이 재길, 한 욱신, 이 민재, 황 규영",
+    "venue": "KIISE",
+    "details": "한국정보과학회 춘계학술대회발표 논문집, Vol. 27, No. 1, pp. 149-151, 2000년 4월",
+    "links": []
+  },
+  {
+    "id": "p62f9f765a",
+    "year": 2000,
+    "month": 3,
+    "section": "domestic-journals",
+    "title": "객체지향 데이터베이스에서의 비용기반 버퍼 교체 알고리즘",
+    "authors": "박 종목, 한 욱신, 황 규영",
+    "venue": "KIISE DB",
+    "details": "한국정보과학회 논문지: 데이타베이스, Vol. 27, No. 1, pp. 1-12, 2000년 3월",
+    "links": []
+  },
+  {
+    "id": "p98d4e3961",
+    "year": 1999,
+    "month": 11,
+    "section": "domestic-journals",
+    "title": "오디세우스/Geo: 지리정보시스템을 위한 객체지향 멀티미디어 DBMS",
+    "authors": "황 규영, 홍 의경, 이 기준, 이 민재, 한 욱신",
+    "venue": "정보과학회지",
+    "details": "한국정보과학회지, 제 17권제 11호, pp. 37-44, 1999년 11월",
+    "links": []
+  },
+  {
+    "id": "peee4910b4",
+    "year": 1999,
+    "month": 10,
+    "section": "domestic-conference-proceedings",
+    "title": "오디세우스 객체지향 멀티미디어 DBMS를 위한 ODMG-93 표준을 지원하는 질의처리기의 설계 및 구현",
+    "authors": "이 민재, 유 치헌, 한 욱신, 황 규영",
+    "venue": "KIISE",
+    "details": "한국정보과학회 추계학술대회발표 논문집, Vol. 26, No. 2, pp. 361-363, 1999년 10월",
+    "links": []
+  },
+  {
+    "id": "pae58fbd27",
+    "year": 1999,
+    "month": 10,
+    "section": "domestic-conference-proceedings",
+    "title": "ONC RPC 표준을 지원하는 Java RPC의 설계 및 구현",
+    "authors": "이 국희, 한 욱신, 이 민재, 황 규영",
+    "venue": "KIISE",
+    "details": "한국정보과학회 추계학술대회발표 논문집, Vol. 26, No. 2, pp. 206-208, 1999년 10월",
+    "links": []
+  },
+  {
+    "id": "p65cb217f7",
+    "year": 1998,
+    "month": 4,
+    "section": "domestic-conference-proceedings",
+    "title": "오디세우스 객체지향 데이타베이스 시스템을 위한 ODMG-93 ODL 처리기의 설계 및 구현",
+    "authors": "박 상영, 한 욱신, 이 민재, 황 규영",
+    "venue": "KIISE",
+    "details": "한국정보과학회 춘계학술대회발표 논문집, pp. 181-183, 1998년 4월",
+    "links": []
+  },
+  {
+    "id": "pacc6b9849",
+    "year": 1997,
+    "month": 10,
+    "section": "domestic-conference-proceedings",
+    "title": "오디세우스/OR : 다중 언어 바인딩을 지원하는 다 사용자용 객체 관계형 데이터베이스 시스템",
+    "authors": "한 욱신, 박 종목, 이 영구, 황 규영",
+    "venue": "KIISE",
+    "details": "한국정보과학회 추계학술대회발표 논문집, pp. 59-62, 1997년 10월",
+    "links": []
+  }
+]

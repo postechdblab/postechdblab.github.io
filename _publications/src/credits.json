@@ -1,0 +1,121 @@
+{
+  "pe106faee2": {
+    "names": [
+      "Byungchul Tak",
+      "Wook-Shin Han"
+    ],
+    "source": "https://arxiv.org/pdf/2611.33977#page=1",
+    "paper": "https://dl.acm.org/doi/10.1145/3856320"
+  },
+  "p96f3137ff": {
+    "names": [
+      "Wook-Shin Han"
+    ],
+    "source": "https://dl.acm.org/doi/10.1145/3837103",
+    "paper": "https://dl.acm.org/doi/10.1145/3837103"
+  },
+  "pb8b4ab419": {
+    "names": [
+      "Yeounoh Chung"
+    ],
+    "source": null
+  },
+  "p3d8c6d809": {
+    "names": [
+      "Byungchul Tak",
+      "Wook-Shin Han"
+    ],
+    "source": "https://bigdata.kangwon.ac.kr/publications/",
+    "paper": "https://doi.org/10.1109/ICDE65706.2026.00158"
+  },
+  "pe313859c9": {
+    "names": [
+      "Wook-Shin Han"
+    ],
+    "source": "https://arxiv.org/pdf/2608.30468",
+    "paper": "https://arxiv.org/pdf/2608.30468"
+  },
+  "pd403abcd1": {
+    "names": [
+      "Jue Zhang",
+      "Wook-Shin Han"
+    ],
+    "source": "https://arxiv.org/pdf/2608.23041",
+    "authors": "Park, S., Kim, W., Tan, R., Zhang, J., Han, W., Gao, P., Park, C., Yao, Y., Fu, R., Nallipogu, E., Lin, Q., Rajmohan, S., and Zhang, D.",
+    "paper": "https://arxiv.org/pdf/2608.23041"
+  },
+  "p6f41a02ac": {
+    "names": [
+      "Wook-Shin Han"
+    ],
+    "paper": "https://aclanthology.org/2026.emnlp-main.2594.pdf",
+    "source": "https://aclanthology.org/2026.emnlp-main.2594.pdf"
+  },
+  "p21b6e3223": {
+    "names": [
+      "Byungchul Tak",
+      "Wook-Shin Han"
+    ],
+    "source": "https://www.vldb.org/pvldb/vol19/p1250-han.pdf"
+  },
+  "p79f39cd62": {
+    "names": [
+      "Wook-Shin Han"
+    ],
+    "source": "https://ieeexplore.ieee.org/document/11402523"
+  },
+  "p04dc926df": {
+    "names": [
+      "Wook-Shin Han"
+    ],
+    "source": "https://arxiv.org/pdf/2607.01468"
+  },
+  "p42af109f4": {
+    "names": [
+      "Wook-Shin Han"
+    ],
+    "source": "https://drive.google.com/file/d/1dpDQcC8QYWoLG_ox_x1bHjVvR9mrUCUS/view?usp=sharing"
+  },
+  "pa39c51baf": {
+    "names": [
+      "Wook-Shin Han"
+    ],
+    "source": "https://drive.google.com/file/d/1IxaHY6YUZbmT4psG-2oRVzIqNPhgb1ZM/view?usp=sharing"
+  },
+  "pda8e54432": {
+    "names": [
+      "Wook-Shin Han"
+    ],
+    "source": "https://arxiv.org/pdf/2602.23286"
+  },
+  "p9f14f77cc": {
+    "names": [
+      "Wook-Shin Han"
+    ],
+    "source": "https://aclanthology.org/2025.emnlp-main.883.pdf"
+  },
+  "p5f13e010e": {
+    "names": [
+      "Wook-Shin Han"
+    ],
+    "source": "https://aclanthology.org/2025.emnlp-main.1037.pdf"
+  },
+  "pd21281f8f": {
+    "names": [
+      "Wook-Shin Han"
+    ],
+    "source": "https://aclanthology.org/2025.emnlp-main.854.pdf"
+  },
+  "pef72713f2": {
+    "names": [
+      "Wook-Shin Han"
+    ],
+    "source": "https://www.vldb.org/pvldb/vol18/p426-han.pdf"
+  },
+  "p092cef6e6": {
+    "names": [
+      "Wook-Shin Han"
+    ],
+    "source": "https://aclanthology.org/2025.acl-long.1559.pdf"
+  }
+}

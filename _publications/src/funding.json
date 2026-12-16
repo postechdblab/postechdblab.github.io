@@ -1,0 +1,1466 @@
+{
+  "projects": {
+    "RS-2025-00517736": {
+      "label": "NRF Mid-career",
+      "name": "AI Database Systems for Multimodal Data Analysis and Reasoning",
+      "agency": "NRF / MSIT",
+      "search": "중견 중견연구 멀티모달 데이터에 대한 분석 및 추론을 지원하는 AI 데이터베이스 시스템 개발"
+    },
+    "RS-2026-25529760": {
+      "label": "ITRC",
+      "name": "ITRC",
+      "agency": "IITP / MSIT",
+      "search": "정보통신연구센터"
+    },
+    "RS-2024-00509258": {
+      "label": "Global AI Frontier Lab",
+      "name": "Global AI Frontier Lab",
+      "agency": "IITP / MSIT",
+      "search": "글로벌 AI 프런티어 프론티어 AI프런티어 글로벌AI"
+    },
+    "RS-2026-25616370": {
+      "label": "AI Star Fellowship",
+      "name": "AI Star Fellowship Support Program",
+      "agency": "IITP / MSIT",
+      "search": "AI스타펠로우십 AI 스타 펠로우십 IITP-2026-RS-2026-25616370"
+    },
+    "RS-2024-00454666": {
+      "label": "Vector DB",
+      "name": "Developing a Vector DB for Long-Term Memory Storage of Hyperscale AI Models",
+      "agency": "IITP / MSIT",
+      "search": "벡터DB 초거대 AI 모델의 장기 기억 저장을 위한 벡터 DB 개발"
+    },
+    "RS-2021-II210859": {
+      "label": "Distributed Graph DBMS",
+      "name": "Development of a distributed graph DBMS for intelligent processing of big graphs",
+      "agency": "IITP / MSIT",
+      "search": "분산 그래프 DBMS 그래프DB 2021-0-00859"
+    },
+    "RS-2026-25524173": {
+      "label": "Omnimodal Agents",
+      "name": "Ultra-Long-Term Hierarchical Memory and Reasoning Architecture for Next-Generation Omnimodal Agents",
+      "agency": "IITP / MSIT",
+      "search": "옴니모달 초장기 계층형 메모리"
+    },
+    "RS-2024-00415602": {
+      "label": "Basic Science Research",
+      "name": "Basic Science Research Program",
+      "agency": "NRF / Ministry of Education",
+      "search": "기초연구실 BRL 기초연구"
+    },
+    "NRF": {
+      "label": "NRF (no grant ID)",
+      "name": "",
+      "agency": "National Research Foundation of Korea",
+      "search": "연구재단"
+    },
+    "RS-2018-II181398": {
+      "label": "SW Star Lab",
+      "name": "Development of a Conversational, Self-tuning DBMS",
+      "agency": "IITP / MSIT",
+      "search": "소프트웨어 스타랩 SW스타랩 대화 가능하고 자동으로 튜닝하는 DBMS의 개발 2018-0-01398"
+    },
+    "RS-2019-II191906": {
+      "label": "AI Graduate School",
+      "name": "Artificial Intelligence Graduate School Program (POSTECH)",
+      "agency": "IITP / MSIT",
+      "search": "인공지능 대학원 AI대학원 POSTECH"
+    },
+    "NRF-2021R1A2B5B03001551": {
+      "label": "NRF · 2021R1A2B5B03001551",
+      "name": "",
+      "agency": "NRF / MSIT",
+      "search": "중견 후속 중견연구"
+    },
+    "NRF-2021R1A5A1021944": {
+      "label": "NRF-2021R1A5A1021944",
+      "name": "",
+      "agency": "NRF / MSIT",
+      "search": ""
+    },
+    "DBSD1-08": {
+      "label": "Digital Innovation Hub",
+      "name": "Digital Innovation Hub",
+      "agency": "DIP / MSIT / Daegu Metropolitan City",
+      "search": "DIP 대구"
+    },
+    "2018-0-00551": {
+      "label": "NP-hard Graph Problems",
+      "name": "Framework of Practical Algorithms for NP-hard Graph Problems",
+      "agency": "IITP / MSIT",
+      "search": "그래프 난제"
+    },
+    "2022TS4Y3N": {
+      "label": "2022TS4Y3N",
+      "name": "EXPAND",
+      "agency": "MUR / PRIN",
+      "search": ""
+    },
+    "2022-0-00113": {
+      "label": "Lifelong Learning",
+      "name": "Sustainable Collaborative Multi-modal Lifelong Learning",
+      "agency": "IITP / MSIT",
+      "search": "평생학습"
+    },
+    "2021-0-00537": {
+      "label": "Visual Common Sense",
+      "name": "Visual Common Sense",
+      "agency": "IITP / MSIT",
+      "search": "시각 상식"
+    },
+    "MOE2015-T2-1-040": {
+      "label": "MOE2015-T2-1-040",
+      "name": "AcRF Tier-2",
+      "agency": "MOE",
+      "search": ""
+    },
+    "12201119": {
+      "label": "12201119",
+      "name": "GRF",
+      "agency": "HKRGC",
+      "search": ""
+    },
+    "12201518": {
+      "label": "12201518",
+      "name": "GRF",
+      "agency": "HKRGC",
+      "search": ""
+    },
+    "2020-0-01373": {
+      "label": "2020-0-01373",
+      "name": "Artificial Intelligence Graduate School Program (Hanyang University)",
+      "agency": "IITP / MSIT",
+      "search": ""
+    },
+    "HY-202100000003161": {
+      "label": "HY-202100000003161",
+      "name": "Research fund",
+      "agency": "Hanyang University",
+      "search": ""
+    },
+    "NRF-2019R1C1C1006990": {
+      "label": "NRF-2019R1C1C1006990",
+      "name": "",
+      "agency": "NRF / MSIT",
+      "search": ""
+    },
+    "HKBU12201518": {
+      "label": "HKBU12201518",
+      "name": "",
+      "agency": "HKBU",
+      "search": ""
+    },
+    "PRIN AHeAD": {
+      "label": "PRIN AHeAD",
+      "name": "Efficient Algorithms for HArnessing Networked Data",
+      "agency": "MIUR",
+      "search": ""
+    },
+    "SRFC-IT1401-53": {
+      "label": "Samsung · IT1401-53",
+      "name": "",
+      "agency": "Samsung Research Funding Center of Samsung Electronics",
+      "search": "삼성미래기술육성"
+    },
+    "NRF-2017R1A2B3007116": {
+      "label": "NRF-2017R1A2B3007116",
+      "name": "",
+      "agency": "NRF",
+      "search": ""
+    },
+    "DP130103051": {
+      "label": "DP130103051",
+      "name": "Discovery Grant",
+      "agency": "ARC",
+      "search": ""
+    },
+    "14203618": {
+      "label": "14203618",
+      "name": "",
+      "agency": "Hong Kong RGC",
+      "search": ""
+    },
+    "14221716": {
+      "label": "14221716",
+      "name": "",
+      "agency": "Hong Kong RGC",
+      "search": ""
+    },
+    "NRF-2017M3C4A7065887": {
+      "label": "NRF-2017M3C4A7065887",
+      "name": "Next-Generation Information Computing Development Program",
+      "agency": "NRF",
+      "search": ""
+    },
+    "Oracle Labs": {
+      "label": "Oracle Labs",
+      "name": "External Research Office gift",
+      "agency": "Oracle Labs",
+      "search": ""
+    },
+    "SRFC-IT1401-04": {
+      "label": "Samsung · IT1401-04",
+      "name": "",
+      "agency": "Samsung Research Funding Center",
+      "search": "삼성미래기술육성"
+    },
+    "2015R1A1A1A05001475": {
+      "label": "2015R1A1A1A05001475",
+      "name": "",
+      "agency": "NRF",
+      "search": ""
+    },
+    "NRF-2014R1A2A2A01004454": {
+      "label": "NRF-2014R1A2A2A01004454",
+      "name": "",
+      "agency": "NRF",
+      "search": ""
+    },
+    "IITP-2015-R0346-15-1007": {
+      "label": "IITP-2015-R0346-15-1007",
+      "name": "ICT Consilience Creative Program",
+      "agency": "IITP",
+      "search": ""
+    },
+    "NRF-2012M3C4A7033342": {
+      "label": "NRF-2012M3C4A7033342",
+      "name": "Next-Generation Information Computing Development Program",
+      "agency": "NRF",
+      "search": ""
+    },
+    "Microsoft": {
+      "label": "Microsoft",
+      "name": "Industrial gift",
+      "agency": "Microsoft",
+      "search": ""
+    },
+    "RG24/12": {
+      "label": "RG24/12",
+      "name": "AcRF Tier-1 Grant",
+      "agency": "Singapore MOE",
+      "search": ""
+    },
+    "NIPA-2013-H0203-13-1001": {
+      "label": "NIPA-2013-H0203-13-1001",
+      "name": "IT Consilience Creative Program",
+      "agency": "NIPA",
+      "search": ""
+    },
+    "IIS-1149372": {
+      "label": "IIS-1149372",
+      "name": "CAREER Award",
+      "agency": "NSF",
+      "search": ""
+    },
+    "2013M3A9C4078138": {
+      "label": "2013M3A9C4078138",
+      "name": "Bio & Medical Technology Development Program",
+      "agency": "NRF",
+      "search": ""
+    },
+    "2012026326": {
+      "label": "2012026326",
+      "name": "",
+      "agency": "NRF",
+      "search": ""
+    },
+    "2014008227": {
+      "label": "2014008227",
+      "name": "",
+      "agency": "NRF",
+      "search": ""
+    },
+    "NRF-2011-0016520": {
+      "label": "NRF-2011-0016520",
+      "name": "Mid-career Researcher Program",
+      "agency": "NRF",
+      "search": ""
+    },
+    "NRF-2011-0016029": {
+      "label": "NRF-2011-0016029",
+      "name": "Mid-career Researcher Program",
+      "agency": "NRF",
+      "search": ""
+    },
+    "2012033242": {
+      "label": "2012033242",
+      "name": "",
+      "agency": "NRF",
+      "search": ""
+    },
+    "2012-0000474": {
+      "label": "2012-0000474",
+      "name": "Engineering Research Center of Excellence Program",
+      "agency": "NRF",
+      "search": ""
+    },
+    "KI10033545": {
+      "label": "KI10033545",
+      "name": "R&D Program",
+      "agency": "MKE/KEIT",
+      "search": ""
+    },
+    "R11-2008-007-03003-0": {
+      "label": "R11-2008-007-03003-0",
+      "name": "Engineering Research Center of Excellence Program",
+      "agency": "MEST/KOSEF",
+      "search": ""
+    },
+    "KRF-2009-0080667": {
+      "label": "KRF-2009-0080667",
+      "name": "Mid-career Researcher Program",
+      "agency": "NRF",
+      "search": ""
+    },
+    "DUE-0937629": {
+      "label": "DUE-0937629",
+      "name": "",
+      "agency": "NSF",
+      "search": ""
+    },
+    "BK21": {
+      "label": "BK21",
+      "name": "Brain Korea 21 Project (2010)",
+      "agency": "Brain Korea 21",
+      "search": ""
+    },
+    "NJIT": {
+      "label": "NJIT",
+      "name": "",
+      "agency": "New Jersey Institute of Technology",
+      "search": ""
+    },
+    "R11-2008-007-02004-0": {
+      "label": "R11-2008-007-02004-0",
+      "name": "",
+      "agency": "MEST",
+      "search": ""
+    },
+    "KRF-2007-521-D00399": {
+      "label": "KRF-2007-521-D00399",
+      "name": "",
+      "agency": "KRF",
+      "search": ""
+    },
+    "FA9550-07-1-0223": {
+      "label": "FA9550-07-1-0223",
+      "name": "",
+      "agency": "AFOSR",
+      "search": ""
+    },
+    "AITrc": {
+      "label": "AITrc",
+      "name": "Advanced Information Technology Research Center",
+      "agency": "KOSEF",
+      "search": ""
+    },
+    "Web-DBMS Integration": {
+      "label": "Web-DBMS Integration",
+      "name": "Development of a Web-DBMS Integration Technology for a Web-based OODBMS Supporting Information Retrieval",
+      "agency": "MOST",
+      "search": ""
+    }
+  },
+  "papers": {
+    "pe106faee2": [
+      {
+        "project": "RS-2025-00517736",
+        "share": 85,
+        "source": "https://arxiv.org/pdf/2611.33977#page=24"
+      },
+      {
+        "project": "RS-2026-25529760",
+        "share": 5,
+        "source": "https://arxiv.org/pdf/2611.33977#page=24"
+      },
+      {
+        "project": "RS-2024-00509258",
+        "share": 5,
+        "source": "https://arxiv.org/pdf/2611.33977#page=24"
+      },
+      {
+        "project": "RS-2026-25616370",
+        "share": 5,
+        "source": "https://arxiv.org/pdf/2611.33977#page=24",
+        "printed": "IITP-2026-RS-2026-25616370"
+      }
+    ],
+    "p96f3137ff": [
+      {
+        "project": "RS-2025-00517736",
+        "share": null,
+        "source": "https://dl.acm.org/doi/pdf/10.1145/3837103?download=true#page=23"
+      }
+    ],
+    "pe313859c9": [
+      {
+        "project": "RS-2024-00509258",
+        "share": 40,
+        "source": "https://arxiv.org/pdf/2608.30468#page=11"
+      },
+      {
+        "project": "RS-2025-00517736",
+        "share": 40,
+        "source": "https://arxiv.org/pdf/2608.30468#page=11"
+      },
+      {
+        "project": "RS-2026-25616370",
+        "share": 20,
+        "source": "https://arxiv.org/pdf/2608.30468#page=11",
+        "printed": "IITP-2026-RS-2026-25616370"
+      }
+    ],
+    "pd403abcd1": [
+      {
+        "project": "RS-2024-00509258",
+        "share": 40,
+        "source": null
+      },
+      {
+        "project": "RS-2025-00517736",
+        "share": 40,
+        "source": null
+      },
+      {
+        "project": "RS-2026-25616370",
+        "share": 20,
+        "source": null,
+        "printed": "IITP-2026-RS-2026-25616370"
+      }
+    ],
+    "p6f41a02ac": [
+      {
+        "project": "RS-2025-00517736",
+        "share": 60,
+        "source": "https://aclanthology.org/2026.emnlp-main.2594.pdf#page=10"
+      },
+      {
+        "project": "RS-2024-00509258",
+        "share": 35,
+        "source": "https://aclanthology.org/2026.emnlp-main.2594.pdf#page=10"
+      },
+      {
+        "project": "RS-2024-00454666",
+        "share": 5,
+        "source": "https://aclanthology.org/2026.emnlp-main.2594.pdf#page=10"
+      }
+    ],
+    "p04dc926df": [
+      {
+        "project": "RS-2025-00517736",
+        "share": 95,
+        "source": "https://arxiv.org/pdf/2607.01468#page=4"
+      },
+      {
+        "project": "RS-2024-00509258",
+        "share": 5,
+        "source": "https://arxiv.org/pdf/2607.01468#page=4"
+      }
+    ],
+    "p42af109f4": [
+      {
+        "project": "RS-2021-II210859",
+        "share": 90,
+        "source": "https://drive.google.com/file/d/1dpDQcC8QYWoLG_ox_x1bHjVvR9mrUCUS/view?usp=sharing"
+      },
+      {
+        "project": "RS-2025-00517736",
+        "share": 10,
+        "source": "https://drive.google.com/file/d/1dpDQcC8QYWoLG_ox_x1bHjVvR9mrUCUS/view?usp=sharing"
+      }
+    ],
+    "p21b6e3223": [
+      {
+        "project": "RS-2021-II210859",
+        "share": 90,
+        "source": "https://www.vldb.org/pvldb/vol19/p1250-han.pdf#page=12"
+      },
+      {
+        "project": "RS-2025-00517736",
+        "share": 10,
+        "source": "https://www.vldb.org/pvldb/vol19/p1250-han.pdf#page=12"
+      }
+    ],
+    "p7639fde23": [
+      {
+        "project": "RS-2024-00509258",
+        "share": 50,
+        "source": "https://drive.google.com/file/d/1QeKZwEmCa3MFmJOTKW-qhUt1fmayCOhP/view?usp=sharing"
+      },
+      {
+        "project": "RS-2026-25524173",
+        "share": 25,
+        "source": "https://drive.google.com/file/d/1QeKZwEmCa3MFmJOTKW-qhUt1fmayCOhP/view?usp=sharing"
+      },
+      {
+        "project": "RS-2025-00517736",
+        "share": 25,
+        "source": "https://drive.google.com/file/d/1QeKZwEmCa3MFmJOTKW-qhUt1fmayCOhP/view?usp=sharing"
+      }
+    ],
+    "pa39c51baf": [
+      {
+        "project": "RS-2024-00509258",
+        "share": 50,
+        "source": "https://drive.google.com/file/d/1IxaHY6YUZbmT4psG-2oRVzIqNPhgb1ZM/view?usp=sharing"
+      },
+      {
+        "project": "RS-2025-00517736",
+        "share": 30,
+        "source": "https://drive.google.com/file/d/1IxaHY6YUZbmT4psG-2oRVzIqNPhgb1ZM/view?usp=sharing"
+      },
+      {
+        "project": "RS-2024-00454666",
+        "share": 10,
+        "source": "https://drive.google.com/file/d/1IxaHY6YUZbmT4psG-2oRVzIqNPhgb1ZM/view?usp=sharing"
+      },
+      {
+        "project": "RS-2024-00415602",
+        "share": 10,
+        "source": "https://drive.google.com/file/d/1IxaHY6YUZbmT4psG-2oRVzIqNPhgb1ZM/view?usp=sharing"
+      }
+    ],
+    "p3d8c6d809": [
+      {
+        "project": "NRF",
+        "share": null,
+        "source": "https://api.crossref.org/works/10.1109/ICDE65706.2026.00158"
+      }
+    ],
+    "pda8e54432": [
+      {
+        "project": "RS-2024-00509258",
+        "share": 50,
+        "source": "https://arxiv.org/pdf/2602.23286#page=11"
+      },
+      {
+        "project": "RS-2025-00517736",
+        "share": 30,
+        "source": "https://arxiv.org/pdf/2602.23286#page=11"
+      },
+      {
+        "project": "RS-2024-00454666",
+        "share": 10,
+        "source": "https://arxiv.org/pdf/2602.23286#page=11"
+      },
+      {
+        "project": "RS-2024-00415602",
+        "share": 10,
+        "source": "https://arxiv.org/pdf/2602.23286#page=11"
+      }
+    ],
+    "p79f39cd62": [
+      {
+        "project": "RS-2018-II181398",
+        "share": 95,
+        "source": "https://ieeexplore.ieee.org/document/11402523"
+      },
+      {
+        "project": "RS-2019-II191906",
+        "share": 5,
+        "source": "https://ieeexplore.ieee.org/document/11402523"
+      }
+    ],
+    "p9f14f77cc": [
+      {
+        "project": "RS-2025-00517736",
+        "share": 50,
+        "source": "https://aclanthology.org/2025.emnlp-main.883.pdf#page=9"
+      },
+      {
+        "project": "RS-2024-00509258",
+        "share": 30,
+        "source": "https://aclanthology.org/2025.emnlp-main.883.pdf#page=9"
+      },
+      {
+        "project": "RS-2018-II181398",
+        "share": 10,
+        "source": "https://aclanthology.org/2025.emnlp-main.883.pdf#page=9"
+      },
+      {
+        "project": "RS-2024-00454666",
+        "share": 5,
+        "source": "https://aclanthology.org/2025.emnlp-main.883.pdf#page=9"
+      },
+      {
+        "project": "RS-2024-00415602",
+        "share": 5,
+        "source": "https://aclanthology.org/2025.emnlp-main.883.pdf#page=9"
+      }
+    ],
+    "p5f13e010e": [
+      {
+        "project": "RS-2025-00517736",
+        "share": 50,
+        "source": "https://aclanthology.org/2025.emnlp-main.1037.pdf#page=9"
+      },
+      {
+        "project": "RS-2024-00509258",
+        "share": 30,
+        "source": "https://aclanthology.org/2025.emnlp-main.1037.pdf#page=9"
+      },
+      {
+        "project": "RS-2018-II181398",
+        "share": 10,
+        "source": "https://aclanthology.org/2025.emnlp-main.1037.pdf#page=9"
+      },
+      {
+        "project": "RS-2024-00454666",
+        "share": 5,
+        "source": "https://aclanthology.org/2025.emnlp-main.1037.pdf#page=9"
+      },
+      {
+        "project": "RS-2024-00415602",
+        "share": 5,
+        "source": "https://aclanthology.org/2025.emnlp-main.1037.pdf#page=9"
+      }
+    ],
+    "pd21281f8f": [
+      {
+        "project": "RS-2025-00517736",
+        "share": 50,
+        "source": "https://aclanthology.org/2025.emnlp-main.854.pdf#page=9"
+      },
+      {
+        "project": "RS-2024-00509258",
+        "share": 30,
+        "source": "https://aclanthology.org/2025.emnlp-main.854.pdf#page=9"
+      },
+      {
+        "project": "RS-2018-II181398",
+        "share": 10,
+        "source": "https://aclanthology.org/2025.emnlp-main.854.pdf#page=9"
+      },
+      {
+        "project": "RS-2024-00454666",
+        "share": 5,
+        "source": "https://aclanthology.org/2025.emnlp-main.854.pdf#page=9"
+      },
+      {
+        "project": "RS-2024-00415602",
+        "share": 5,
+        "source": "https://aclanthology.org/2025.emnlp-main.854.pdf#page=9"
+      }
+    ],
+    "pef72713f2": [
+      {
+        "project": "RS-2018-II181398",
+        "share": 50,
+        "source": "https://www.vldb.org/pvldb/vol18/p426-han.pdf#page=12"
+      },
+      {
+        "project": "NRF-2021R1A2B5B03001551",
+        "share": null,
+        "source": "https://www.vldb.org/pvldb/vol18/p426-han.pdf#page=12"
+      }
+    ],
+    "p092cef6e6": [
+      {
+        "project": "RS-2024-00509258",
+        "share": 70,
+        "source": "https://aclanthology.org/2025.acl-long.1559.pdf#page=10"
+      },
+      {
+        "project": "RS-2024-00454666",
+        "share": 15,
+        "source": "https://aclanthology.org/2025.acl-long.1559.pdf#page=10"
+      },
+      {
+        "project": "RS-2024-00415602",
+        "share": 15,
+        "source": "https://aclanthology.org/2025.acl-long.1559.pdf#page=10"
+      }
+    ],
+    "pfd1305eda": [
+      {
+        "project": "NRF-2021R1A2B5B03001551",
+        "share": null,
+        "source": "https://www.vldb.org/pvldb/vol17/p3538-han.pdf"
+      },
+      {
+        "project": "NRF-2021R1A5A1021944",
+        "share": null,
+        "source": "https://www.vldb.org/pvldb/vol17/p3538-han.pdf"
+      },
+      {
+        "project": "DBSD1-08",
+        "share": null,
+        "source": "https://www.vldb.org/pvldb/vol17/p3538-han.pdf"
+      }
+    ],
+    "p53f3241ca": [
+      {
+        "project": "NRF-2021R1A2B5B03001551",
+        "share": null,
+        "source": "https://www.vldb.org/pvldb/vol17/p4313-han.pdf"
+      }
+    ],
+    "p138e1d2df": [
+      {
+        "project": "2018-0-00551",
+        "share": null,
+        "source": "https://www.vldb.org/pvldb/vol17/p1697-park.pdf"
+      },
+      {
+        "project": "RS-2021-II210859",
+        "share": null,
+        "source": "https://www.vldb.org/pvldb/vol17/p1697-park.pdf",
+        "printed": "2021-0-00859"
+      }
+    ],
+    "p0a8b7e959": [
+      {
+        "project": "NRF-2021R1A2B5B03001551",
+        "share": null,
+        "source": "https://api.crossref.org/works/10.1145/3654950"
+      }
+    ],
+    "p29182c631": [
+      {
+        "project": "RS-2021-II210859",
+        "share": 70,
+        "source": "https://dl.acm.org/doi/10.1145/3639300",
+        "printed": "2021-0-00859"
+      },
+      {
+        "project": "RS-2018-II181398",
+        "share": 30,
+        "source": "https://dl.acm.org/doi/10.1145/3639300",
+        "printed": "2018-0-01398"
+      }
+    ],
+    "p55ba1af3f": [
+      {
+        "project": "NRF-2021R1A2B5B03001551",
+        "share": null,
+        "source": "https://api.crossref.org/works/10.1145/3639322"
+      }
+    ],
+    "p8d1839120": [
+      {
+        "project": "RS-2021-II210859",
+        "share": null,
+        "source": "https://api.crossref.org/works/10.1145/3626246.3654728",
+        "printed": "2021-0-00859"
+      },
+      {
+        "project": "NRF-2021R1A2B5B03001551",
+        "share": null,
+        "source": "https://api.crossref.org/works/10.1145/3626246.3654728"
+      }
+    ],
+    "p316f7aee9": [
+      {
+        "project": "2018-0-00551",
+        "share": null,
+        "source": "https://arxiv.org/pdf/2312.10486"
+      },
+      {
+        "project": "2022TS4Y3N",
+        "share": null,
+        "source": "https://arxiv.org/pdf/2312.10486"
+      },
+      {
+        "project": "NRF-2021R1A2B5B03001551",
+        "share": null,
+        "source": "https://arxiv.org/pdf/2312.10486"
+      }
+    ],
+    "p648053d0d": [
+      {
+        "project": "RS-2018-II181398",
+        "share": 35,
+        "source": "https://www.proceedings.com/content/075/075280-2097open.pdf",
+        "printed": "2018-0-01398"
+      },
+      {
+        "project": "NRF-2021R1A2B5B03001551",
+        "share": 35,
+        "source": "https://www.proceedings.com/content/075/075280-2097open.pdf"
+      },
+      {
+        "project": "2022-0-00113",
+        "share": 30,
+        "source": "https://www.proceedings.com/content/075/075280-2097open.pdf"
+      }
+    ],
+    "p78164ca45": [
+      {
+        "project": "RS-2021-II210859",
+        "share": null,
+        "source": "https://api.crossref.org/works/10.1145%2F3584372.3588676",
+        "printed": "2021-0-00859"
+      },
+      {
+        "project": "RS-2018-II181398",
+        "share": null,
+        "source": "https://api.crossref.org/works/10.1145%2F3584372.3588676",
+        "printed": "2018-0-01398"
+      },
+      {
+        "project": "NRF-2021R1A2B5B03001551",
+        "share": null,
+        "source": "https://api.crossref.org/works/10.1145%2F3584372.3588676"
+      }
+    ],
+    "pd6672b4bf": [
+      {
+        "project": "RS-2018-II181398",
+        "share": 35,
+        "source": "https://openaccess.thecvf.com/content/CVPR2023/papers/Kim_Generalizable_Implicit_Neural_Representations_via_Instance_Pattern_Composers_CVPR_2023_paper.pdf",
+        "printed": "2018-0-01398"
+      },
+      {
+        "project": "NRF-2021R1A2B5B03001551",
+        "share": 35,
+        "source": "https://openaccess.thecvf.com/content/CVPR2023/papers/Kim_Generalizable_Implicit_Neural_Representations_via_Instance_Pattern_Composers_CVPR_2023_paper.pdf"
+      },
+      {
+        "project": "2022-0-00113",
+        "share": 30,
+        "source": "https://openaccess.thecvf.com/content/CVPR2023/papers/Kim_Generalizable_Implicit_Neural_Representations_via_Instance_Pattern_Composers_CVPR_2023_paper.pdf"
+      }
+    ],
+    "peae4cb3f4": [
+      {
+        "project": "NRF-2021R1A5A1021944",
+        "share": null,
+        "source": "https://api.openalex.org/works/https://doi.org/10.1145/3589279"
+      },
+      {
+        "project": "NRF-2021R1A2B5B03001551",
+        "share": null,
+        "source": "https://api.openalex.org/works/https://doi.org/10.1145/3589279"
+      },
+      {
+        "project": "RS-2021-II210859",
+        "share": null,
+        "source": "https://api.openalex.org/works/https://doi.org/10.1145/3589279",
+        "printed": "2021-0-00859"
+      }
+    ],
+    "p249a217cd": [
+      {
+        "project": "RS-2018-II181398",
+        "share": 35,
+        "source": "https://papers.neurips.cc/paper_files/paper/2022/file/c276c3303c0723c83a43b95a44a1fcbf-Paper-Conference.pdf",
+        "printed": "2018-0-01398"
+      },
+      {
+        "project": "NRF-2021R1A2B5B03001551",
+        "share": 35,
+        "source": "https://papers.neurips.cc/paper_files/paper/2022/file/c276c3303c0723c83a43b95a44a1fcbf-Paper-Conference.pdf"
+      },
+      {
+        "project": "2021-0-00537",
+        "share": 30,
+        "source": "https://papers.neurips.cc/paper_files/paper/2022/file/c276c3303c0723c83a43b95a44a1fcbf-Paper-Conference.pdf"
+      }
+    ],
+    "paafb431e1": [
+      {
+        "project": "NRF-2021R1A2B5B03001551",
+        "share": null,
+        "source": "https://www.academia.edu/120433450/Learned_Cardinality_Estimation_An_In_depth_Study"
+      }
+    ],
+    "pcfa99f067": [
+      {
+        "project": "RS-2018-II181398",
+        "share": null,
+        "source": "https://openaccess.thecvf.com/content/CVPR2022/papers/Lee_Autoregressive_Image_Generation_Using_Residual_Quantization_CVPR_2022_paper.pdf",
+        "printed": "2018-0-01398"
+      },
+      {
+        "project": "2021-0-00537",
+        "share": null,
+        "source": "https://openaccess.thecvf.com/content/CVPR2022/papers/Lee_Autoregressive_Image_Generation_Using_Residual_Quantization_CVPR_2022_paper.pdf"
+      }
+    ],
+    "pd42f13934": [
+      {
+        "project": "MOE2015-T2-1-040",
+        "share": null,
+        "source": "https://www3.ntu.edu.sg/home/assourav/papers/SIGMOD-22-PLAYPEN.pdf"
+      },
+      {
+        "project": "12201119",
+        "share": null,
+        "source": "https://www3.ntu.edu.sg/home/assourav/papers/SIGMOD-22-PLAYPEN.pdf"
+      },
+      {
+        "project": "12201518",
+        "share": null,
+        "source": "https://www3.ntu.edu.sg/home/assourav/papers/SIGMOD-22-PLAYPEN.pdf"
+      },
+      {
+        "project": "NRF-2021R1A2B5B03001551",
+        "share": null,
+        "source": "https://www3.ntu.edu.sg/home/assourav/papers/SIGMOD-22-PLAYPEN.pdf"
+      }
+    ],
+    "p67b8d0148": [
+      {
+        "project": "2020-0-01373",
+        "share": null,
+        "source": "https://link.springer.com/article/10.1007/s00778-022-00749-x"
+      },
+      {
+        "project": "HY-202100000003161",
+        "share": null,
+        "source": "https://link.springer.com/article/10.1007/s00778-022-00749-x"
+      },
+      {
+        "project": "2018-0-00551",
+        "share": null,
+        "source": "https://link.springer.com/article/10.1007/s00778-022-00749-x"
+      },
+      {
+        "project": "NRF-2021R1A2B5B03001551",
+        "share": null,
+        "source": "https://link.springer.com/article/10.1007/s00778-022-00749-x"
+      },
+      {
+        "project": "RS-2018-II181398",
+        "share": null,
+        "source": "https://link.springer.com/article/10.1007/s00778-022-00749-x",
+        "printed": "2018-0-01398"
+      }
+    ],
+    "p8051c612e": [
+      {
+        "project": "2018-0-00551",
+        "share": null,
+        "source": "https://api.crossref.org/works/10.1109%2FICDE53745.2022.00070"
+      },
+      {
+        "project": "NRF",
+        "share": null,
+        "source": "https://api.crossref.org/works/10.1109%2FICDE53745.2022.00070"
+      }
+    ],
+    "p46d77a47b": [
+      {
+        "project": "NRF-2019R1C1C1006990",
+        "share": null,
+        "source": "https://api.crossref.org/works/10.1145/3464298.3493400"
+      },
+      {
+        "project": "NRF-2021R1A5A1021944",
+        "share": null,
+        "source": "https://api.crossref.org/works/10.1145/3464298.3493400"
+      },
+      {
+        "project": "NRF-2021R1A2B5B03001551",
+        "share": null,
+        "source": "https://api.crossref.org/works/10.1145/3464298.3493400"
+      }
+    ],
+    "p8acf9caaf": [
+      {
+        "project": "MOE2015-T2-1-040",
+        "share": null,
+        "source": "https://vldb.org/pvldb/vol14/p1979-bhowmick.pdf"
+      },
+      {
+        "project": "RS-2018-II181398",
+        "share": null,
+        "source": "https://vldb.org/pvldb/vol14/p1979-bhowmick.pdf",
+        "printed": "2018-0-01398"
+      },
+      {
+        "project": "HKBU12201518",
+        "share": null,
+        "source": "https://vldb.org/pvldb/vol14/p1979-bhowmick.pdf"
+      }
+    ],
+    "p2372c28de": [
+      {
+        "project": "2018-0-00551",
+        "share": null,
+        "source": "https://www.vldb.org/pvldb/vol14/p1298-han.pdf"
+      },
+      {
+        "project": "PRIN AHeAD",
+        "share": null,
+        "source": "https://www.vldb.org/pvldb/vol14/p1298-han.pdf"
+      },
+      {
+        "project": "RS-2018-II181398",
+        "share": null,
+        "source": "https://www.vldb.org/pvldb/vol14/p1298-han.pdf",
+        "printed": "2018-0-01398"
+      }
+    ],
+    "p5cdcffe40": [
+      {
+        "project": "SRFC-IT1401-53",
+        "share": null,
+        "source": "https://dl.acm.org/doi/10.1145/3448016.3457243"
+      }
+    ],
+    "p11c73ef30": [
+      {
+        "project": "NRF-2021R1A2B5B03001551",
+        "share": null,
+        "source": "https://dl.acm.org/doi/abs/10.1145/3448016.3457246"
+      },
+      {
+        "project": "RS-2018-II181398",
+        "share": null,
+        "source": "https://dl.acm.org/doi/abs/10.1145/3448016.3457246",
+        "printed": "2018-0-01398"
+      }
+    ],
+    "pdb432a4fa": [
+      {
+        "project": "2018-0-00551",
+        "share": null,
+        "source": "https://dl.acm.org/doi/10.1145/3448016.3457265"
+      },
+      {
+        "project": "RS-2018-II181398",
+        "share": null,
+        "source": "https://dl.acm.org/doi/10.1145/3448016.3457265",
+        "printed": "2018-0-01398"
+      }
+    ],
+    "p5899326a9": [
+      {
+        "project": "2018-0-00551",
+        "share": null,
+        "source": "https://ieeexplore.ieee.org/document/9458740"
+      },
+      {
+        "project": "PRIN AHeAD",
+        "share": null,
+        "source": "https://ieeexplore.ieee.org/document/9458740"
+      },
+      {
+        "project": "RS-2018-II181398",
+        "share": null,
+        "source": "https://ieeexplore.ieee.org/document/9458740",
+        "printed": "2018-0-01398"
+      }
+    ],
+    "p2d91e80e4": [
+      {
+        "project": "RS-2018-II181398",
+        "share": null,
+        "source": "https://ojs.aaai.org/index.php/AAAI/article/download/16279/16086",
+        "printed": "2018-0-01398"
+      }
+    ],
+    "pdc9a92bf3": [
+      {
+        "project": "NRF-2017R1A2B3007116",
+        "share": null,
+        "source": "https://www.vldb.org/pvldb/vol13/p1737-kim.pdf"
+      },
+      {
+        "project": "RS-2018-II181398",
+        "share": null,
+        "source": "https://www.vldb.org/pvldb/vol13/p1737-kim.pdf",
+        "printed": "2018-0-01398"
+      }
+    ],
+    "p8b71873e0": [
+      {
+        "project": "NRF-2017R1A2B3007116",
+        "share": null,
+        "source": "https://www.vldb.org/pvldb/vol13/p3019-wi.pdf"
+      }
+    ],
+    "p8479dd94b": [
+      {
+        "project": "NRF-2017R1A2B3007116",
+        "share": null,
+        "source": "https://www.vldb.org/pvldb/vol13/p3112-lee.pdf"
+      }
+    ],
+    "pdac5354f6": [
+      {
+        "project": "2018-0-00551",
+        "share": null,
+        "source": "https://www.vldb.org/pvldb/vol13/p1456-kim.pdf"
+      },
+      {
+        "project": "NRF-2017R1A2B3007116",
+        "share": null,
+        "source": "https://www.vldb.org/pvldb/vol13/p1456-kim.pdf"
+      }
+    ],
+    "p2fc41a44c": [
+      {
+        "project": "NRF-2017R1A2B3007116",
+        "share": null,
+        "source": "https://personal.ntu.edu.sg/assourav/papers/SIGMOD-20-GCARE.pdf"
+      },
+      {
+        "project": "RS-2018-II181398",
+        "share": null,
+        "source": "https://personal.ntu.edu.sg/assourav/papers/SIGMOD-20-GCARE.pdf",
+        "printed": "2018-0-01398"
+      }
+    ],
+    "p10b61a6f5": [
+      {
+        "project": "NRF-2017R1A2B3007116",
+        "share": null,
+        "source": "https://www.vldb.org/pvldb/vol12/p1344-ren.pdf"
+      },
+      {
+        "project": "SRFC-IT1401-53",
+        "share": null,
+        "source": "https://www.vldb.org/pvldb/vol12/p1344-ren.pdf"
+      },
+      {
+        "project": "DP130103051",
+        "share": null,
+        "source": "https://www.vldb.org/pvldb/vol12/p1344-ren.pdf"
+      },
+      {
+        "project": "14203618",
+        "share": null,
+        "source": "https://www.vldb.org/pvldb/vol12/p1344-ren.pdf"
+      },
+      {
+        "project": "14221716",
+        "share": null,
+        "source": "https://www.vldb.org/pvldb/vol12/p1344-ren.pdf"
+      }
+    ],
+    "p9966a6e36": [
+      {
+        "project": "NRF-2017R1A2B3007116",
+        "share": null,
+        "source": "https://api.crossref.org/works/10.1145/3299869.3319880"
+      },
+      {
+        "project": "2018-0-00551",
+        "share": null,
+        "source": "https://api.crossref.org/works/10.1145/3299869.3319880"
+      }
+    ],
+    "p36802a636": [
+      {
+        "project": "NRF-2017M3C4A7065887",
+        "share": null,
+        "source": "https://www.vldb.org/pvldb/vol11/p1966-xie.pdf"
+      },
+      {
+        "project": "MOE2015-T2-1-040",
+        "share": null,
+        "source": "https://www.vldb.org/pvldb/vol11/p1966-xie.pdf"
+      }
+    ],
+    "pfb0d75c93": [
+      {
+        "project": "NRF-2017R1A2B3007116",
+        "share": null,
+        "source": "https://dl.acm.org/citation.cfm?id=3196917"
+      },
+      {
+        "project": "Oracle Labs",
+        "share": null,
+        "source": "https://dl.acm.org/citation.cfm?id=3196917"
+      }
+    ],
+    "p6183f2833": [
+      {
+        "project": "SRFC-IT1401-04",
+        "share": null,
+        "source": "https://api.crossref.org/works/10.1145/3183713.3196915"
+      }
+    ],
+    "p24d0eee4c": [
+      {
+        "project": "SRFC-IT1401-04",
+        "share": null,
+        "source": "https://www.sciencedirect.com/science/article/abs/pii/S002002551730796X"
+      }
+    ],
+    "p3a88e4416": [
+      {
+        "project": "2015R1A1A1A05001475",
+        "share": null,
+        "source": "https://api.openalex.org/works/https://doi.org/10.1145/3097983.3098098"
+      }
+    ],
+    "p35df16258": [
+      {
+        "project": "SRFC-IT1401-04",
+        "share": null,
+        "source": "https://www.sciencedirect.com/science/article/abs/pii/S0020025517305121"
+      }
+    ],
+    "p5615e2277": [
+      {
+        "project": "NRF-2014R1A2A2A01004454",
+        "share": null,
+        "source": "https://www3.ntu.edu.sg/home/assourav/papers/SIGMOD-16-DualSim.pdf"
+      },
+      {
+        "project": "IITP-2015-R0346-15-1007",
+        "share": null,
+        "source": "https://www3.ntu.edu.sg/home/assourav/papers/SIGMOD-16-DualSim.pdf"
+      },
+      {
+        "project": "NRF-2012M3C4A7033342",
+        "share": null,
+        "source": "https://www3.ntu.edu.sg/home/assourav/papers/SIGMOD-16-DualSim.pdf"
+      },
+      {
+        "project": "Microsoft",
+        "share": null,
+        "source": "https://www3.ntu.edu.sg/home/assourav/papers/SIGMOD-16-DualSim.pdf"
+      },
+      {
+        "project": "RG24/12",
+        "share": null,
+        "source": "https://www3.ntu.edu.sg/home/assourav/papers/SIGMOD-16-DualSim.pdf"
+      }
+    ],
+    "p3dca283cd": [
+      {
+        "project": "NIPA-2013-H0203-13-1001",
+        "share": null,
+        "source": "https://link.springer.com/article/10.1007/s10619-014-7140-3"
+      },
+      {
+        "project": "IIS-1149372",
+        "share": null,
+        "source": "https://link.springer.com/article/10.1007/s10619-014-7140-3"
+      }
+    ],
+    "p1d4d1c01e": [
+      {
+        "project": "NRF-2014R1A2A2A01004454",
+        "share": null,
+        "source": "https://www.vldb.org/pvldb/vol8/p1238-kim.pdf"
+      },
+      {
+        "project": "IITP-2015-R0346-15-1007",
+        "share": null,
+        "source": "https://www.vldb.org/pvldb/vol8/p1238-kim.pdf"
+      },
+      {
+        "project": "Oracle Labs",
+        "share": null,
+        "source": "https://www.vldb.org/pvldb/vol8/p1238-kim.pdf"
+      }
+    ],
+    "p915f1eb5e": [
+      {
+        "project": "NRF-2014R1A2A2A01004454",
+        "share": null,
+        "source": "https://link.springer.com/article/10.1186/1472-6947-15-S1-S9"
+      },
+      {
+        "project": "NIPA-2013-H0203-13-1001",
+        "share": null,
+        "source": "https://link.springer.com/article/10.1186/1472-6947-15-S1-S9"
+      },
+      {
+        "project": "2013M3A9C4078138",
+        "share": null,
+        "source": "https://link.springer.com/article/10.1186/1472-6947-15-S1-S9"
+      }
+    ],
+    "p2f61058dc": [
+      {
+        "project": "2012026326",
+        "share": null,
+        "source": "https://paperzz.com/doc/9503468/db-ir-integration-using-tight-coupling-in-the-odysseus-dbms"
+      }
+    ],
+    "p725d7e404": [
+      {
+        "project": "2014008227",
+        "share": null,
+        "source": "https://api.crossref.org/works/10.1109/tkde.2015.2419665"
+      }
+    ],
+    "p3b33ecc25": [
+      {
+        "project": "NRF-2011-0016520",
+        "share": null,
+        "source": "https://www.sciencedirect.com/science/article/pii/S0020025513006695"
+      }
+    ],
+    "p6fea61dc3": [
+      {
+        "project": "NRF-2011-0016029",
+        "share": null,
+        "source": "https://www.sciencedirect.com/science/article/abs/pii/S0020025513006592"
+      }
+    ],
+    "p69892d12e": [
+      {
+        "project": "NRF-2011-0016520",
+        "share": null,
+        "source": "https://www.cl.cam.ac.uk/~ey204/teaching/ACS/R212_2013_2014/papers/han_KDD_2013.pdf"
+      },
+      {
+        "project": "NRF-2011-0016029",
+        "share": null,
+        "source": "https://www.cl.cam.ac.uk/~ey204/teaching/ACS/R212_2013_2014/papers/han_KDD_2013.pdf"
+      }
+    ],
+    "pc9c919835": [
+      {
+        "project": "2012033242",
+        "share": null,
+        "source": "https://vldb.org/pvldb/vol6/p133-han.pdf"
+      },
+      {
+        "project": "2012-0000474",
+        "share": null,
+        "source": "https://vldb.org/pvldb/vol6/p133-han.pdf"
+      }
+    ],
+    "pef6cb8daf": [
+      {
+        "project": "KI10033545",
+        "share": null,
+        "source": "https://www.academia.edu/143773924/A_new_approach_for_processing_ranked_subsequence_matching_based_on_ranked_union"
+      },
+      {
+        "project": "R11-2008-007-03003-0",
+        "share": null,
+        "source": "https://www.academia.edu/143773924/A_new_approach_for_processing_ranked_subsequence_matching_based_on_ranked_union"
+      }
+    ],
+    "p772b88955": [
+      {
+        "project": "KRF-2009-0080667",
+        "share": null,
+        "source": "https://link.springer.com/article/10.1186/1471-2105-12-S12-S4"
+      },
+      {
+        "project": "DUE-0937629",
+        "share": null,
+        "source": "https://link.springer.com/article/10.1186/1471-2105-12-S12-S4"
+      },
+      {
+        "project": "BK21",
+        "share": null,
+        "source": "https://link.springer.com/article/10.1186/1471-2105-12-S12-S4"
+      },
+      {
+        "project": "NJIT",
+        "share": null,
+        "source": "https://link.springer.com/article/10.1186/1471-2105-12-S12-S4"
+      }
+    ],
+    "p61e4361de": [
+      {
+        "project": "KI10033545",
+        "share": null,
+        "source": "https://link.springer.com/article/10.1186/1471-2105-12-S2-S6"
+      },
+      {
+        "project": "R11-2008-007-03003-0",
+        "share": null,
+        "source": "https://link.springer.com/article/10.1186/1471-2105-12-S2-S6"
+      }
+    ],
+    "pc3dbc8422": [
+      {
+        "project": "R11-2008-007-02004-0",
+        "share": null,
+        "source": "https://api.openalex.org/works/https://doi.org/10.1007/s10707-009-0086-3"
+      }
+    ],
+    "pe31b041c8": [
+      {
+        "project": "KI10033545",
+        "share": null,
+        "source": "https://www.vldb.org/pvldb/vol3/E01.pdf"
+      },
+      {
+        "project": "R11-2008-007-03003-0",
+        "share": null,
+        "source": "https://www.vldb.org/pvldb/vol3/E01.pdf"
+      }
+    ],
+    "p86de88a47": [
+      {
+        "project": "KRF-2009-0080667",
+        "share": null,
+        "source": "https://link.springer.com/article/10.1186/1471-2105-11-S2-S6"
+      }
+    ],
+    "p123b2cf21": [
+      {
+        "project": "KRF-2007-521-D00399",
+        "share": null,
+        "source": "https://www.vldb.org/pvldb/vol1/1453891.pdf"
+      },
+      {
+        "project": "FA9550-07-1-0223",
+        "share": null,
+        "source": "https://www.vldb.org/pvldb/vol1/1453891.pdf"
+      }
+    ],
+    "p4d20ce888": [
+      {
+        "project": "AITrc",
+        "share": null,
+        "source": "https://csrms.kaist.ac.kr/files/thesis/7ceed6121c9ef5065c09d1853aa584b0.pdf"
+      },
+      {
+        "project": "BK21",
+        "share": null,
+        "source": "https://csrms.kaist.ac.kr/files/thesis/7ceed6121c9ef5065c09d1853aa584b0.pdf"
+      }
+    ],
+    "pada4c5c08": [
+      {
+        "project": "AITrc",
+        "share": null,
+        "source": "https://www.academia.edu/180519014/A_formal_framework_for_prefetching_based_on_the_type_level_access_pattern_in_object_relational_DBMSs"
+      }
+    ],
+    "p0cb8467dc": [
+      {
+        "project": "AITrc",
+        "share": null,
+        "source": "https://bslee.w3.uvm.edu/papers/XIR_DASFAA05.pdf"
+      }
+    ],
+    "pca803e76f": [
+      {
+        "project": "AITrc",
+        "share": null,
+        "source": "https://www.sciencedirect.com/science/article/abs/pii/S0020025502004127"
+      }
+    ],
+    "pbaca1e54b": [
+      {
+        "project": "AITrc",
+        "share": null,
+        "source": "https://bslee.w3.uvm.edu/papers/XMLstorage_ORDBMS_JOT.pdf"
+      }
+    ],
+    "p3f79a64a8": [
+      {
+        "project": "AITrc",
+        "share": null,
+        "source": "https://koasas.kaist.ac.kr/bitstream/10203/12228/1/Moon2002.pdf"
+      }
+    ],
+    "p629e51279": [
+      {
+        "project": "AITrc",
+        "share": null,
+        "source": "https://www.academia.edu/27825168/A_tunable_class_hierarchy_index_for_object_oriented_databases_using_a_multidimensional_index_structure"
+      },
+      {
+        "project": "Web-DBMS Integration",
+        "share": null,
+        "source": "https://www.academia.edu/27825168/A_tunable_class_hierarchy_index_for_object_oriented_databases_using_a_multidimensional_index_structure"
+      }
+    ]
+  }
+}
