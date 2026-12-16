@@ -103,8 +103,8 @@
   image: null
   info: In 50th Int'l Conf. on Very Large Data Bases (VLDB) / Proc. the VLDB Endowment
     (PVLDB)
-  is_co-corresponding_author: false
-  is_corresponding_author: true
+  is_co-corresponding_author: true
+  is_corresponding_author: false
   link: https://dl.acm.org/doi/10.14778/3681954.3682019
   ppt: https://docs.google.com/presentation/d/1hi5kdNyrbeUn_OaYcB7X7-0Fpd8qb8AX/edit?usp=sharing&ouid=107893369645455108100&rtpof=true&sd=true
   git: https://github.com/postechdblab/VLDB2024_ReCG
