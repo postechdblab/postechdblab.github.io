@@ -60,6 +60,8 @@ function brand(r, badge, tint) {
     return `<div class="mark host m-${host.split('.')[0]}" title="${escape(badge)} ${r.year}"><img loading="lazy" src="marks/${host}" alt=""><span>${escape(badge==='IKE'?'IKE '+r.year:badge)}</span></div>`;
   }
   const file=logos[badge+r.year]||logos[badge];
+  const sign=r.section==='keynotes'?'podium':r.section==='invited-talks'?'mic':r.section.endsWith('-patents')?(badge.endsWith('Patent')?'patent':'doc'):'';
+  if(sign)return `<span class="badge sign ${sign==='podium'?'violet':tint}">${icon(sign)}${escape(badge)}</span>`;
   if (!file)return `<span class="badge ${tint}">${escape(badge)}</span>`;
   if(!fs.existsSync('../publications-new/marks/'+file))throw Error(file);
   return `<div class="mark m-${file.split('.')[0]}" title="${escape(badge)} ${r.year}"><img loading="lazy" src="marks/${file}" alt="${escape(badge)}"></div>`;
