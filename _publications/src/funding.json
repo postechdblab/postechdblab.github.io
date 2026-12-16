@@ -67,22 +67,22 @@
       "search": "DIP 대구"
     },
     "SRFC-IT1401-53": {
-      "label": "Samsung · IT1401-53",
-      "name": "",
+      "label": "Incremental Graph Analytics",
+      "name": "A Trillion-scale Graph Processing Engine Supporting Incremental and Temporal Graph Analytics",
       "agency": "Samsung Research Funding Center of Samsung Electronics",
-      "search": "삼성미래기술육성"
+      "search": "삼성미래기술육성 SRFC-IT1401-53"
     },
     "NRF-2017R1A2B3007116": {
-      "label": "NRF-2017R1A2B3007116",
-      "name": "",
+      "label": "In-memory Graph Database",
+      "name": "Development of an Ultrafast In-memory Graph Database System Supporting Various Transactional and Analytics Workloads",
       "agency": "NRF",
-      "search": ""
+      "search": "초고속 인메모리 그래프 데이터베이스 NRF-2017R1A2B3007116"
     },
     "NRF-2017M3C4A7065887": {
-      "label": "NRF-2017M3C4A7065887",
-      "name": "Next-Generation Information Computing Development Program",
+      "label": "Big Complex Data Integration",
+      "name": "Development of Enabling Software Technology for Integration and Inference Using Big Complex Type Data",
       "agency": "NRF",
-      "search": ""
+      "search": "차세대정보컴퓨팅 거대 복잡형 데이터 통합분석추론 Next-Generation Information Computing Development Program NRF-2017M3C4A7065887"
     },
     "Oracle Labs": {
       "label": "Oracle Labs",
@@ -91,28 +91,28 @@
       "search": ""
     },
     "SRFC-IT1401-04": {
-      "label": "Samsung · IT1401-04",
-      "name": "",
+      "label": "Trillion-scale Graph Engine",
+      "name": "Towards A Trillion-scale Graph Processing Engine",
       "agency": "Samsung Research Funding Center",
-      "search": "삼성미래기술육성"
+      "search": "삼성미래기술육성 조단위 규모의 초대용량 그래프 처리 엔진 SRFC-IT1401-04"
     },
     "NRF-2014R1A2A2A01004454": {
-      "label": "NRF-2014R1A2A2A01004454",
-      "name": "",
+      "label": "Top-K Search Engine",
+      "name": "Development of a High-performance Top-K Search Engine for Drug Discovery and Recommendations of Advertising Agencies",
       "agency": "NRF",
-      "search": ""
+      "search": "신약 발견 광고 대행 추천 고성능 검색 엔진 NRF-2014R1A2A2A01004454"
     },
     "IITP-2015-R0346-15-1007": {
-      "label": "IITP-2015-R0346-15-1007",
+      "label": "ICT Consilience Creative Program",
       "name": "ICT Consilience Creative Program",
       "agency": "IITP",
-      "search": ""
+      "search": "창의사업 명품인재 IITP-2015-R0346-15-1007"
     },
     "NRF-2012M3C4A7033342": {
-      "label": "NRF-2012M3C4A7033342",
-      "name": "Next-Generation Information Computing Development Program",
+      "label": "Social Network Big Data Mining",
+      "name": "Development of Enabling Software Technology for Mining Big Data in Social and Information Networks",
       "agency": "NRF",
-      "search": ""
+      "search": "차세대정보컴퓨팅 소셜 및 정보 네트워크 빅 데이터 마이닝 Next-Generation Information Computing Development Program NRF-2012M3C4A7033342"
     },
     "Microsoft": {
       "label": "Microsoft",
@@ -121,16 +121,16 @@
       "search": ""
     },
     "NIPA-2013-H0203-13-1001": {
-      "label": "NIPA-2013-H0203-13-1001",
+      "label": "IT Consilience Creative Program",
       "name": "IT Consilience Creative Program",
       "agency": "NIPA",
-      "search": ""
+      "search": "창의사업 명품인재 NIPA-2013-H0203-13-1001"
     },
     "NRF-2011-0016520": {
-      "label": "NRF-2011-0016520",
-      "name": "Mid-career Researcher Program",
+      "label": "Similar Subsequence Search",
+      "name": "Development of a similar subsequence search system for the smartphone environment",
       "agency": "NRF",
-      "search": ""
+      "search": "중견 스마트폰 유사 서브시퀀스 검색 Mid-career Researcher Program NRF-2011-0016520"
     },
     "2012033242": {
       "label": "2012033242",
@@ -139,22 +139,22 @@
       "search": ""
     },
     "2012-0000474": {
-      "label": "2012-0000474",
+      "label": "Engineering Research Center",
       "name": "Engineering Research Center of Excellence Program",
       "agency": "NRF",
-      "search": ""
+      "search": "우수연구센터 2012-0000474"
     },
     "KI10033545": {
-      "label": "KI10033545",
-      "name": "R&D Program",
+      "label": "Healthcare Ontology",
+      "name": "Supporting Healthcare Insurance Claims and Reimbursements Using Ontology Technologies",
       "agency": "MKE/KEIT",
-      "search": ""
+      "search": "건강서비스 적정보상체계 온톨로지 DB 모델링 KI10033545"
     },
     "R11-2008-007-03003-0": {
-      "label": "R11-2008-007-03003-0",
-      "name": "Engineering Research Center of Excellence Program",
+      "label": "Robust Web Data Extraction",
+      "name": "Robust Web Data Extraction Framework (ROSAEC)",
       "agency": "MEST/KOSEF",
-      "search": ""
+      "search": "ROSAEC Engineering Research Center of Excellence Program R11-2008-007-03003-0"
     },
     "BK21": {
       "label": "BK21",
@@ -163,10 +163,10 @@
       "search": ""
     },
     "KRF-2007-521-D00399": {
-      "label": "KRF-2007-521-D00399",
-      "name": "",
+      "label": "Ranked Subsequence Matching",
+      "name": "Fast Similarity Search Based on Ranked Subsequence Matching",
       "agency": "KRF",
-      "search": ""
+      "search": "한국학술진흥재단 KRF-2007-521-D00399"
     },
     "AITrc": {
       "label": "AITrc",
@@ -181,10 +181,10 @@
       "search": ""
     },
     "KRF-2003-003-D00347": {
-      "label": "KRF-2003-003-D00347",
-      "name": "",
+      "label": "Prefetching with Materialized Views",
+      "name": "구체화 뷰를 활용한 선인출 성능 향상에 관한 연구",
       "agency": "KRF",
-      "search": "한국학술진흥재단"
+      "search": "한국학술진흥재단 KRF-2003-003-D00347"
     },
     "KRF-2005-C00173": {
       "label": "KRF-2005-C00173",
@@ -200,7 +200,7 @@
     },
     "Korea Gas": {
       "label": "Korea Gas Corporation",
-      "name": "",
+      "name": "A Scalable Pipeline Data Processing Framework Using Database and Visualization Techniques",
       "agency": "KOGAS",
       "search": "한국가스공사"
     }
