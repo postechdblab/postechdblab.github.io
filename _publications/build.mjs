@@ -53,11 +53,11 @@ function brand(r, badge, tint) {
     'DASFAA':'springer.svg','ICIC':'springer.svg','Intell. Storage':'springer.svg','WWW J.':'springer.svg','DAPD':'springer.svg','MTAP':'springer.svg','GeoInformatica':'springer.svg',
     'IJDMB':'inderscience.svg',
     'BHI':'ieee.svg',
-    KIIT:'kiit.png',KOSMI:'kosmi.gif',JOT:'jot.png','Telecom. Rev.':'skt.svg',CSSE:'crl.gif'};
+    KIIT:'kiit.png',KOSMI:'kosmi.gif',JOT:'jot.png','Telecom. Rev.':'skt.svg',CSSE:'crl.gif',IKE:'ike.png'};
   const host=hosts[badge];
   if(host){
     if(!fs.existsSync('../publications-new/marks/'+host))throw Error(host);
-    return `<div class="mark host m-${host.split('.')[0]}" title="${escape(badge)} ${r.year}"><img loading="lazy" src="marks/${host}" alt=""><span>${escape(badge)}</span></div>`;
+    return `<div class="mark host m-${host.split('.')[0]}" title="${escape(badge)} ${r.year}"><img loading="lazy" src="marks/${host}" alt=""><span>${escape(badge==='IKE'?'IKE '+r.year:badge)}</span></div>`;
   }
   const file=logos[badge+r.year]||logos[badge];
   if (!file)return `<span class="badge ${tint}">${escape(badge)}</span>`;
