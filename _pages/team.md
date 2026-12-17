@@ -313,21 +313,21 @@ After Aug. 2013 (after Prof. Han moved to POSTECH)
 <div class="row">
 <div class="col-sm-6 clearfix">
 <h4><a href="https://www.linkedin.com/in/jinha-kim-89626535/">Jinha Kim</a></h4>
-<i>Staff Software Engineer, Google
+<i>Staff Software Engineer, Google, USA
 </div>
 </div>
 
 <div class="row">  
 <div class="col-sm-6 clearfix">
 <h4>Junyoung Kim</h4> 
-<i>Software Engineer, Databricks
+<i>Software Engineer, Databricks, USA
 </div>
 </div>
 
 <div class="row">  
 <div class="col-sm-6 clearfix">
 <h4><a href="https://www.linkedin.com/in/jihwan-lee-85827324">Jihwan Lee</a></h4> 
-<i>Software Engineer, Google Deepmind
+<i>Software Engineer, Google Deepmind, USA
 </div>
 </div>  
 
@@ -488,7 +488,7 @@ After Aug. 2013 (after Prof. Han moved to POSTECH)
 <div class="row">
 <div class="col-sm-6 clearfix">
 <h4>Daniel Tri Nguyen</h4>
-<i>Data Engineering Manager, Accenture
+<i>Data Engineering Manager, Accenture, USA
 </div>
 </div>
 
@@ -575,7 +575,7 @@ After Aug. 2013 (after Prof. Han moved to POSTECH)
 <div class="row">
 <div class="col-sm-6 clearfix">
 <h4>Joong-Won Hwang</h4>
-<i>Lead Developer, AmorePacific
+<i>Lead Developer, AmorePacific, Korea
 </div>
 </div>
 
