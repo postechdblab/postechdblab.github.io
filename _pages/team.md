@@ -306,7 +306,7 @@ After Aug. 2013 (after Prof. Han moved to POSTECH)
 <div class="row">
 <div class="col-sm-6 clearfix">
 <h4><a href="https://de.linkedin.com/in/romans-kasperovics-355a239">Romans Kasperovics</a></h4> 
-<i>Software Engineer, MongoDB, Germany
+<i>Senior Developer, SAP, Germany
 </div>
 </div>  
 
