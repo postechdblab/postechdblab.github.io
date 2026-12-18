@@ -122,7 +122,7 @@ function filmDrawing(id,lang,u){
  return `<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 540 ${id==='cup'?270:330}" aria-hidden="true">${g}</svg>`;
 }
 
-function createFilm(escape){
+function createFilm(escape,paperLinkLabel){
  'use strict';
  const el=id=>document.getElementById(id);
  const root=el('screen'),rail=el('reel'),scrub=el('elapsed'),play=el('filmPlay'),speed=el('seconds'),shot=el('backdrop'),video=el('cupShot'),art=el('filmArt'),frames=el('frames'),catalog=el('filmCatalog'),find=el('findFilm'),resources=el('resources');
@@ -205,11 +205,7 @@ function createFilm(escape){
   el('filmTitle').textContent=board[lang+1];
   el('synopsis').textContent=t(p.explanation)+( /[.!?。]$/.test(t(p.explanation))?'':'.');
   const link=(url,msg)=>`<a href="${escape(url)}" target="_blank" rel="noopener noreferrer">${msg}</a>`;
-  const paperLabels={
-   'publication-list':tr('논문 목록','Publication record'),
-   preprint:tr('공개 프리프린트','Public preprint')
-  };
-  const paperLink=p.url?link(p.url,paperLabels[p.urlKind]||tr('논문 보기','View paper')):'';
+  const paperLink=p.url?link(p.url,paperLinkLabel(p)):'';
   const researchLinks=p.forthcoming?paperLink:
     `<button type="button" data-paper="${escape(p.id)}">${tr('연구 설명','Study details')}</button>`+
     (p.video?link(p.video,tr('데모 영상','Watch demo')):robot?link(p.project,tr('실제 로봇 영상','Robot videos')):p.code?link(p.code,tr('코드','Code')):paperLink);

@@ -572,7 +572,7 @@ const acceptedPapers = [
     "venue": "SIGMOD",
     "year": 2027,
     "title": "CADENZA: Compiling Natural-Language Intent into Task-Specific Operator DAGs for Semantic Query Processing",
-    "url": "https://arxiv.org/abs/2606.29151",
+    "url": "https://dl.acm.org/doi/10.1145/3837103",
     "areas": [
       "turbolynx",
       "cadenza"
@@ -580,45 +580,56 @@ const acceptedPapers = [
     "description": [
       "자연어로 표현한 질의를 작업에 맞는 연산자 조합으로 바꾼다",
       "Natural language requests compile into task-specific query plans"
-    ]
+    ],
+    "publicationId": "p96f3137ff",
+    "authors": "Ha, J., Park, Y., and Han, W.",
+    "demo": false,
+    "urlKind": "paper"
   },
   {
     "id": "future1",
     "venue": "SIGMOD",
     "year": 2027,
     "title": "Cache Replacement in Direct-Access Cloud OLAP—An Experimental Comparison and Practical Guidance",
-    "url": "https://arxiv.org/abs/2611.33977",
+    "url": "https://dl.acm.org/doi/10.1145/3856320",
     "areas": [
       "turbolynx"
     ],
     "description": [
       "클라우드 분석에서 캐시 교체 정책에 따라 비용이 어떻게 달라지는지 비교한다",
       "Experiments compare cache replacement policies for cloud analytics"
-    ]
+    ],
+    "publicationId": "pe106faee2",
+    "authors": "Yoon, T., Lee, T., Lee, J., Kim, K., Tak, B., and Han, W.",
+    "demo": false,
+    "urlKind": "paper"
   },
   {
     "id": "future2",
     "venue": "VLDB",
     "name": "TPU Query Processing",
-    "authors": "Yeounoh Chung, Jaehyun Ha, Helena Caminal, Fatma Ozcan, Aditya K Kamath, Arvind Krishnamurthy, Henry M. Levy",
+    "authors": "Ha, J., Chung, Y., Caminal, H., Kamath, A., Özcan, F., Krishnamurthy, A., and Levy, H.",
     "featured": true,
     "year": 2027,
     "title": "The Case for TPU-Accelerated Analytical Query Processing",
-    "url": "https://arxiv.org/abs/2610.22673v2",
+    "url": "https://dslab.postech.ac.kr/publications/#pb8b4ab419",
     "areas": [
       "turbolynx"
     ],
     "description": [
       "JAX/XLA로 관계형 연산을 구현해 TPC-H 분석 질의 전체를 TPU에서 실행합니다.",
       "The paper implements relational operators in JAX/XLA to run the full TPC-H analytical workload on TPUs."
-    ]
+    ],
+    "publicationId": "pb8b4ab419",
+    "demo": false,
+    "urlKind": "publication-list"
   },
   {
     "id": "future3",
     "venue": "VLDB",
     "year": 2027,
     "title": "From Search Knobs to Workload Depth: Workload-Calibrated ANNS Evaluation for Cross-Modal Retrieval",
-    "url": "https://dslab.postech.ac.kr/publications/",
+    "url": "https://dslab.postech.ac.kr/publications/#p233f426b3",
     "areas": [
       "fif",
       "cadenza"
@@ -627,7 +638,10 @@ const acceptedPapers = [
       "실제 검색 깊이를 반영해 이미지와 텍스트 사이의 근사 최근접 탐색을 평가한다",
       "Cross-modal search benchmarks account for the depth real workloads require"
     ],
-    "urlKind": "publication-list"
+    "urlKind": "publication-list",
+    "publicationId": "p233f426b3",
+    "authors": "Yun, H., Kim, H., and Han, W.",
+    "demo": false
   },
   {
     "id": "canopy",
@@ -635,14 +649,18 @@ const acceptedPapers = [
     "year": 2027,
     "name": "CANOPY",
     "title": "CANOPY: Adaptive-Granularity Evidence Compression for Multimodal RAG",
-    "authors": "Hyojeong Yun, Jueun Kim, Wook-Shin Han",
-    "url": "https://arxiv.org/abs/2610.00923",
-    "urlKind": "preprint",
-    "areas": ["fif"],
+    "authors": "Yun, H., Kim, J., and Han, W.",
+    "url": "https://dslab.postech.ac.kr/publications/#pd9cd330d2",
+    "urlKind": "publication-list",
+    "areas": [
+      "fif"
+    ],
     "description": [
       "검색한 글·표·영상에서 질문에 필요한 근거를 찾고, 주변 맥락을 얼마나 남길지 부분마다 결정합니다. 근거가 부족하면 빠진 정보를 다시 검색합니다.",
       "After retrieving text, tables, or video, CANOPY decides how much surrounding context to retain for each relevant region. When the evidence is insufficient, it searches for the missing information."
-    ]
+    ],
+    "publicationId": "pd9cd330d2",
+    "demo": false
   },
   {
     "id": "act-with-intent",
@@ -650,14 +668,18 @@ const acceptedPapers = [
     "year": 2027,
     "name": "Act with Intent",
     "title": "Act with Intent: Distilling Behavior Intent for Vision-Language-Action Models",
-    "authors": "Sangoh Lee, Sangwoo Mo, Wook-Shin Han",
-    "url": "https://arxiv.org/abs/2608.23478",
-    "urlKind": "preprint",
-    "areas": ["cup"],
+    "authors": "Lee, S., Mo, S., and Han, W.",
+    "url": "https://dslab.postech.ac.kr/publications/#pd94ccde69",
+    "urlKind": "publication-list",
+    "areas": [
+      "cup"
+    ],
     "description": [
       "교사 모델이 시연 영상과 지시를 보고 각 동작 구간의 목적을 추론합니다. 로봇은 이 목적으로 학습하고, 실행할 때는 현재 관측과 지시로 목적을 추정해 다음 동작을 정합니다.",
       "A teacher model infers the purpose of each demonstrated action segment from the video and instruction. The robot learns from these targets and infers the current purpose from its own inputs when deciding how to act."
-    ]
+    ],
+    "publicationId": "pd94ccde69",
+    "demo": false
   },
   {
     "id": "activesaddler",
@@ -665,13 +687,17 @@ const acceptedPapers = [
     "year": 2027,
     "name": "ActiveSaddler",
     "title": "ActiveSaddler: Automated Curriculum Learning for Agent Harness Optimization",
-    "authors": "Sungho Park, Wonjoong Kim, Jue Zhang, Wook-Shin Han, Pengfei Gao, Chanyoung Park, Yongqiang Yao, Rao Fu, Elsie Nallipogu, Qingwei Lin, Victor Rühle",
-    "url": "https://arxiv.org/abs/2610.00906",
-    "urlKind": "preprint",
-    "areas": ["autosaddler"],
+    "authors": "Park, S., Kim, W., Zhang, J., Han, W., Gao, P., Park, C., Yao, Y., Fu, R., Nallipogu, E., Lin, Q., and Rühle, V.",
+    "url": "https://dslab.postech.ac.kr/publications/#pad94ed857",
+    "urlKind": "publication-list",
+    "areas": [
+      "autosaddler"
+    ],
     "description": [
       "에이전트의 반복 실패를 유형별로 묶고, 어디를 더 연습하면 성능이 나아질지 추정해 다음 과제를 고릅니다. 새로운 실패도 찾을 수 있도록 아직 시도하지 않은 과제를 함께 탐색합니다.",
       "ActiveSaddler groups recurring agent failures and picks new practice tasks according to where further improvement looks promising. It also tries unseen tasks to discover new failure patterns."
-    ]
+    ],
+    "publicationId": "pad94ed857",
+    "demo": false
   }
 ];

@@ -48,6 +48,11 @@ function researchFindings(){
  <article class="spotlight a-${p.area[0]}"><div class="measure-label"><b>${field}</b><span>${venue(p)}</span></div>${metric?`<div class="measure">${metric}</div>`:''}<h3>${heading}</h3><p>${result}</p><div class="spot-actions">${action(study,tr('연구 설명 보기','Study details'))}${extras}</div></article>`;
  $('#explore').hidden=!['fif','llm','autosaddler'].includes(id);
 }
+function paperLinkLabel(paper){
+ if(paper.urlKind==='publication-list')return tr('논문 서지정보','Publication record');
+ if(paper.urlKind==='preprint')return tr('공개 프리프린트','Public preprint');
+ return tr('논문 보기','View paper');
+}
 function renderRecentAcceptance(){
  const paper=acceptedPapers.find(entry=>entry.featured);
  const section=$('#recent-acceptance');
@@ -57,13 +62,13 @@ function renderRecentAcceptance(){
  <h2 id="recent-acceptance-title">${protect(paper.title)}</h2>
  ${paper.authors?`<p class="recent-authors">${protect(paper.authors)}</p>`:''}
  <p>${protect(t(paper.description))}</p>
- <div class="spot-actions">${paper.url?link(paper.url,tr('공개 프리프린트','Public preprint')):''}
+ <div class="spot-actions">${paper.url?link(paper.url,paperLinkLabel(paper)):''}
  ${projectIdeas[paper.id]?`<button type="button" class="text-action" data-project="${protect(paper.id)}">${tr('학부 프로젝트','Student project')}</button>`:''}</div>`;
 }
 function acceptedFor(id){
  return acceptedPapers.filter(p=>p.areas.includes(id));
 }
-const screening=createFilm(protect);
+const screening=createFilm(protect,paperLinkLabel);
 function archive(){screening.filter()}
 function renderArea(reset){
  const id=selectedArea;
@@ -216,11 +221,7 @@ function mail(){
  const idea=projectMarkup(sel.value);
  const hint=paper?(paper.question||paper.description):starters[sel.value];
  $('#starter').innerHTML=idea||`<strong>${tr(paper?'연구 질문':'첫 실험 아이디어',paper?'Research question':'A first experiment')}</strong><p>${protect(t(hint))}</p>`;
- const sourceLabels={
-  'publication-list':tr('연구실 논문 목록','Lab publications'),
-  preprint:tr('공개 프리프린트','Public preprint')
- };
- $('#starter-source').innerHTML=paper?.url?link(paper.url,sourceLabels[paper.urlKind]||tr('관련 논문 보기','Read the related paper')):'';
+ $('#starter-source').innerHTML=paper?.url?link(paper.url,paperLinkLabel(paper)):'';
 
  let subject=tr('[학부 연구참여 문의] ','[Undergraduate research inquiry] ')+name;
  let body=tr('안녕하세요. [학교·학과·학년] [이름]입니다.\n\n'+(paper?'「'+paper.title+'」 연구에 관심이 있어':'연구실의 '+name+' 연구에 관심이 있어')+' 연락드립니다.\n특히 [궁금한 점이나 해 보고 싶은 실험]을 연구해 보고 싶습니다.\n관련 수업 또는 프로젝트는 [간단한 설명이나 링크]입니다.\n\n[참여 가능 기간]에 학부생이 참여할 수 있는 연구와 지원 절차를 알려주실 수 있을까요?\n감사합니다.\n[이름] 드림',
