@@ -699,5 +699,24 @@ const acceptedPapers = [
     ],
     "publicationId": "pad94ed857",
     "demo": false
+  },
+  {
+    "id": "p82512040b",
+    "publicationId": "p82512040b",
+    "title": "RAISE: Loss-Aware, Direction-Free Retrieval over Hierarchical Documents",
+    "authors": "Yun, J., Lee, D., Ren, M., and Han, W.",
+    "venue": "ICLR",
+    "year": 2027,
+    "demo": false,
+    "url": "https://dslab.postech.ac.kr/publications/#p82512040b",
+    "urlKind": "publication-list",
+    "areas": [
+      "fif"
+    ],
+    "description": [
+      "RAISE는 문서의 각 요약을 하위 내용과 비교해 빠진 세부 정보를 기록하고, 그 정보가 나온 곳을 연결합니다. 질문과 일치하는 단서가 있으면 해당 지점에서 탐색을 시작해 상위 절과 하위 자료를 오가며 근거를 찾습니다.",
+      "RAISE compares each summary with the material it covers and records omitted details alongside links to their sources. A question can match one of these details directly, letting the search start there and move up or down the document hierarchy to find evidence."
+    ],
+    "name": "RAISE"
   }
 ];

@@ -1,4 +1,5 @@
 const projectIdeas = {
+  "p82512040b": [["가상의 제품 설명서 10개를 만들고 각 절의 요약에서 규격 하나씩을 빼세요. 같은 질문과 검색 방식으로 요약만 검색할 때와 누락된 규격도 검색할 때를 비교하세요. 처음 찾은 세 절에 정답이 있는 비율을 측정하세요.","Create ten mock product manuals and omit one specification from each section summary. With the same questions and ranking method, search summaries alone and then include the omitted specifications. Measure how often the top three sections contain the answer."],["두 방식의 상위 3개 검색 결과 적중률과 정답을 놓친 질문 목록","A table of top-three hit rates and a list of questions each method missed"]],
   turbolynx: [
     ['속성이 제각각인 합성 그래프를 만들고 경로 탐색 뒤 집계를 수행하세요. 속성별로 데이터를 묶는 방식과 단일 저장 방식의 실행 시간을 비교해 보세요.',
      'Generate a graph with uneven node properties. Run traversal followed by aggregation and compare grouped storage with a single layout.'],

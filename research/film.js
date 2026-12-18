@@ -32,7 +32,8 @@ const storyboards={
  future3:['lightbox','얼마나 깊이 검색할까?','How deep should search go?','Cross-modal Search','텍스트 질의|이미지 순위|검색 깊이 평가','Text query|Rank images|Evaluate depth'],
  canopy:['evidence','검색한 근거를 얼마나 남길까?','How much evidence should we keep?','Evidence Compression','검색 결과 분해|필요한 맥락 보존|빠진 근거 다시 검색','Split retrieved items|Keep useful context|Retrieve missing evidence'],
  'act-with-intent':['grip','로봇은 동작의 목적도 배울 수 있을까?','Can a robot learn the purpose of a move?','Behavior Intent','시연과 지시 확인|동작의 목적 학습|목적에 따라 동작 선택','Observe the demonstration|Learn the purpose|Choose the action'],
- activesaddler:['autosaddler','에이전트는 다음에 무엇을 연습할까?','What should the agent practice next?','Adaptive Curriculum','실패 유형 찾기|연습 문제 고르기|새 문제로 검증','Group failures|Choose practice tasks|Test on new tasks']
+ activesaddler:['autosaddler','에이전트는 다음에 무엇을 연습할까?','What should the agent practice next?','Adaptive Curriculum','실패 유형 찾기|연습 문제 고르기|새 문제로 검증','Group failures|Choose practice tasks|Test on new tasks'],
+  "p82512040b": ["evidence","요약에서 빠진 단서는 어디서 찾을까?","What if the summary leaves out a clue?","Hierarchical Retrieval","요약과 원문 비교|빠진 단서 기록|단서에서 원문 탐색","Compare summary and source|Index omitted clues|Follow a clue to its source"]
 };
 
 function filmDrawing(id,lang,u){
@@ -116,6 +117,16 @@ function filmDrawing(id,lang,u){
   g+=group(sign(126,148,tr('로고 검출','Logo detector'),cyan,177)+sign(126,233,tr('사진 설명','Image caption'),b?gold:white,177),a);
   g+=path('M215 148Q258 148 291 177',b,cyan)+path('M215 233Q261 233 291 177',b,gold,3);
   g+=focus(358,175,134,124,b,demo?gold:cyan)+group(sign(354,280,demo?tr('저비용 계획','Lower cost'):tr('실행 계획','Query plan'),demo?gold:cyan,165),c);
+ }else if(id==='p82512040b'){
+  // An example manual omits a weight limit from its section summary.
+  g=sign(157,56,tr('요약 · 선반 설치','Summary · Shelf setup'),white,264);
+  g+=line(157,78,81,234,a,faint,2)+line(157,78,231,234,a,faint,2);
+  g+=group(sign(81,256,tr('조립도','Diagram'),faint,125)+sign(231,256,tr('하중 20 kg','Load 20 kg'),cyan,145),a);
+  g+=group(sign(406,156,tr('누락 · 20 kg','Omitted · 20 kg'),gold,189),b);
+  g+=line(312,156,194,156,b,gold,2)+node(194,156,7,gold,b);
+  g+=group(sign(406,56,tr('최대 하중은?','Max load?'),white,189),c);
+  g+=line(406,78,406,134,c,gold)+line(194,156,231,234,c,gold,4);
+  g+=focus(231,256,156,56,c,gold);
  }else if(!g){
   g=many(3,i=>group(node(103+163*i,162,17,i===2?gold:cyan)+label(103+163*i,215,`0${i+1}`),rise(i*.32,i*.32+.16)))+line(103,162,266,162,rise(.12,.4))+line(266,162,429,162,rise(.47,.75));
  }
