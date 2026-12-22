@@ -2124,7 +2124,12 @@
     "authors": "",
     "venue": "Korea Univ.",
     "details": "Korea University, Korea, June 2017",
-    "links": []
+    "links": [
+      {
+        "label": "Slides",
+        "url": "https://dslab.postech.ac.kr/publications/slides/2017_korea-univ_dualsim.pdf"
+      }
+    ]
   },
   {
     "id": "peb188fc5d",
