@@ -561,6 +561,22 @@
     "links": []
   },
   {
+    "id": "paded1e2b1",
+    "year": 2026,
+    "month": 12,
+    "section": "keynotes",
+    "title": "The Long Journey from Subgraphs to Autonomous Agents: Evolution of Graph Intelligence",
+    "authors": "",
+    "venue": "KSC",
+    "details": "Korea Software Congress (KSC) 2026, Gyeongju, Korea, December 2026",
+    "links": [
+      {
+        "label": "Slides",
+        "url": "https://ksc2026.streamlit.app/"
+      }
+    ]
+  },
+  {
     "id": "pc3b5d8aad",
     "year": 2026,
     "month": 4,
