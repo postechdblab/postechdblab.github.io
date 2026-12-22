@@ -3473,7 +3473,12 @@
     "authors": "",
     "venue": "iDB",
     "details": "the 1st Int’l Workshop with Mentors on Databases (iDB), Web and Information Management for Young Researchers, Fukushima, Japan, September 2008",
-    "links": []
+    "links": [
+      {
+        "label": "Slides",
+        "url": "https://db-event.jpn.org/idb2008/invited_talks/iDB1a_Han.pdf"
+      }
+    ]
   },
   {
     "id": "p03f9d0495",
